@@ -10,6 +10,7 @@ Feeds and documents go in continuously. Cited, merged answers come out.
   <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
   <img alt="Neo4j 5.26" src="https://img.shields.io/badge/Neo4j-5.26-018BFF?logo=neo4j&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black">
   <img alt="HTMX" src="https://img.shields.io/badge/HTMX-3366CC?logo=htmx&logoColor=white">
   <img alt="Package manager: uv" src="https://img.shields.io/badge/package%20manager-uv-DE5FE9">
 </p>
@@ -41,12 +42,12 @@ specification see [`omnistream-rag-specification.md`](omnistream-rag-specificati
 | **Cited answers** | Every merged answer carries citations back to its sources. |
 | **Own graph retrieval** | Passage-anchored seeding, 2-hop expansion, PageRank and weighted RRF, with an optional local cross-encoder reranker. |
 | **Alias merging** | Abbreviations and aliases (for example "WHO" and "World Health Organization") are linked at ingestion; existing graphs can be merged and reverted with a manifest. |
-| **Local embeddings** | `BAAI/bge-large-en-v1.5` (1024-dim) runs on the local GPU; no embedding API is needed. |
+| **Local embeddings** | `BAAI/bge-large-en-v1.5` (1024-dim) runs locally (CUDA, Apple Silicon or CPU); no embedding API is needed. |
 | **Multi-hop benchmarks** | Loaders and EM/F1 + passage Recall@k scoring for MuSiQue, 2WikiMultiHopQA and HotpotQA (HippoRAG 2 subsets). |
 | ⏳ **Per-bubble half-life** | Each bubble has its own half-life setting (seeded at 3, 30 and 365 days). |
 | **Snapshot replay** | Record a snapshot and re-inject it through intake for repeatable runs. |
 | **Evaluation harness** | LLM-judge evaluation runs, plus a real-data corpus builder. |
-| **Web UI and HTTP API** | Server-rendered Jinja2 + HTMX pages with no build step, and a FastAPI backend. |
+| **Web UI and HTTP API** | A React web app (chat, sources, graph explorer, retrieval traces, settings) plus the original Jinja2 + HTMX pages, on a FastAPI backend. |
 
 ## Architecture
 
@@ -92,15 +93,37 @@ Benchmark results (multi-hop QA vs. published HippoRAG) are in [`docs/RESULTS.md
 | **Python 3.12** | Pinned in `.python-version`. Managed with [uv](https://docs.astral.sh/uv/). |
 | **uv** | Installs dependencies and runs the `omni` CLI. |
 | **Docker** | Runs Neo4j 5.26 through `docker-compose.yml`. |
+| **Node.js 20.19+ and npm** | Builds the React web app in `web/` (Vite 8). |
 | **OpenAI-compatible LLM endpoint** | DeepSeek by default (`https://api.deepseek.com/v1`). |
 
-## Setup
+## Quick start
+
+From a fresh clone, in the repository root:
 
 ```bash
-cp .env.example .env      # then fill in the values below
-uv sync                   # creates .venv and installs dependencies
-docker compose up -d      # starts Neo4j 5.26 on ports 7474 / 7687
+cp .env.example .env                      # set LLM_API_KEY, LLM_MODEL and NEO4J_PASSWORD
+uv sync                                   # creates .venv and installs Python dependencies
+docker compose up -d                      # starts Neo4j 5.26 on ports 7474 / 7687
+(cd web && npm install && npm run build)  # builds the React app into web/dist
+uv run omni seed                          # creates the default bubbles and sources
+uv run omni serve                         # API + UI on http://127.0.0.1:8000
 ```
+
+Then open **<http://127.0.0.1:8000/app>**.
+
+> [!IMPORTANT]
+> `omni serve` connects to Neo4j and creates the LLM client at startup. It exits with an
+> error if Neo4j is not running or if `LLM_API_KEY` is empty (the error mentions
+> `OPENAI_API_KEY`; set `LLM_API_KEY` in `.env`, not `OPENAI_API_KEY`).
+
+> [!NOTE]
+> The first start downloads the embedding model `BAAI/bge-large-en-v1.5` (about 1.3 GB)
+> from Hugging Face, so it can take a few minutes. Later starts use the local cache.
+> Set `OMNI_EMBEDDING_DEVICE` (`cuda`, `mps` or `cpu`) to choose the device explicitly.
+
+> [!NOTE]
+> `web/dist` is not committed. If `/app` shows "The web app is not built", run
+> `npm run build` in `web/` and reload. Rebuild after pulling frontend changes.
 
 <details>
 <summary><b>Environment variables</b></summary>
@@ -140,7 +163,7 @@ uv run omni eval bench-qa --dataset musique --n 50 --snapshot bench-musique-n50-
 | Command | Notes |
 |---|---|
 | `omni seed` | Idempotent. Skips the Finnhub source with a warning unless `FINNHUB_API_KEY` is set. |
-| `omni serve` | Binds to `127.0.0.1:8000` by default. Use `--host` and `--port` to change this. Set `OMNI_ALLOWED_HOSTS` to serve beyond localhost. |
+| `omni serve` | Needs Neo4j and `LLM_API_KEY`. Binds to `127.0.0.1:8000` by default. Use `--host` and `--port` to change this. Set `OMNI_ALLOWED_HOSTS` to serve beyond localhost. |
 | `omni replay <snapshot>` | Re-injects a recorded snapshot in polled order. |
 | `omni eval` | Requires `--snapshot`. `--dataset` accepts `eval-v1`, `eval-v2` or `real-v2`. |
 | `omni realdata collect` | Requires `--name`. Optional `--since` and `--until`. |
@@ -149,9 +172,41 @@ uv run omni eval bench-qa --dataset musique --n 50 --snapshot bench-musique-n50-
 
 </details>
 
-### Web UI
+### Web app (React)
 
-Server-rendered **Jinja2 + HTMX** pages, served by `uv run omni serve`. No build step.
+The main interface. `uv run omni serve` serves the built app from `web/dist` under `/app`
+(build it first, see [Quick start](#quick-start)).
+
+| Page | Purpose |
+|---|---|
+| [`/app`](http://127.0.0.1:8000/app) | Start a new chat |
+| `/app/chat/:id`, [`/app/chats`](http://127.0.0.1:8000/app/chats) | A conversation with cited answers; list of past chats |
+| [`/app/sources`](http://127.0.0.1:8000/app/sources) | Manage sources and uploads |
+| [`/app/graph`](http://127.0.0.1:8000/app/graph) | Explore bubble graphs |
+| `/app/trace/:runId` | Step-by-step retrieval trace for an answer |
+| [`/app/settings`](http://127.0.0.1:8000/app/settings) | Configure and test the LLM connection |
+
+**Frontend development.** Run the backend and the Vite dev server side by side. Vite serves
+the app with hot reload on <http://localhost:5173/app/> and proxies `/api` to the backend
+(override the target with `OMNISTREAM_API`).
+
+```bash
+uv run omni serve                 # terminal 1
+cd web && npm run dev             # terminal 2
+```
+
+Frontend checks:
+
+```bash
+cd web
+npm run typecheck
+npm test                          # Vitest unit tests
+npx playwright test               # end-to-end tests (build first)
+```
+
+### Classic pages (Jinja2 + HTMX)
+
+The original server-rendered pages are still served by `omni serve` and need no build step.
 
 | Page | Purpose |
 |---|---|
@@ -207,9 +262,10 @@ src/omnistream/
 ├── agents/      orchestrator, per-bubble subagents and their tools
 ├── retrieval/   classic, sparse, hybrid and graph retrieval, fusion, citations
 ├── api/         FastAPI application
-├── ui/          Jinja2 + HTMX web interface
+├── ui/          Jinja2 + HTMX pages (classic interface)
 ├── eval/        datasets, LLM judge, metrics, calibration, real-data corpus
 └── cli.py       `omni` command
+web/             React + Vite web app (built into web/dist, served at /app)
 scripts/         fixture recording, reasoning checks, real-data tooling
 tests/           unit, integration (Docker/Neo4j) and live (LLM) tests
 docs/            evaluation results, real-data reports, diagnostics, plans
