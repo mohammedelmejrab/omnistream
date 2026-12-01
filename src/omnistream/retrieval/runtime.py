@@ -103,6 +103,7 @@ class QueryRuntime:
                         and settings.own_seed_mode != "round3"
                         else None
                     ),
+                    fact_filter=_fact_filter(settings, llm),
                 ),
             },
             "own",
@@ -278,3 +279,12 @@ def build_query_runtime(settings, repo, *, embeddings=None, now=None):
                     "query runtime construction cleanup failed"
                 )
         raise
+
+
+def _fact_filter(settings, llm):
+    """LLM fact-seed filter when enabled (needs fact seeds), else None."""
+    if settings.own_fact_filter != "llm" or not settings.own_fact_seeds:
+        return None
+    from omnistream.retrieval.own_algorithm.fact_filter import LLMFactFilter
+
+    return LLMFactFilter(llm)

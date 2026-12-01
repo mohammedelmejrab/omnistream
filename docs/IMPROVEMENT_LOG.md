@@ -1093,3 +1093,117 @@ Against HippoRAG 2 (NV-Embed-v2, Llama-3.3-70B reader; R@5 74.7 / 90.4 / 96.3; F
 (44.2 / 68.1 / 74.1) and R@5 (64.1 / 90.4 / 90.0) are behind or tied; IRCoT + own R@5 (73.2 / 97.9
 / 94.8) is ahead on 2Wiki only. Different readers, embedders and question samples, so this is
 context.
+
+## Speed work (2026-11-27, branch feat/speed-hippo2, not committed)
+
+Safety first: report committed locally (tag `pre-speed-hippo2`), Neo4j volume backed up
+(`~/.omnistream/backups/neo4j-data-2026-11-27-pre-speed-hippo2.tgz`, 8.5 GB, gzip check OK), data
+folder copied next to it. No test questions used; development questions only.
+
+### Answer latency: citation checks run concurrently
+
+Cause: after retrieval, `build_context` made about 10 sequential LLM entailment calls per question,
+only to compute citation highlight spans (UI). Spans are never part of the answer prompt.
+Retrieval itself is about 4 s per question.
+- `retrieval/citations.py`: the checks are collected, deduplicated as before, and run on 8 threads;
+  each thread runs in a copy of the caller's context so per-question usage metering stays correct.
+  `_SPAN_WORKERS = 1` restores the old sequential order.
+- Check (`scripts/dev_latency.py`, 20 MuSiQue dev questions, final-test settings, about 2 cents):
+
+| | Sequential | Concurrent |
+|---|---|---|
+| Mean / median / max seconds | 25.1 / 18.6 / 144.2 | 10.9 / 8.9 / 41.0 |
+| LLM calls per question | 12.3 | 12.3 |
+
+17 of 20 answers identical. The 3 that differ are reader non-determinism: one of them had a single
+entailment check, which runs on the unchanged sequential path. EM 35 vs 40 is that noise, not a gain.
+
+### Graph build: batched per-episode writes
+
+Isolated probe groups (`speedprobe*-musique`, cached OpenIE, 0 LLM tokens), 100 MuSiQue passages.
+Per-item write queries were each a separate transaction (about 10 ms commit each).
+- `graph/ops.py`: `set_nodes_grounded`, `set_edges_props`, `link_same_as_many` (UNWIND, one
+  transaction each, applied in order). `graph/writer.py` uses them when the store has them, else the
+  old per-item calls. `graph/linker.py`: optional `deferred_links` collects SAME_AS edges for one
+  episode (no linking lookup reads other entities' SAME_AS edges, so decisions are unchanged).
+
+| Stage (100 passages) | Before | After |
+|---|---|---|
+| Writer total | 93.6 s | 53.9 s |
+| Grounding flags | 14.8 s | 1.5 s |
+| Edge properties | 11.7 s | 1.4 s |
+| SAME_AS links | 10.4 s | 1.5 s |
+| Whole probe wall time | 118 s | 75 s |
+
+Equivalence: the graphs built by the old and new code are identical (1,177 entities with grounded
+flags and GlobalEntity links, 1,269 facts with all ledger properties, 100 episodes, 1,432 MENTIONS,
+1,177 SAME_AS). New unit test `test_batched_writes_match_per_item_writes`. Unit suite: 1,321 passed,
+1 skipped. Probe groups deleted afterwards (GlobalEntity count unchanged at 186,827; none was linked
+only from probe groups).
+
+Note on the full builds' 3 s per passage: the slowest stretch was the start of the build (about 5 s),
+when two QA processes were sharing RAM with it (see the 19 Nov run notes); there is no steady growth
+with graph size. Projected clean build of all three corpora: about 9 h before, about 6 h after
+(from the 100-passage probe, not a measured full build).
+
+### Retrieval timing (development questions)
+
+30 MuSiQue dev questions, final setting, warm database: about 4.3 s per question in total. The
+cold first run (6.2 s) was slowed by entity seeding before the Neo4j page cache warmed up. Entity
+PPR 0.02 s and passage PPR 0.05 s per question, so an in-memory PPR would gain nothing; no stage is
+worth more than about 0.5 s. Recall is deterministic (identical on both runs). Speed work stopped here.
+
+### LLM fact filter (HippoRAG 2 recognition memory), development only
+
+`OMNI_OWN_FACT_FILTER=llm` (default off; needs `OMNI_OWN_FACT_SEEDS`): the LLM sees the top 10
+reranked facts and keeps up to 4 relevant ones; their endpoints replace the fixed top-3 fact seeds
+of the passage walk. On a failed call or an empty selection the unfiltered top 3 are used.
+`retrieval/own_algorithm/fact_filter.py`, unit tests `tests/unit/test_fact_filter.py`.
+One extra LLM call and about 0.8 s per question.
+
+The re-run final setting reproduced the original dev numbers exactly (seed 1).
+
+| Dev R@2 / R@5 (n=100) | MuSiQue | 2Wiki | HotpotQA |
+|---|---|---|---|
+| Final setting, seed 1 | 46.4 / 66.9 | 71.5 / 90.5 | 76.0 / 90.5 |
+| + fact filter, seed 1 | 49.7 / 68.2 | 72.0 / 92.8 | 79.0 / 92.0 |
+| Final setting, seed 2 | 47.3 / 65.3 | 68.2 / 88.8 | 75.0 / 91.5 |
+| + fact filter, seed 2 | 49.4 / 64.8 | 69.8 / 89.0 | 75.5 / 91.5 |
+
+(Seeds 1 and 2 share 14 questions per dataset.) Seed 1 looked like a clear gain on every metric;
+the second sample shows most of it was sample luck. Averaged: R@2 +2.7 / +1.1 / +1.8 (small and
+consistent), R@5 +0.4 / +1.3 / +0.8 (within noise; MuSiQue AR@5 fell 39 -> 35 on seed 2). It does
+not close the gap to HippoRAG 2's single-step R@5 (74.7 / 90.4 / 96.3). Not adopted; left behind
+the flag.
+
+### Feedback round (2026-11-30, not committed)
+
+- Neo4j integration tests re-run now that Docker works: 10 passed in 171 s. Every test uses
+  its own testcontainers Neo4j; the project database was checked before and after
+  (477,602 nodes, 1,045,011 relationships, unchanged).
+- Flood simulation for SC-4 (`scripts/flood_simulation.py`, no network, no LLM): 300 exact
+  replays sent concurrently, 140 disguised replays (tracking parameters, trailing slash,
+  case/spacing), and 20 new articles hidden among 400 replays. 840 of 840 redundant payloads
+  stopped before the job queue, all 20 new articles queued. 100 one-word-modified copies are
+  not duplicates; the hourly cap (30) let 30 through. Result: `docs/eval/flood_simulation.json`.
+- Side finding: the in-memory test Repository fails under heavy concurrent writes
+  ("bad parameter or other API misuse"); the file-based repository used in production
+  handles the same flood. Not a production issue; noted only.
+- Held-out real-data test (T-13) not run: the API key limit (35 USD) leaves 0.18 USD; the
+  account has 2.18 USD; the test needs about 3-4 USD (dev precedent: 1.28 USD graph build for
+  74 items, 0.85 USD for 24 questions x 6 configurations).
+- Held-out real-data test (T-13) run once on 2026-12-01 after the owner raised the key limit
+  (42 USD) and added credit. Final setting (`OMNI_OWN_SEED_MODE=passage_specificity
+  OMNI_OWN_RERANK=on OMNI_OWN_PASSAGE_NODES=on OMNI_OWN_PASSAGE_RERANK=rrf OMNI_OWN_RESEED=on
+  OMNI_OWN_FACT_SEEDS=3 OMNI_OWN_RRF_PPR_WEIGHT=2`). A dev check first (run 18 of real-v2-dev,
+  0.12 USD): own correctness 1.375 vs 0.875 with the old default (run 17), Recall@10 0.88 vs 0.81.
+  Test: snapshot `real-v2-test` (143 items through the full Graphiti pipeline, 2.26 USD), run 19,
+  six configurations x 55 questions, 0 unmeasured (2 citation-judge HTTP 400s). The first
+  process hit the 2-hour tool limit during Graphiti; resumed from its checkpoint (`--resume 19`),
+  no question re-answered. Total 4.27 USD.
+  Correctness (0-2, 95% CI): external 1.18 [0.93, 1.44], classic 1.47 [1.24, 1.69], graphiti
+  1.07 [0.80, 1.35], own 1.40 [1.16, 1.62], own+subagents 1.75 [1.56, 1.91], classic+subagents
+  1.75 [1.56, 1.89]. Paired: own+sub - classic+sub 0.00 [-0.16, +0.18]; own - classic -0.07
+  [-0.27, +0.15]; own - graphiti +0.33 [+0.05, +0.60]; own+sub - own +0.35 [+0.11, +0.60].
+  Own has the best single-step Recall@10 (0.84) and time-sensitive score (1.77).
+  Report: `docs/eval/real-v2-test-20261201T040711440886Z.md`.

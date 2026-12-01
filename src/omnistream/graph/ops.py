@@ -250,6 +250,24 @@ class Neo4jGraphOps:
             "MATCH (n:Entity {uuid: $uuid}) SET n.grounded = $g", uuid=uuid, g=grounded
         )
 
+    async def set_nodes_grounded(self, flags: list[tuple[str, bool]]) -> None:
+        """Batched ``set_node_grounded``: one transaction, applied in order."""
+        if flags:
+            await self._q(
+                "UNWIND $rows AS row MATCH (n:Entity {uuid: row.uuid}) "
+                "SET n.grounded = row.g",
+                rows=[{"uuid": u, "g": g} for u, g in flags],
+            )
+
+    async def set_edges_props(self, updates: list[tuple[str, dict[str, Any]]]) -> None:
+        """Batched ``set_edge_props``: one transaction, applied in order."""
+        if updates:
+            await self._q(
+                "UNWIND $rows AS row MATCH ()-[r:RELATES_TO {uuid: row.uuid}]->() "
+                "SET r += row.props",
+                rows=[{"uuid": u, "props": p} for u, p in updates],
+            )
+
     async def recent_facts(self, group_id: str, limit: int) -> list[str]:
         rows = await self._q(
             "MATCH ()-[r:RELATES_TO {group_id: $g}]->() "
@@ -341,6 +359,16 @@ class Neo4jGraphOps:
             e=entity_uuid,
             g=global_uuid,
         )
+
+    async def link_same_as_many(self, links: list[tuple[str, str]]) -> None:
+        """Batched ``link_same_as``: one transaction, applied in order."""
+        if links:
+            await self._q(
+                "UNWIND $rows AS row "
+                "MATCH (n:Entity {uuid: row.e}), (g:GlobalEntity {uuid: row.g}) "
+                "MERGE (n)-[:SAME_AS]->(g)",
+                rows=[{"e": e, "g": g} for e, g in links],
+            )
 
     async def find_global_entity(
         self, name: str, type: str

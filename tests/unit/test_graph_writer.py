@@ -367,3 +367,61 @@ async def test_episode_builder_replaces_graphiti_and_keeps_postprocessing(tmp_pa
     assert result.edges == 1
     assert ops.edges["e1"]["item_ids"] == ["item1"]
     assert ops.episodes["ep-oie"][0] == "item1"
+
+
+class BatchingOps(FakeOps):
+    """FakeOps plus the batched writes; records one entry per batched call."""
+
+    def __init__(self, gstore):
+        super().__init__()
+        self.gstore = gstore
+        self.batches: list[str] = []
+
+    async def set_nodes_grounded(self, flags):
+        self.batches.append("grounded")
+        for uuid, grounded in flags:
+            await self.set_node_grounded(uuid, grounded)
+
+    async def set_edges_props(self, updates):
+        self.batches.append("edges")
+        for uuid, props in updates:
+            await self.set_edge_props(uuid, props)
+
+    async def link_same_as_many(self, links):
+        self.batches.append("same_as")
+        for entity_uuid, global_uuid in links:
+            await self.gstore.link_same_as(entity_uuid, global_uuid)
+
+
+async def test_batched_writes_match_per_item_writes(tmp_path):
+    def scenario():
+        alice, acme = node("Alice Smith"), node("Acme Corp", ("Entity", "Organization"))
+        ghost = node("Zanzibar Holdings", ("Entity", "Organization"))
+        old = node("Berlin", ("Entity", "Location"), new=False)
+        edges = [
+            edge("e1", alice.uuid, acme.uuid, ["ep1"], invalid_at=None, expired_at=None),
+            edge("e2", ghost.uuid, acme.uuid, ["ep1"]),
+            edge("e3", alice.uuid, old.uuid, ["ep0"], expired_at=NOW),
+        ]
+        return FakeGraphiti([alice, acme, ghost, old], edges)
+
+    plain, ops, gstore, _ = await build(tmp_path / "plain", scenario())
+    await plain.write(make_item(), TEXT, ["news"], make_source(cred=0.6))
+
+    batched, _, gstore_b, _ = await build(tmp_path / "batched", scenario())
+    ops_b = BatchingOps(gstore_b)
+    batched._ops = ops_b
+    await batched.write(make_item(), TEXT, ["news"], make_source(cred=0.6))
+
+    assert ops_b.grounded == ops.grounded
+    assert ops_b.edges == ops.edges
+    assert ops_b.status_calls == ops.status_calls
+    # Global ids are random: compare linked entities, in order, and which of
+    # them share a GlobalEntity.
+    def shape(links):
+        first = {}
+        return [(e, first.setdefault(g, len(first))) for e, g in links]
+
+    assert shape(gstore_b.links) == shape(gstore.links)
+    assert len(gstore_b.links) == 3
+    assert ops_b.batches == ["grounded", "same_as", "edges"]

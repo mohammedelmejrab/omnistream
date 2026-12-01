@@ -1,0 +1,38 @@
+{
+ "A_exact_replays": {
+  "sent": 301,
+  "new": 1,
+  "queued": 1,
+  "redundant_blocked": 300,
+  "redundant": 300,
+  "seconds": 0.03
+ },
+ "B_disguised_replays": {
+  "sent": 140,
+  "redundant": 140,
+  "queued": 0,
+  "redundant_blocked": 140,
+  "variants": 7
+ },
+ "C_mixed_flood": {
+  "sent": 420,
+  "new": 20,
+  "redundant": 400,
+  "new_queued": 20,
+  "queued": 20,
+  "redundant_blocked": 400
+ },
+ "D_modified_copies": {
+  "sent": 100,
+  "hourly_cap": 30,
+  "queued": 30,
+  "held_back_by_cap": 70
+ },
+ "jobs_in_queue_total": 52,
+ "summary": {
+  "redundant_payloads": 840,
+  "redundant_blocked": 840,
+  "interception_rate": 1.0,
+  "new_articles_lost": 0
+ }
+}

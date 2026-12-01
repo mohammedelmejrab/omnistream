@@ -304,6 +304,37 @@ def highlight(
     return text
 
 
+# Concurrent citation entailment checks (independent LLM calls). 1 = sequential.
+_SPAN_WORKERS = 8
+
+
+def _run_entailment(pending, entities, llm):
+    """Run each pending entailment check; results keyed like ``pending``.
+
+    The checks only produce highlight spans (they never change the answer
+    context text), so running them concurrently is result-neutral. Each call
+    runs in a copy of the caller's context so per-question usage metering
+    (context variables) still attributes the tokens correctly.
+    """
+    if not pending:
+        return {}
+    import contextvars
+    from concurrent.futures import ThreadPoolExecutor
+
+    keys = list(pending)
+    if _SPAN_WORKERS <= 1 or len(keys) == 1:
+        return {k: _entailed_span(*pending[k], entities, llm) for k in keys}
+    with ThreadPoolExecutor(max_workers=min(_SPAN_WORKERS, len(keys))) as pool:
+        futures = {
+            k: pool.submit(
+                contextvars.copy_context().run,
+                _entailed_span, pending[k][0], pending[k][1], entities, llm,
+            )
+            for k in keys
+        }
+        return {k: futures[k].result() for k in keys}
+
+
 def build_context(
     result: RetrievalResult,
     *,
@@ -346,6 +377,10 @@ def build_context(
     # Cache missing outcomes too, so expansion never retries an unavailable item.
     originals: dict[str, str | None] = {}
     spans: dict[str, tuple[tuple[int, int], ...]] = {}
+    located_by_item: dict[str, list[tuple[int, int]]] = {}
+    # Entailment checks, one per (fact text, item), deduplicated; they are
+    # independent LLM calls, so they run concurrently below.
+    pending: dict[tuple[str, str], tuple[str, Fact]] = {}
     if item_store is not None and callable(getattr(item_store, "item_text", None)):
         for item in result.item_ids:
             try:
@@ -354,25 +389,23 @@ def build_context(
                 originals[item] = None
                 continue
             originals[item] = original
-            located = [
+            located_by_item[item] = [
                 span
                 for span in (_locate(original, passage) for passage in texts[item])
                 if span is not None
             ]
             if span_llm is not None and entities:
-                # Cache both positive and negative outcomes per (fact text, item).
-                checked = {}
                 for scored in result.facts[:20]:
                     fact = scored.fact
                     key = (fact.text, item)
                     if fact.item_id != item or _locate(original, fact.text) is not None:
                         continue
-                    if key not in checked:
-                        checked[key] = _entailed_span(
-                            original, fact, entities, span_llm
-                        )
-                    if checked[key] is not None:
-                        located.append(checked[key])
+                    pending.setdefault(key, (original, fact))
+        checked = _run_entailment(pending, entities, span_llm)
+        for (_, item), span in checked.items():
+            if span is not None:
+                located_by_item[item].append(span)
+        for item, located in located_by_item.items():
             spans[item] = _merge_spans(located)
     expanded_item_id = None
     if include_item_text_for in {entry.fact.item_id for entry in result.facts}:

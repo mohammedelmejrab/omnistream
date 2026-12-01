@@ -1,0 +1,3169 @@
+{
+  "dataset_sha256": "4838d687e9ef0fd159578aa14c4bc0ea2412f2fab66efbb994eb01f9c0224944",
+  "dataset": "real-v2",
+  "split": "test",
+  "background": 60,
+  "selection_seed": 20261113,
+  "selected_item_ids": [
+    "017deb85fa5bc04f88f836deb23b217ce61a179cad7b67c5d5c875af91e26e65",
+    "03018bb6e10503e95c6a82ad17c86d0c77c363a8cf10a6f5e303a9c9081b4724",
+    "04993caf723bf947093ffd7cb1701bc7fa06ef093d3f5d995a9f78b6b2ff4171",
+    "054e8d678a39b5e5b399c61e32faeda1ee103fbfaf5ba199dbc7b4aed2488a12",
+    "06177ac86f7671253d8df883e0e1b2f424c37d0abe361a3c2bf8d60365e4874b",
+    "09f646c79f3b4f4dfd60058b876b58478101c0515ef7efe00515d28c4cbe8b80",
+    "0b4d895e86c1100206ed79e079058b1066734f54e5f38d81a8bb4f466af130f6",
+    "0b99019fac565aed8ff3d6351ea1122ef3cf884b3ff8ed494a13f017b9d87673",
+    "0c025868d83499a41c3c99b35857b558e495d62ea4a552c269a7e9288d2202d9",
+    "0c60c54bc96a6464ba50c4bd68395015d7b6bc9cfa17691d54b9d946da70a458",
+    "0cc91334623978a158d8953956f855f3acd88e198b1cb4cf73c2ede460a36fef",
+    "0d1c4470ce9cca719de1a68021d2ba56150a5d2fb61a4245bebc4dee8e68448a",
+    "0e8e1a038107f533fff2af164e6c69aa9b35227f98e74293f9ba6862a0dd5c85",
+    "0f13c52215001e1cfe94665e190b551624627fbffca2ea6e929c070bd77d0e20",
+    "13a5e44ad63dc6c77af8bbebcbae42e43fdfd8533ef7ec2b2c37c443fbe3533b",
+    "162280b6537a6ba3dcd5c57cb41a427719616d69198202c0d78ca43c340159ec",
+    "16e9a090828cb3a7ecbc2f8c661b5bb913678d8e8a41c186247a12594bcc1950",
+    "185889d3ce3dda885dc4d9a85c4895df996c24057fc0fd5322afc55fdd4c72ad",
+    "1c1eb3cd58a0db55566f432b339f7c341fdf5dc123cb00b6caae68981702157a",
+    "1c37cfdd3cf4c75318759cece476c1651ae98e3e42d208c008c898d1153b7e9e",
+    "233392c77e81be53babb8c459fe74beb5bf30376bfb8e6821a3f27916a9a23b4",
+    "23512c6fd2eda728c8c50795e4232c803997860c0c960af587c3211c6f0460ab",
+    "259893e236f204c37b31de27898dc299bd46c8c542790aba6475add502c9cd2a",
+    "27a499f3fef4a638274e99b3f34461ccb1574b578efb10ea4a9cec40116aded2",
+    "27b21c79dcb04ce27d3114357ff72294f374a0d9a1c23addd2952948f684c04e",
+    "2b9dc50b9ae6189b7cb0f87344880bfaa7590cb4fbd647a802c8787188138324",
+    "2bd73c14019c05a6e0248016eab6d751f1a0820e6b94310d8ba8f05e8deabdce",
+    "30589f0ec53590d9caa0274a226c6d03fab0b8c477971cbe6d8ea7a0b1392aea",
+    "321561f3ed881e6ce4981b3ece28e394a904037bb5a085db9a4bcd738b0b6e85",
+    "35329f2e247db09c0451d9f106f470ddca4024dfb6dd76437907db6ad67787ff",
+    "358b6cdcd776ed9d655838070e8f19d6ad5a2fe1d2fcfc586ceb4f12030fd235",
+    "37222495b652481a3b0de18d8d13ec0a3ced27d56b96f539a90c00e760754034",
+    "378b27e8577fe9de8595f8d763dfcf5f452b9d6d15d51c6ba90bfe8a7aecc98d",
+    "4729dbddfbc0e8991109a7aba0386da7e12b30a53670d23d88a92803660c5b43",
+    "4c4dc338ea9a270ad0c6737f6c53aac04e83ce26753850de9ca2469f0a246649",
+    "4d32cfb43a1f33f58e3880c506a4e6d1e2be1256fdb6b646313e5ca780b7cdb8",
+    "4d5cc1c48e9c5d6dbc7f4e8e15ab18c2b733ae7d15058d5b1ffa93c115ccf83b",
+    "4e3f7c1cedcc50e5fda275e13be3505f56fa75499c4e92b3733fb5fb76404fab",
+    "4e764a474ce29b03ba6069b889106e09e8e809d1368e5b7031f25654df1bb1b2",
+    "4ed129d785f92d4e62dfa5698a841446ea2061819924bd64e31e58acde25d6ed",
+    "4f3416cdcd60ce1ebc7567a6e950f4ba90470d91fb5f4cb2ce34dcd39a10fb87",
+    "4f4e68d2920712b67e0446669b0c51698cbcef7d4006e0334a9f5879210d1876",
+    "50f9e45bf23a7cb7446aa83d146f1e97cc29640628c41e7adf58b98863907fb4",
+    "532cf528c4a38417cb72dbffd16869bdbbd330f3ea4b195eac7b51eb7961d162",
+    "533549e56a3ee83c872b10b12545a5f62f12113f9ead2e3448856f18c710fdea",
+    "5569f5b3b7b0babd9b01deee62482c90900ef70fac1a631d62471fe9ccb4cd96",
+    "5a093fbb919c5edd82ce68d40874c1f62d254a85825e7fa1b667fa43a9624fd5",
+    "5b0d68ba5fbfcf62570d6c0f77b8d83c446568890edc85525c411cf09a3b9a04",
+    "5ee625bf0e74cf8c3c787bd66215fc443897dc769d25b258195b608ba0d0df7a",
+    "5fa2f857e1e2f466c5006bb776694a150c17f56d70c6671fbabebb53cfc8099a",
+    "60ce7dcdc7a9185d693a82d67a4266c7841390d84d090be28f805ba4f411fc4d",
+    "614c6eed53c9e92bd8a3dd748d7c57b8fa00d06f57b0fea9d9c663ef3f1ce6fa",
+    "61bb72095a30128be744dcb0607e80cb0658aeb1b33abc20a0432cf684bbc5db",
+    "62dae3fa9fdbfc1e285d25e8a2311ff6d9cd1063c7adbfeddd900f7f8b695601",
+    "66b41ebef1028fc285926a811ca3b53fdbab9e4baf84e74bd6fc469e0dcd130b",
+    "68bc481960f7506f075ad344e0ae64b7fff0cf01476cc03589bc1c1847cba88f",
+    "692eaf473852f2f09dcce1336ae22e836b23882381eb3d104a64037ad61e9500",
+    "6bbb2a8b7c9d11813e2db157e2299cdd276de42083f971070d0f3a324ed37fbb",
+    "6c9efc491c588c786390c2e9317bff72e56faddc25fb0e082a90b50805fc35fb",
+    "6d38920496a9f847158d2714d94aeda9ddc1061c252425f543c7f5e8466ea2d7",
+    "6efa7d34961196a57a1382eaae17c4a64c6c4ae4c18b7082ab6492ec1d449bb2",
+    "6fe23e4d593de5edcb2b9916aff832943ebe4665aa780b8fb4edcb16cf2bd94d",
+    "70b6f0318659e76c576dc2b4f160b4212b80d2e21c3593f2cae6e4925be79a2e",
+    "75ee4f31c6181f87deb587c5c0aabee0762ed7058ee60d01aa78fb9ecf6b4644",
+    "76535d0ba0292de9d795447c0304d3f28c061dd1d5d6bdf1db6dea612b108f97",
+    "796f85accd3273903f02d8da1f4200e0b13163e2f1713014b29d2c74ef0a188b",
+    "7a4b80e2e778f3a9ef1aa9d633bab26a50d7425b315d80e1b5ea54780ea276c2",
+    "7a85fbb1e42a5762d291e6fecca24e63e628cb08d9af0f4a3f4a241dc78476f6",
+    "7b9fc55d9e7385ea759c186d1f62be95db784a36f2b644c017d0335a82516c73",
+    "7f207a76773540d5b311e8a45558eac01264f0923b5aef092a03d608649c56c8",
+    "7fb6f8e1e2f0fede8f8dd96e3264859ac0f568165572f01182924099c2aa077c",
+    "80b4295fbd53d86404ecab7323ba0ce142b10c42517b7edd0d3546df56c0b077",
+    "820a528105d33fb3e04fc6de1794dd40fbb4d18c0c2df73da67ebc071516d6f3",
+    "830d165fb617f2834ab457283c7b98ed54da05d8a037571f1f653d5595bcb20e",
+    "843c7285d6f8a56638de83a2867e255d2016b3bbba55aee686ba845127647432",
+    "88870c068dc090c1954c2bf01b0a7e770ddc5b8a9723c2e3279e52b2bbd44a61",
+    "8a420c89e39394a457ce9afc154d53cab671514ad6fcf75c7e80561f05e2faa1",
+    "8dcb1e896d8dfbe9103cd7da711cbf757d034ddcf5656fab533e2c3f43d1b77e",
+    "8f65181129c1b7f8a9e052504cb3b154562d29b1bfe8352356d441b85f7ac5f5",
+    "8fe66ac88dcbe72a0dc76b85d3c4d48c60b3496a870dfb3f66faa8333cab43e0",
+    "904be74c369c5aca07128b34b5b75d42e1604e00f0cadc1381c4d0f0d12926c6",
+    "909c55121d14e8990e81cc131be3d9d0dcaa7ed1f640ea5a740b818e83455693",
+    "9294de0c2d6e2d11fcd628d632318e167116710e60f833f47c088c10ca87d9d5",
+    "937dcced2e0897e7154e3389ace27123acbc29bebabff09796caffd6ea91f57f",
+    "939a45abea94969be385ebcde7c5920deab6d3a88414947961de03e915371404",
+    "9509c40e72f112667a63e5add85e821959f8161c9de63978634c49b08c2d486a",
+    "9553071426ca46d879df4053183f0e62bdf333a3989969bc3cd0f74ec5d6f4b2",
+    "957e8680803ad8738070f32300b148e17d369f32bc51240ca97850b3dcddf5cc",
+    "990ed04afc2b8ad720dce0f885446b72a8d4de0f7e8b911df3135f0aa0368f42",
+    "99de9e9e4c70c3f0cf9df97ea03e15e7dd7448e2aefd296331794c078ba0e1a9",
+    "99e3e5da7420d0635813c233f5dc304a984840110fe0e798ff9af0e3827d009d",
+    "9d7eb9c66bf2ce344c35ee82990a3de770430c123e58984fd77391bd8a951b96",
+    "9eacbdd927bac319a716bf39c75faeec59bb3e0fefb3669a4cd7b20ddb07e96e",
+    "9fcaeedc9708cea93a1c2b876f124f647ad5f10f4af1401b8de4256123844892",
+    "a1da460c619401d4cfcbba32ea146e5dfa5c5dd486591cda957db4e7aef2ea4a",
+    "a3e4ef07d158b7b8446d3a2db1d94c0b8e60c68449b98795bfbb1c5f76bfee04",
+    "a86bd3921ee6552002fca2e439130bf0e92af422a64122993054674a2a72c55d",
+    "a91dcd5be4c8758e5e5d0b1e9b335689c7a548443f95c3747a3d4e24758daeb5",
+    "acb0bb57fbfb59366ef1c11699d8aefa7102bff01672088ff6a8a8a29ce4ce02",
+    "adb6bb8bc0896d8c572acbbcb4d34718c0c069ab40f9032e47a03ccd9cba4ec1",
+    "af60f5ac895f01bfb9c7e606dadf2508ea16d9808daac4ed736f9d8a7f4e724f",
+    "afc6be23483e062927be4789ad0dd66c3d077bfc1e80312a8c0c2e7568353e77",
+    "b12b6e7ea3206a00ecc4e3e58334f04a77579cbd067d009ec2e665d69b050889",
+    "b2727e77c3e99a2c4d6793369a6e9a297d3c323e86290c216c198bdf906ca96b",
+    "b622243b309b18db73b59296a706fc54475bf1f6fb08f22b0d5f18e6ecbea261",
+    "b64c2e063a2e875e36fd7c5d02f75b57f6fba73c1e96016a6144781a22f0aa3a",
+    "b8b52c864bb0447c7d335ed4b8484b50d21907e2cbc21a4e88a4614a66eb1769",
+    "b9715cb4956b68865bf76e3d6c33543ee69785d5d2bd08283d5d3779801c72f2",
+    "bbb7958f9bc3bd3f5fcdd4747eda950db26cf3eb00c6c3f2e9911309f4a300a1",
+    "bc277f198536389f5c29912ec0216b3022b2674e70e645578654dce8a6d13200",
+    "be81cefa327d287bd0ec3bc5f57046523d2a4d8fee8047fbe25ae52f6397e56c",
+    "bebdd72f4ceb40ef5a25f32e193cdc285af87922af131f83d6baac21a61d22b0",
+    "c161a6520afa0aac77ecb67809daabf2d1f6cf650b3e39ea2bace35e68bd9b44",
+    "c2cadf01ae33f8990f0fe4cb2ba520dac1a3f4586a104e0a8b57a85a060095ea",
+    "c3f489bef97ed382f16ec2acfcfaa807d88093203c76d098c9e49de927f04332",
+    "c4bbb8b3ce671cbfb43738fab7b6cd1d90121e7344178e3621cdb0e351550144",
+    "c7708a0929b01374ff889e603fe9946a34b825bc478f266e3950bd019472f2a5",
+    "c88e556cdb1cdbecb17c6cf6b0ee293d9e62037884354a0e1fb95a73b09628e2",
+    "cd9a0000bf14536f61050273a6fcc184d1720de20b44bfc6f12df46eafafcff3",
+    "cefc09303bac0a09c7fcbd15f2680243a5ee4079e9358e01de52265ce2bdedd7",
+    "d0e52276205316d453ba08371616812095c1468add58122ebe65c082356a3354",
+    "d1ccfe31627c9fcae62ecdc09ff32ef571ac1778ca10f1dcd0cd3f9d90db9405",
+    "d210bc08b89adc4b61ef78bda8b0b2882d290e0d163dfa9d5d2534b4b4ac441e",
+    "d4b078838b480fcdf2d5440cbd958f76b746030cea6e06454c09d079d2a4ff3c",
+    "d7945a3213154ba8cb0c400b01c574000069c082371f3b197d519a5a5f0bab98",
+    "da5cc1136c7e124d299210ad7d03fe3954cb90fe81c89d4a6b2d56c63abf8207",
+    "db84505aa67f3532daa0f918101e50511ca6fb51f23b4ca0abb4eaaa5f4fbf97",
+    "db9ea866803b8d8ed413a70159f316e12d7cd5c85dc3ba01debd91d352bc9537",
+    "dd3202e03bdaeed244093abcbae46df900f505304a0017977b38c93cd35ea572",
+    "e1698167cc6ab26dd7b881a44c79a188a90f80f3ede820e731bb24622d4e448c",
+    "e2cb233c631cd546218bfafb5f06d88fd52ab035c17507ab5ce97193488fb741",
+    "e3d671e8862f261f0919b410d9d17bd4a0c6e68c7c775a833788de84f5c386a5",
+    "e90047ddd8a8e1eab04380a38ba7c4719698ca34ba571d1f15f262ac4353d9c2",
+    "ea94630d241d08389f31391e9a33c3e69f93d89eb1e36f4356f15816450c0476",
+    "ece95376dfb272ded3cb35b01f8861bb2862cfc7ffbdc43a5f6b6d07cca8a320",
+    "ed092e93db5f17d4aca915b6e80a3aca958e7c984a43e19040c959ae05ca677f",
+    "f2134f2ff6829e0934fbb5a9feb919ee0e5aeff6307393f83e573d100af40833",
+    "f22f6caccdc3acf3d4ec2082ccce1f82e723aa04701fc7f6336dbce187c0e950",
+    "f5aca3fd3254ddeff838af8cf22f9adfd38880cda66e76d228dae00f99d992ab",
+    "f67d2b7fe89fe2bcca2180f6aa1502531b8ed761e01ea624c8a04720b925230d",
+    "f9343678ab052a20cd4cab484141134141d113b20ef12d365c4f8c66113b46f7",
+    "fc43365ad835e7d7d715fe5bb6701f3fbbcf7038bbe5ed53b4022627a565861d",
+    "fd7933fb4e2efd78dbd589bde0d7ea156221ca94605679b322f6bf83adcb4c2e"
+  ],
+  "selected_item_ids_sha256": "377edecd0ae74687efb28d8beda979bd63f3497073d4bced4f4bd4609ccb73b9",
+  "item_content_sha256": "bd300eaccc794f313be25d95c1b6cbc34e679c382a00f560061a9161c7357be4",
+  "construction_started_at": 1796090766.3179486,
+  "items": {
+    "937dcced2e0897e7154e3389ace27123acbc29bebabff09796caffd6ea91f57f": {
+      "runtime_id": "c6146bf5d33f291f78de5b7d8f09ea39c11485c0b98e675a783f993836fbe806",
+      "injected_at": 1796090806.937028,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news",
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.6,
+      "queue_attempts": 1,
+      "write_lag_seconds": 233.85664010047913,
+      "usage": {
+        "tokens": 20624,
+        "cost_usd": 0.005368493,
+        "calls": 5,
+        "cost_reported_calls": 5,
+        "prompt_tokens": 13780,
+        "completion_tokens": 6844,
+        "reasoning_tokens": 0
+      }
+    },
+    "88870c068dc090c1954c2bf01b0a7e770ddc5b8a9723c2e3279e52b2bbd44a61": {
+      "runtime_id": "62a0b80bd4fb5271dab103f5695c9bf707535c207cd4a860fd6c9a6748ae24eb",
+      "injected_at": 1796091040.8091333,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.6,
+      "queue_attempts": 1,
+      "write_lag_seconds": 31.3580105304718,
+      "usage": {
+        "tokens": 50055,
+        "cost_usd": 0.007025170039999998,
+        "calls": 28,
+        "cost_reported_calls": 28,
+        "prompt_tokens": 46551,
+        "completion_tokens": 3504,
+        "reasoning_tokens": 0
+      }
+    },
+    "7f207a76773540d5b311e8a45558eac01264f0923b5aef092a03d608649c56c8": {
+      "runtime_id": "2ed12f3051eed6c4a60cda8f34f89d6dc81a0b7cfc49aebd26fb2014e4558c25",
+      "injected_at": 1796091072.17631,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 30.80082082748413,
+      "usage": {
+        "tokens": 22251,
+        "cost_usd": 0.00436501878,
+        "calls": 22,
+        "cost_reported_calls": 22,
+        "prompt_tokens": 18582,
+        "completion_tokens": 3669,
+        "reasoning_tokens": 0
+      }
+    },
+    "9294de0c2d6e2d11fcd628d632318e167116710e60f833f47c088c10ca87d9d5": {
+      "runtime_id": "e9093f07f25ee3f395a87e561f535a64ffbd3d4358a00e98517a0164c2ee5d03",
+      "injected_at": 1796091102.986893,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.92,
+      "queue_attempts": 1,
+      "write_lag_seconds": 26.260662317276,
+      "usage": {
+        "tokens": 25857,
+        "cost_usd": 0.0034690709199999992,
+        "calls": 15,
+        "cost_reported_calls": 15,
+        "prompt_tokens": 23933,
+        "completion_tokens": 1924,
+        "reasoning_tokens": 0
+      }
+    },
+    "76535d0ba0292de9d795447c0304d3f28c061dd1d5d6bdf1db6dea612b108f97": {
+      "runtime_id": "cbc4b379f99afc27266563b767fe20533517b3d05ecc27e64dde57308fdded92",
+      "injected_at": 1796091129.2566113,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 31.82922863960266,
+      "usage": {
+        "tokens": 37812,
+        "cost_usd": 0.0052777859200000025,
+        "calls": 21,
+        "cost_reported_calls": 21,
+        "prompt_tokens": 35034,
+        "completion_tokens": 2778,
+        "reasoning_tokens": 0
+      }
+    },
+    "233392c77e81be53babb8c459fe74beb5bf30376bfb8e6821a3f27916a9a23b4": {
+      "runtime_id": "068acbb9cab0b5f708b6706587f91411369d187cde5ba76ba59ca276e356ca8b",
+      "injected_at": 1796091161.095884,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 15.88401460647583,
+      "usage": {
+        "tokens": 26477,
+        "cost_usd": 0.00417816,
+        "calls": 13,
+        "cost_reported_calls": 13,
+        "prompt_tokens": 24905,
+        "completion_tokens": 1572,
+        "reasoning_tokens": 0
+      }
+    },
+    "13a5e44ad63dc6c77af8bbebcbae42e43fdfd8533ef7ec2b2c37c443fbe3533b": {
+      "runtime_id": "6ffdb0ab0327da6f44e41e3b3c595e283bb4ed4b64d6f2cbe2fc16a4e6ea8c40",
+      "injected_at": 1796091176.9910502,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 18.449472188949585,
+      "usage": {
+        "tokens": 34959,
+        "cost_usd": 0.004152218640000001,
+        "calls": 15,
+        "cost_reported_calls": 15,
+        "prompt_tokens": 32555,
+        "completion_tokens": 2404,
+        "reasoning_tokens": 0
+      }
+    },
+    "4ed129d785f92d4e62dfa5698a841446ea2061819924bd64e31e58acde25d6ed": {
+      "runtime_id": "80f41a290ca7074267f8e2d01ff32bf57d4d20c970534c429ef1bcdd1ed70900",
+      "injected_at": 1796091195.449264,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 35.0834538936615,
+      "usage": {
+        "tokens": 55143,
+        "cost_usd": 0.007175656440000001,
+        "calls": 31,
+        "cost_reported_calls": 31,
+        "prompt_tokens": 51663,
+        "completion_tokens": 3480,
+        "reasoning_tokens": 0
+      }
+    },
+    "68bc481960f7506f075ad344e0ae64b7fff0cf01476cc03589bc1c1847cba88f": {
+      "runtime_id": "e12c436bda27c37090d73ad2fbe929ac46af294b43c667d3fae68644c073f9d8",
+      "injected_at": 1796091230.5609574,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.88,
+      "queue_attempts": 1,
+      "write_lag_seconds": 33.43181014060974,
+      "usage": {
+        "tokens": 59273,
+        "cost_usd": 0.007248226159999999,
+        "calls": 45,
+        "cost_reported_calls": 45,
+        "prompt_tokens": 55480,
+        "completion_tokens": 3793,
+        "reasoning_tokens": 0
+      }
+    },
+    "017deb85fa5bc04f88f836deb23b217ce61a179cad7b67c5d5c875af91e26e65": {
+      "runtime_id": "2f207bf23da346d70fe99483e258dce23c4e57c76916d6ffa350ae4ada0a566f",
+      "injected_at": 1796091264.002521,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 32.269136905670166,
+      "usage": {
+        "tokens": 60944,
+        "cost_usd": 0.00866072128,
+        "calls": 27,
+        "cost_reported_calls": 27,
+        "prompt_tokens": 57391,
+        "completion_tokens": 3553,
+        "reasoning_tokens": 0
+      }
+    },
+    "7a4b80e2e778f3a9ef1aa9d633bab26a50d7425b315d80e1b5ea54780ea276c2": {
+      "runtime_id": "eb93dc5cebe5cc38d86e3a11f0904ed1e834e492ad9b0bde0cf342a435584e7f",
+      "injected_at": 1796091296.293115,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 42.54872536659241,
+      "usage": {
+        "tokens": 113960,
+        "cost_usd": 0.014360862000000002,
+        "calls": 43,
+        "cost_reported_calls": 43,
+        "prompt_tokens": 107511,
+        "completion_tokens": 6449,
+        "reasoning_tokens": 0
+      }
+    },
+    "d210bc08b89adc4b61ef78bda8b0b2882d290e0d163dfa9d5d2534b4b4ac441e": {
+      "runtime_id": "a1f9b1063bf18a6eed546f3d7a9b8d587967f499af5361303b801016b9a9f1cf",
+      "injected_at": 1796091338.8673718,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 38.933403730392456,
+      "usage": {
+        "tokens": 106386,
+        "cost_usd": 0.010239446879999997,
+        "calls": 33,
+        "cost_reported_calls": 33,
+        "prompt_tokens": 102408,
+        "completion_tokens": 3978,
+        "reasoning_tokens": 0
+      }
+    },
+    "e3d671e8862f261f0919b410d9d17bd4a0c6e68c7c775a833788de84f5c386a5": {
+      "runtime_id": "dc4f2358b00f90cfbed16e960d4214f0c1e495a7785d86145ef730e17709dbff",
+      "injected_at": 1796091377.811267,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 47.20728039741516,
+      "usage": {
+        "tokens": 104450,
+        "cost_usd": 0.01579473908,
+        "calls": 61,
+        "cost_reported_calls": 61,
+        "prompt_tokens": 96228,
+        "completion_tokens": 8222,
+        "reasoning_tokens": 0
+      }
+    },
+    "796f85accd3273903f02d8da1f4200e0b13163e2f1713014b29d2c74ef0a188b": {
+      "runtime_id": "20d2667d4fddfbf40a3670954eb17faf4a5e34ad6935229a78ac6d29669c6129",
+      "injected_at": 1796091425.054761,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 40.18705630302429,
+      "usage": {
+        "tokens": 66959,
+        "cost_usd": 0.008466624080000002,
+        "calls": 39,
+        "cost_reported_calls": 39,
+        "prompt_tokens": 61938,
+        "completion_tokens": 5021,
+        "reasoning_tokens": 0
+      }
+    },
+    "66b41ebef1028fc285926a811ca3b53fdbab9e4baf84e74bd6fc469e0dcd130b": {
+      "runtime_id": "bf7d1d2b476f8f27ece26da6bacdc82a3dab3affc500305106e8a4a71d1e8d4c",
+      "injected_at": 1796091465.2496188,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.78,
+      "queue_attempts": 1,
+      "write_lag_seconds": 51.8816819190979,
+      "usage": {
+        "tokens": 97841,
+        "cost_usd": 0.01175295204,
+        "calls": 51,
+        "cost_reported_calls": 51,
+        "prompt_tokens": 90521,
+        "completion_tokens": 7320,
+        "reasoning_tokens": 0
+      }
+    },
+    "5a093fbb919c5edd82ce68d40874c1f62d254a85825e7fa1b667fa43a9624fd5": {
+      "runtime_id": "c5fa24579c13c7450f0119290b87a5cc3024745b1af08f88081cf3aa9890fbbf",
+      "injected_at": 1796091517.147098,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 46.97141909599304,
+      "usage": {
+        "tokens": 113904,
+        "cost_usd": 0.01179100972,
+        "calls": 36,
+        "cost_reported_calls": 36,
+        "prompt_tokens": 108594,
+        "completion_tokens": 5310,
+        "reasoning_tokens": 0
+      }
+    },
+    "8dcb1e896d8dfbe9103cd7da711cbf757d034ddcf5656fab533e2c3f43d1b77e": {
+      "runtime_id": "a61126dc9f095cac7bff18d76a1cd3aa81d8338004a8a8fd38da6db9988fb609",
+      "injected_at": 1796091564.1270423,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 26.753897190093994,
+      "usage": {
+        "tokens": 80005,
+        "cost_usd": 0.006540526479999998,
+        "calls": 25,
+        "cost_reported_calls": 25,
+        "prompt_tokens": 76720,
+        "completion_tokens": 3285,
+        "reasoning_tokens": 0
+      }
+    },
+    "820a528105d33fb3e04fc6de1794dd40fbb4d18c0c2df73da67ebc071516d6f3": {
+      "runtime_id": "ac110c557de5281c126c73f54588be6b4fd2db3d9bada961a1d7452807106a80",
+      "injected_at": 1796091590.8930066,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 42.111947536468506,
+      "usage": {
+        "tokens": 88259,
+        "cost_usd": 0.008525516499999998,
+        "calls": 40,
+        "cost_reported_calls": 40,
+        "prompt_tokens": 82936,
+        "completion_tokens": 5323,
+        "reasoning_tokens": 0
+      }
+    },
+    "99e3e5da7420d0635813c233f5dc304a984840110fe0e798ff9af0e3827d009d": {
+      "runtime_id": "e954f5ca123c2d3d9ccdcdc7c549f9d0edaeb83fbb377df75079a13ee0f21050",
+      "injected_at": 1796091633.0160768,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.65,
+      "queue_attempts": 1,
+      "write_lag_seconds": 73.20089507102966,
+      "usage": {
+        "tokens": 172082,
+        "cost_usd": 0.019679660699999994,
+        "calls": 89,
+        "cost_reported_calls": 89,
+        "prompt_tokens": 159437,
+        "completion_tokens": 12645,
+        "reasoning_tokens": 0
+      }
+    },
+    "321561f3ed881e6ce4981b3ece28e394a904037bb5a085db9a4bcd738b0b6e85": {
+      "runtime_id": "bc79bccd90a8856bdacd73ff60743d4681bc7fc0ab598e56bde2f65386eff25d",
+      "injected_at": 1796091706.2252917,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 41.84509325027466,
+      "usage": {
+        "tokens": 124382,
+        "cost_usd": 0.01272850964,
+        "calls": 34,
+        "cost_reported_calls": 34,
+        "prompt_tokens": 119801,
+        "completion_tokens": 4581,
+        "reasoning_tokens": 0
+      }
+    },
+    "4f3416cdcd60ce1ebc7567a6e950f4ba90470d91fb5f4cb2ce34dcd39a10fb87": {
+      "runtime_id": "4bd8240f2bd467377776fae94a7f58838df32c9ec5966649505f35b98157fd6e",
+      "injected_at": 1796091748.0820065,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 116.21466255187988,
+      "usage": {
+        "tokens": 314846,
+        "cost_usd": 0.043306106000000004,
+        "calls": 107,
+        "cost_reported_calls": 107,
+        "prompt_tokens": 298078,
+        "completion_tokens": 16768,
+        "reasoning_tokens": 0
+      }
+    },
+    "80b4295fbd53d86404ecab7323ba0ce142b10c42517b7edd0d3546df56c0b077": {
+      "runtime_id": "985e743a5c9e2a4e6bc2b9fa6756a3609a6481213cc0805dd6cac0fa7f2a58bb",
+      "injected_at": 1796091864.3050604,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 30.163917064666748,
+      "usage": {
+        "tokens": 81227,
+        "cost_usd": 0.008826205319999999,
+        "calls": 21,
+        "cost_reported_calls": 21,
+        "prompt_tokens": 78830,
+        "completion_tokens": 2397,
+        "reasoning_tokens": 0
+      }
+    },
+    "b12b6e7ea3206a00ecc4e3e58334f04a77579cbd067d009ec2e665d69b050889": {
+      "runtime_id": "ea3379f6d19e844c1cd0ee85ca77a8487c7f99b27bcdf12874c28ff2c9895e68",
+      "injected_at": 1796091894.4832373,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 30.076404333114624,
+      "usage": {
+        "tokens": 105816,
+        "cost_usd": 0.009097986399999999,
+        "calls": 18,
+        "cost_reported_calls": 18,
+        "prompt_tokens": 102601,
+        "completion_tokens": 3215,
+        "reasoning_tokens": 0
+      }
+    },
+    "e1698167cc6ab26dd7b881a44c79a188a90f80f3ede820e731bb24622d4e448c": {
+      "runtime_id": "808ed52a31ed01a1523d01d31095986cec0ee868f23e71903f521d5ddfdc3141",
+      "injected_at": 1796091924.5693998,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 50.87434530258179,
+      "usage": {
+        "tokens": 93920,
+        "cost_usd": 0.011495265239999995,
+        "calls": 53,
+        "cost_reported_calls": 53,
+        "prompt_tokens": 86581,
+        "completion_tokens": 7339,
+        "reasoning_tokens": 0
+      }
+    },
+    "7fb6f8e1e2f0fede8f8dd96e3264859ac0f568165572f01182924099c2aa077c": {
+      "runtime_id": "c63798387da34319be16fda4723df288a7f9c82b93572893609080ec7b12a0aa",
+      "injected_at": 1796091975.453258,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 24.315998554229736,
+      "usage": {
+        "tokens": 60291,
+        "cost_usd": 0.00844970208,
+        "calls": 22,
+        "cost_reported_calls": 22,
+        "prompt_tokens": 57436,
+        "completion_tokens": 2855,
+        "reasoning_tokens": 0
+      }
+    },
+    "5b0d68ba5fbfcf62570d6c0f77b8d83c446568890edc85525c411cf09a3b9a04": {
+      "runtime_id": "4a12730880e7084396dc9c01b5e7bbf316e81b7d220f029712b3eb1c92c1f01e",
+      "injected_at": 1796091999.7819347,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 46.590922832489014,
+      "usage": {
+        "tokens": 116226,
+        "cost_usd": 0.008987940679999999,
+        "calls": 31,
+        "cost_reported_calls": 31,
+        "prompt_tokens": 113331,
+        "completion_tokens": 2895,
+        "reasoning_tokens": 0
+      }
+    },
+    "99de9e9e4c70c3f0cf9df97ea03e15e7dd7448e2aefd296331794c078ba0e1a9": {
+      "runtime_id": "82fb359f34f19f3d0de08572bd6332eff2f2ade4596f05b139051274437d5ab6",
+      "injected_at": 1796092046.3980696,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 42.94689917564392,
+      "usage": {
+        "tokens": 168060,
+        "cost_usd": 0.0175458952,
+        "calls": 44,
+        "cost_reported_calls": 44,
+        "prompt_tokens": 161182,
+        "completion_tokens": 6878,
+        "reasoning_tokens": 0
+      }
+    },
+    "b622243b309b18db73b59296a706fc54475bf1f6fb08f22b0d5f18e6ecbea261": {
+      "runtime_id": "67a6605fe4ef3d47891729d05940efa4f0769d0ea5c0d0fde78dc34161a97b7c",
+      "injected_at": 1796092089.3573046,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 32.065492391586304,
+      "usage": {
+        "tokens": 170732,
+        "cost_usd": 0.017473190399999998,
+        "calls": 37,
+        "cost_reported_calls": 37,
+        "prompt_tokens": 165926,
+        "completion_tokens": 4806,
+        "reasoning_tokens": 0
+      }
+    },
+    "f9343678ab052a20cd4cab484141134141d113b20ef12d365c4f8c66113b46f7": {
+      "runtime_id": "930eecc6b44c50a897a76214df05e988995a6d4046a6629c5174b4f5afa5f262",
+      "injected_at": 1796092121.431669,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news",
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.55,
+      "queue_attempts": 1,
+      "write_lag_seconds": 114.94721150398254,
+      "usage": {
+        "tokens": 244937,
+        "cost_usd": 0.03267312929999999,
+        "calls": 116,
+        "cost_reported_calls": 116,
+        "prompt_tokens": 227706,
+        "completion_tokens": 17231,
+        "reasoning_tokens": 0
+      }
+    },
+    "a91dcd5be4c8758e5e5d0b1e9b335689c7a548443f95c3747a3d4e24758daeb5": {
+      "runtime_id": "26834bda17873c808a7a25cbf0e0075f4fcf58640e7bfbe8b01aae31bfc75f26",
+      "injected_at": 1796092236.3945646,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 98.94409775733948,
+      "usage": {
+        "tokens": 271915,
+        "cost_usd": 0.03361046046000001,
+        "calls": 140,
+        "cost_reported_calls": 140,
+        "prompt_tokens": 252034,
+        "completion_tokens": 19881,
+        "reasoning_tokens": 0
+      }
+    },
+    "054e8d678a39b5e5b399c61e32faeda1ee103fbfaf5ba199dbc7b4aed2488a12": {
+      "runtime_id": "0f0e3b910d5f6cebb5cee990c86c2afe26ec4df9b0b1cad85051952f46751607",
+      "injected_at": 1796092335.3839674,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.55,
+      "queue_attempts": 1,
+      "write_lag_seconds": 27.801440000534058,
+      "usage": {
+        "tokens": 87476,
+        "cost_usd": 0.008881747539999998,
+        "calls": 27,
+        "cost_reported_calls": 27,
+        "prompt_tokens": 83835,
+        "completion_tokens": 3641,
+        "reasoning_tokens": 0
+      }
+    },
+    "c7708a0929b01374ff889e603fe9946a34b825bc478f266e3950bd019472f2a5": {
+      "runtime_id": "e0109e9ce243a6fafd30439b47c6109f9ba96087b5a37b8fb6f15520e1246ecc",
+      "injected_at": 1796092363.1944704,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.8,
+      "queue_attempts": 1,
+      "write_lag_seconds": 54.710508584976196,
+      "usage": {
+        "tokens": 133878,
+        "cost_usd": 0.016679169079999997,
+        "calls": 61,
+        "cost_reported_calls": 61,
+        "prompt_tokens": 125846,
+        "completion_tokens": 8032,
+        "reasoning_tokens": 0
+      }
+    },
+    "adb6bb8bc0896d8c572acbbcb4d34718c0c069ab40f9032e47a03ccd9cba4ec1": {
+      "runtime_id": "ce966bc4b4598b476a4a2bcf63795c8b0c87520846b8eb095a30a266bdd5168a",
+      "injected_at": 1796092417.9220276,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.72,
+      "queue_attempts": 1,
+      "write_lag_seconds": 50.261319160461426,
+      "usage": {
+        "tokens": 193246,
+        "cost_usd": 0.021706995320000002,
+        "calls": 41,
+        "cost_reported_calls": 41,
+        "prompt_tokens": 187857,
+        "completion_tokens": 5389,
+        "reasoning_tokens": 0
+      }
+    },
+    "185889d3ce3dda885dc4d9a85c4895df996c24057fc0fd5322afc55fdd4c72ad": {
+      "runtime_id": "dbaf5cf65da15c10b4a6f14f1070e40df58d09d2151eb1ad4ca288471bbfe8ef",
+      "injected_at": 1796092468.2200358,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 26.013872861862183,
+      "usage": {
+        "tokens": 65749,
+        "cost_usd": 0.007921688179999999,
+        "calls": 18,
+        "cost_reported_calls": 18,
+        "prompt_tokens": 63451,
+        "completion_tokens": 2298,
+        "reasoning_tokens": 0
+      }
+    },
+    "904be74c369c5aca07128b34b5b75d42e1604e00f0cadc1381c4d0f0d12926c6": {
+      "runtime_id": "9633ff3833239ed51a9fa61edc2ae6a72d6a061b19c92bf4eab8be21b40602bd",
+      "injected_at": 1796092494.2424166,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.82,
+      "queue_attempts": 1,
+      "write_lag_seconds": 44.45638728141785,
+      "usage": {
+        "tokens": 119045,
+        "cost_usd": 0.012217110760000005,
+        "calls": 50,
+        "cost_reported_calls": 50,
+        "prompt_tokens": 114603,
+        "completion_tokens": 4442,
+        "reasoning_tokens": 0
+      }
+    },
+    "7a85fbb1e42a5762d291e6fecca24e63e628cb08d9af0f4a3f4a241dc78476f6": {
+      "runtime_id": "915424b2db72299683f41b12179e62731508a2f931e6c32192e1c3079b24aceb",
+      "injected_at": 1796092538.706742,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.8,
+      "queue_attempts": 1,
+      "write_lag_seconds": 64.77539658546448,
+      "usage": {
+        "tokens": 168531,
+        "cost_usd": 0.02065422988,
+        "calls": 57,
+        "cost_reported_calls": 57,
+        "prompt_tokens": 159467,
+        "completion_tokens": 9064,
+        "reasoning_tokens": 0
+      }
+    },
+    "4d5cc1c48e9c5d6dbc7f4e8e15ab18c2b733ae7d15058d5b1ffa93c115ccf83b": {
+      "runtime_id": "43977d93252933f6be7be79d0c1f980d3aef3b05338140ac49645c350f20ded7",
+      "injected_at": 1796092603.5050628,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.6,
+      "queue_attempts": 1,
+      "write_lag_seconds": 33.91872429847717,
+      "usage": {
+        "tokens": 86215,
+        "cost_usd": 0.00569025304,
+        "calls": 20,
+        "cost_reported_calls": 20,
+        "prompt_tokens": 83292,
+        "completion_tokens": 2923,
+        "reasoning_tokens": 0
+      }
+    },
+    "8f65181129c1b7f8a9e052504cb3b154562d29b1bfe8352356d441b85f7ac5f5": {
+      "runtime_id": "76906d00011373c5e50686df3b2ba5fe9a858eb700fad3fa869c0c843bb14b39",
+      "injected_at": 1796092637.433296,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.7,
+      "queue_attempts": 1,
+      "write_lag_seconds": 23.614510536193848,
+      "usage": {
+        "tokens": 76885,
+        "cost_usd": 0.008188397839999998,
+        "calls": 19,
+        "cost_reported_calls": 19,
+        "prompt_tokens": 74443,
+        "completion_tokens": 2442,
+        "reasoning_tokens": 0
+      }
+    },
+    "0f13c52215001e1cfe94665e190b551624627fbffca2ea6e929c070bd77d0e20": {
+      "runtime_id": "327f1902a069fb9e90d574759e871938a213da5f55089eb146cc61e309ae8134",
+      "injected_at": 1796092661.0667615,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.72,
+      "queue_attempts": 1,
+      "write_lag_seconds": 108.21927642822266,
+      "usage": {
+        "tokens": 484993,
+        "cost_usd": 0.05115731034000001,
+        "calls": 90,
+        "cost_reported_calls": 90,
+        "prompt_tokens": 468463,
+        "completion_tokens": 16530,
+        "reasoning_tokens": 0
+      }
+    },
+    "35329f2e247db09c0451d9f106f470ddca4024dfb6dd76437907db6ad67787ff": {
+      "runtime_id": "890c642c0cd0f6c4fe43af7421387f502c95c71e5730a6d7459d1fbe99cd0344",
+      "injected_at": 1796092769.298724,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 33.680495738983154,
+      "usage": {
+        "tokens": 160143,
+        "cost_usd": 0.017327737500000006,
+        "calls": 25,
+        "cost_reported_calls": 25,
+        "prompt_tokens": 157561,
+        "completion_tokens": 2582,
+        "reasoning_tokens": 0
+      }
+    },
+    "acb0bb57fbfb59366ef1c11699d8aefa7102bff01672088ff6a8a8a29ce4ce02": {
+      "runtime_id": "721ff49e995c6100117e5f1039a0951471b81621ce2ee17182267ef92e829377",
+      "injected_at": 1796092802.9874365,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 32.375391483306885,
+      "usage": {
+        "tokens": 179693,
+        "cost_usd": 0.015617617720000003,
+        "calls": 38,
+        "cost_reported_calls": 38,
+        "prompt_tokens": 175629,
+        "completion_tokens": 4064,
+        "reasoning_tokens": 0
+      }
+    },
+    "60ce7dcdc7a9185d693a82d67a4266c7841390d84d090be28f805ba4f411fc4d": {
+      "runtime_id": "8a543cf7e30e69ca8cbff85ff5cb543883f4afc1614c78bf8b2cbaeada70f311",
+      "injected_at": 1796092835.3717036,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.8,
+      "queue_attempts": 1,
+      "write_lag_seconds": 41.31099200248718,
+      "usage": {
+        "tokens": 113348,
+        "cost_usd": 0.017158392360000004,
+        "calls": 48,
+        "cost_reported_calls": 48,
+        "prompt_tokens": 105887,
+        "completion_tokens": 7461,
+        "reasoning_tokens": 0
+      }
+    },
+    "692eaf473852f2f09dcce1336ae22e836b23882381eb3d104a64037ad61e9500": {
+      "runtime_id": "71d72f9fc4c952c6ed1132c6af3bbeb4084d835e4485e71d0643f00c0461e7f5",
+      "injected_at": 1796092876.6930223,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 23.269506692886353,
+      "usage": {
+        "tokens": 64944,
+        "cost_usd": 0.006855534079999999,
+        "calls": 19,
+        "cost_reported_calls": 19,
+        "prompt_tokens": 62651,
+        "completion_tokens": 2293,
+        "reasoning_tokens": 0
+      }
+    },
+    "6d38920496a9f847158d2714d94aeda9ddc1061c252425f543c7f5e8466ea2d7": {
+      "runtime_id": "74b44b779c114ec2468dd61c6e887ca74a1ab390186da4883ebddc96e72fb90b",
+      "injected_at": 1796092899.9736412,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.97,
+      "queue_attempts": 1,
+      "write_lag_seconds": 85.30238938331604,
+      "usage": {
+        "tokens": 468748,
+        "cost_usd": 0.03232666084,
+        "calls": 63,
+        "cost_reported_calls": 63,
+        "prompt_tokens": 449947,
+        "completion_tokens": 18801,
+        "reasoning_tokens": 0
+      }
+    },
+    "990ed04afc2b8ad720dce0f885446b72a8d4de0f7e8b911df3135f0aa0368f42": {
+      "runtime_id": "6b95af0106a097f0368c20906f34e76abd5e60d550cbbb2c979014ac77604e19",
+      "injected_at": 1796092985.2875433,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 40.47430491447449,
+      "usage": {
+        "tokens": 267304,
+        "cost_usd": 0.020469110300000003,
+        "calls": 42,
+        "cost_reported_calls": 42,
+        "prompt_tokens": 260928,
+        "completion_tokens": 6376,
+        "reasoning_tokens": 0
+      }
+    },
+    "a86bd3921ee6552002fca2e439130bf0e92af422a64122993054674a2a72c55d": {
+      "runtime_id": "7b8dcd45ee50f6774316adb857f8fb4b210db539d4210e1a0fb45e67ec9b92ee",
+      "injected_at": 1796093025.7737262,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.78,
+      "queue_attempts": 1,
+      "write_lag_seconds": 101.81538319587708,
+      "usage": {
+        "tokens": 436554,
+        "cost_usd": 0.059964989100000025,
+        "calls": 97,
+        "cost_reported_calls": 97,
+        "prompt_tokens": 421710,
+        "completion_tokens": 14844,
+        "reasoning_tokens": 0
+      }
+    },
+    "fc43365ad835e7d7d715fe5bb6701f3fbbcf7038bbe5ed53b4022627a565861d": {
+      "runtime_id": "f237fb3c40032347724ca3fef909ccf2f98f23ea3a851714b215e3e443977017",
+      "injected_at": 1796093127.6075666,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 61.23184132575989,
+      "usage": {
+        "tokens": 432387,
+        "cost_usd": 0.03736163561999999,
+        "calls": 71,
+        "cost_reported_calls": 71,
+        "prompt_tokens": 422339,
+        "completion_tokens": 10048,
+        "reasoning_tokens": 0
+      }
+    },
+    "d4b078838b480fcdf2d5440cbd958f76b746030cea6e06454c09d079d2a4ff3c": {
+      "runtime_id": "1bf0d7ff70d0450040b915a69070aede645b269dfae975196199ec8ed1cdf6c6",
+      "injected_at": 1796093188.8896863,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.6,
+      "queue_attempts": 1,
+      "write_lag_seconds": 40.62904119491577,
+      "usage": {
+        "tokens": 118319,
+        "cost_usd": 0.013273327320000002,
+        "calls": 37,
+        "cost_reported_calls": 37,
+        "prompt_tokens": 113271,
+        "completion_tokens": 5048,
+        "reasoning_tokens": 0
+      }
+    },
+    "0cc91334623978a158d8953956f855f3acd88e198b1cb4cf73c2ede460a36fef": {
+      "runtime_id": "8c22467705518cb56c41b087ef0bd2e81dd69321640a1d6b894a0ca8794806ba",
+      "injected_at": 1796093229.5521452,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news",
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 69.16445875167847,
+      "usage": {
+        "tokens": 384435,
+        "cost_usd": 0.06793682248000002,
+        "calls": 69,
+        "cost_reported_calls": 69,
+        "prompt_tokens": 374791,
+        "completion_tokens": 9644,
+        "reasoning_tokens": 0
+      }
+    },
+    "afc6be23483e062927be4789ad0dd66c3d077bfc1e80312a8c0c2e7568353e77": {
+      "runtime_id": "b42b5caf99f90affc6d43f8587375debad256b336a94396c43dcdfb6f233585c",
+      "injected_at": 1796093298.7246397,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.55,
+      "queue_attempts": 1,
+      "write_lag_seconds": 20.543736219406128,
+      "usage": {
+        "tokens": 63474,
+        "cost_usd": 0.00775947032,
+        "calls": 16,
+        "cost_reported_calls": 16,
+        "prompt_tokens": 61799,
+        "completion_tokens": 1675,
+        "reasoning_tokens": 0
+      }
+    },
+    "2bd73c14019c05a6e0248016eab6d751f1a0820e6b94310d8ba8f05e8deabdce": {
+      "runtime_id": "4df18ef840b8e42479bdb9c4308acd445b9259d2514310056fc499b40cb766e6",
+      "injected_at": 1796093319.2870772,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 25.449992656707764,
+      "usage": {
+        "tokens": 67600,
+        "cost_usd": 0.00984458924,
+        "calls": 23,
+        "cost_reported_calls": 23,
+        "prompt_tokens": 63814,
+        "completion_tokens": 3786,
+        "reasoning_tokens": 0
+      }
+    },
+    "4e3f7c1cedcc50e5fda275e13be3505f56fa75499c4e92b3733fb5fb76404fab": {
+      "runtime_id": "22a8c0ac23a23312dbe4c41a0d86f702f0b4c1e73b0f91c6edf5d178990f70f0",
+      "injected_at": 1796093344.7532773,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 21.626200675964355,
+      "usage": {
+        "tokens": 51179,
+        "cost_usd": 0.006458834480000001,
+        "calls": 17,
+        "cost_reported_calls": 17,
+        "prompt_tokens": 49417,
+        "completion_tokens": 1762,
+        "reasoning_tokens": 0
+      }
+    },
+    "2b9dc50b9ae6189b7cb0f87344880bfaa7590cb4fbd647a802c8787188138324": {
+      "runtime_id": "bc0319cf9af40ea0e548edfab846b1d0ffd46172923a8d3158b2249039433d5b",
+      "injected_at": 1796093366.3969486,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news",
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.8,
+      "queue_attempts": 1,
+      "write_lag_seconds": 41.17741513252258,
+      "usage": {
+        "tokens": 218469,
+        "cost_usd": 0.024168156320000005,
+        "calls": 32,
+        "cost_reported_calls": 32,
+        "prompt_tokens": 214576,
+        "completion_tokens": 3893,
+        "reasoning_tokens": 0
+      }
+    },
+    "30589f0ec53590d9caa0274a226c6d03fab0b8c477971cbe6d8ea7a0b1392aea": {
+      "runtime_id": "a85ae0bf0c6d612bd60e4dca674f3f91b55e148f0aa063090ee2da27d9bdc514",
+      "injected_at": 1796093407.6037445,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.92,
+      "queue_attempts": 1,
+      "write_lag_seconds": 46.445189237594604,
+      "usage": {
+        "tokens": 304329,
+        "cost_usd": 0.05623340923999999,
+        "calls": 61,
+        "cost_reported_calls": 61,
+        "prompt_tokens": 295892,
+        "completion_tokens": 8437,
+        "reasoning_tokens": 0
+      }
+    },
+    "533549e56a3ee83c872b10b12545a5f62f12113f9ead2e3448856f18c710fdea": {
+      "runtime_id": "8a6fb9cdc9113f9778619872b34f67c6fb0094351208b598582c1cc5889f318e",
+      "injected_at": 1796093454.108425,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 27.15493679046631,
+      "usage": {
+        "tokens": 168772,
+        "cost_usd": 0.020046830479999996,
+        "calls": 21,
+        "cost_reported_calls": 21,
+        "prompt_tokens": 166321,
+        "completion_tokens": 2451,
+        "reasoning_tokens": 0
+      }
+    },
+    "6c9efc491c588c786390c2e9317bff72e56faddc25fb0e082a90b50805fc35fb": {
+      "runtime_id": "a6256623e9bc8617a7f83da3e7fa6a4361c4ed57ea0789aba212dc92cafc3c77",
+      "injected_at": 1796093481.2839262,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 38.90369629859924,
+      "usage": {
+        "tokens": 170315,
+        "cost_usd": 0.02031638944,
+        "calls": 30,
+        "cost_reported_calls": 30,
+        "prompt_tokens": 166625,
+        "completion_tokens": 3690,
+        "reasoning_tokens": 0
+      }
+    },
+    "75ee4f31c6181f87deb587c5c0aabee0762ed7058ee60d01aa78fb9ecf6b4644": {
+      "runtime_id": "dda5df41b0555704f940dc82bba095284482a49f7f67c09b47a36b163665ca42",
+      "injected_at": 1796093520.2022529,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 44.18254733085632,
+      "usage": {
+        "tokens": 216120,
+        "cost_usd": 0.030388626059999996,
+        "calls": 46,
+        "cost_reported_calls": 46,
+        "prompt_tokens": 209598,
+        "completion_tokens": 6522,
+        "reasoning_tokens": 0
+      }
+    },
+    "c4bbb8b3ce671cbfb43738fab7b6cd1d90121e7344178e3621cdb0e351550144": {
+      "runtime_id": "9752b48ba3e8ed0df6490ca171b3d1a66271863103653e5f605d42c795371f00",
+      "injected_at": 1796093564.4320383,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.7,
+      "queue_attempts": 1,
+      "write_lag_seconds": 116.8331446647644,
+      "usage": {
+        "tokens": 576259,
+        "cost_usd": 0.09850277739999999,
+        "calls": 85,
+        "cost_reported_calls": 85,
+        "prompt_tokens": 544772,
+        "completion_tokens": 31487,
+        "reasoning_tokens": 0
+      }
+    },
+    "f22f6caccdc3acf3d4ec2082ccce1f82e723aa04701fc7f6336dbce187c0e950": {
+      "runtime_id": "184456d2e541b45b3d5f9a932da156020fd9431b57b6da46ba42630f03043343",
+      "injected_at": 1796093681.277589,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 98.78268837928772,
+      "usage": {
+        "tokens": 412583,
+        "cost_usd": 0.034837977180000014,
+        "calls": 114,
+        "cost_reported_calls": 114,
+        "prompt_tokens": 395051,
+        "completion_tokens": 17532,
+        "reasoning_tokens": 0
+      }
+    },
+    "b64c2e063a2e875e36fd7c5d02f75b57f6fba73c1e96016a6144781a22f0aa3a": {
+      "runtime_id": "a995b77117fa567bae101c62dd3d339618a9b72508784eaf52bfcc798f239654",
+      "injected_at": 1796093780.071532,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 97.94409322738647,
+      "usage": {
+        "tokens": 476083,
+        "cost_usd": 0.06734373655999998,
+        "calls": 129,
+        "cost_reported_calls": 129,
+        "prompt_tokens": 457667,
+        "completion_tokens": 18416,
+        "reasoning_tokens": 0
+      }
+    },
+    "c88e556cdb1cdbecb17c6cf6b0ee293d9e62037884354a0e1fb95a73b09628e2": {
+      "runtime_id": "dd1939e0eb5ab27b66685561583c0f23194c7221f67eacc0eb00f0dacf3e96ae",
+      "injected_at": 1796093878.0642679,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 47.989190101623535,
+      "usage": {
+        "tokens": 225674,
+        "cost_usd": 0.027743513259999998,
+        "calls": 44,
+        "cost_reported_calls": 44,
+        "prompt_tokens": 219387,
+        "completion_tokens": 6287,
+        "reasoning_tokens": 0
+      }
+    },
+    "bbb7958f9bc3bd3f5fcdd4747eda950db26cf3eb00c6c3f2e9911309f4a300a1": {
+      "runtime_id": "6607274c4b2fb686bc0ec9a0af6023b26fb2148bc9447cebf742603e3e3c23c5",
+      "injected_at": 1796093926.0631373,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.6,
+      "queue_attempts": 1,
+      "write_lag_seconds": 47.893592834472656,
+      "usage": {
+        "tokens": 182208,
+        "cost_usd": 0.023447560379999996,
+        "calls": 77,
+        "cost_reported_calls": 77,
+        "prompt_tokens": 175300,
+        "completion_tokens": 6908,
+        "reasoning_tokens": 0
+      }
+    },
+    "16e9a090828cb3a7ecbc2f8c661b5bb913678d8e8a41c186247a12594bcc1950": {
+      "runtime_id": "314a0d5166ebce33e077be03c174c6f06f7497493e280bc8eb76e3f79794183e",
+      "injected_at": 1796093973.970093,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 90.21127414703369,
+      "usage": {
+        "tokens": 369982,
+        "cost_usd": 0.04981385268000002,
+        "calls": 80,
+        "cost_reported_calls": 80,
+        "prompt_tokens": 356290,
+        "completion_tokens": 13692,
+        "reasoning_tokens": 0
+      }
+    },
+    "b9715cb4956b68865bf76e3d6c33543ee69785d5d2bd08283d5d3779801c72f2": {
+      "runtime_id": "1ceb74f82e085f8a502167d7650f66f96894592b5d0766ad359534e6df22fe60",
+      "injected_at": 1796094064.1925373,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 83.21140837669373,
+      "usage": {
+        "tokens": 377673,
+        "cost_usd": 0.04051587896,
+        "calls": 54,
+        "cost_reported_calls": 54,
+        "prompt_tokens": 364367,
+        "completion_tokens": 13306,
+        "reasoning_tokens": 0
+      }
+    },
+    "bebdd72f4ceb40ef5a25f32e193cdc285af87922af131f83d6baac21a61d22b0": {
+      "runtime_id": "977599c6851b1c71b4dcae470ae2397767505220a5f7571a28bbc5b8bf492a19",
+      "injected_at": 1796094147.414698,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 44.568079233169556,
+      "usage": {
+        "tokens": 213819,
+        "cost_usd": 0.011156180640000003,
+        "calls": 45,
+        "cost_reported_calls": 45,
+        "prompt_tokens": 209860,
+        "completion_tokens": 3959,
+        "reasoning_tokens": 0
+      }
+    },
+    "ed092e93db5f17d4aca915b6e80a3aca958e7c984a43e19040c959ae05ca677f": {
+      "runtime_id": "ec04ed002913beb1b8326d43cedfcc42a139da9a2b03851b889b2428404cdfb2",
+      "injected_at": 1796094191.99287,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 53.60430884361267,
+      "usage": {
+        "tokens": 366653,
+        "cost_usd": 0.042483875360000006,
+        "calls": 56,
+        "cost_reported_calls": 56,
+        "prompt_tokens": 357638,
+        "completion_tokens": 9015,
+        "reasoning_tokens": 0
+      }
+    },
+    "04993caf723bf947093ffd7cb1701bc7fa06ef093d3f5d995a9f78b6b2ff4171": {
+      "runtime_id": "abb27a2ea548ab7b211d5681acce2a818585d86a2408afa3e16a86068f0f3796",
+      "injected_at": 1796094245.60704,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news",
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.7,
+      "queue_attempts": 1,
+      "write_lag_seconds": 76.13301086425781,
+      "usage": {
+        "tokens": 325762,
+        "cost_usd": 0.03345913767999999,
+        "calls": 41,
+        "cost_reported_calls": 41,
+        "prompt_tokens": 320985,
+        "completion_tokens": 4777,
+        "reasoning_tokens": 0
+      }
+    },
+    "4d32cfb43a1f33f58e3880c506a4e6d1e2be1256fdb6b646313e5ca780b7cdb8": {
+      "runtime_id": "b2f4cfe9c2fd2cfa5c2fc42c6ee8c793d488713ffc44a0f1d49cad83b2b67512",
+      "injected_at": 1796094321.7494397,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.6,
+      "queue_attempts": 1,
+      "write_lag_seconds": 90.19436979293823,
+      "usage": {
+        "tokens": 302365,
+        "cost_usd": 0.03153730237999999,
+        "calls": 61,
+        "cost_reported_calls": 61,
+        "prompt_tokens": 296487,
+        "completion_tokens": 5878,
+        "reasoning_tokens": 0
+      }
+    },
+    "5fa2f857e1e2f466c5006bb776694a150c17f56d70c6671fbabebb53cfc8099a": {
+      "runtime_id": "d417cb7f459f0c62a5aceb1dcb876bf4f4b5437cfe87fc3374b8f4d2df53ab1a",
+      "injected_at": 1796094411.9626985,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 51.037450551986694,
+      "usage": {
+        "tokens": 306702,
+        "cost_usd": 0.02378576728,
+        "calls": 46,
+        "cost_reported_calls": 46,
+        "prompt_tokens": 300150,
+        "completion_tokens": 6552,
+        "reasoning_tokens": 0
+      }
+    },
+    "e90047ddd8a8e1eab04380a38ba7c4719698ca34ba571d1f15f262ac4353d9c2": {
+      "runtime_id": "547d254d1302bcf4851f07d1691ecaf432e5c6ad05875a83858f9f1ef27a09e0",
+      "injected_at": 1796094463.01415,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 47.62866497039795,
+      "usage": {
+        "tokens": 143234,
+        "cost_usd": 0.019446551020000008,
+        "calls": 36,
+        "cost_reported_calls": 36,
+        "prompt_tokens": 138784,
+        "completion_tokens": 4450,
+        "reasoning_tokens": 0
+      }
+    },
+    "62dae3fa9fdbfc1e285d25e8a2311ff6d9cd1063c7adbfeddd900f7f8b695601": {
+      "runtime_id": "e107cb64b8dcd941fdce6028957e9a3b3e9f6e9e355f6a1f89c74a307796ca6c",
+      "injected_at": 1796094510.6578412,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 39.913575887680054,
+      "usage": {
+        "tokens": 193978,
+        "cost_usd": 0.03580431124,
+        "calls": 47,
+        "cost_reported_calls": 47,
+        "prompt_tokens": 186557,
+        "completion_tokens": 7421,
+        "reasoning_tokens": 0
+      }
+    },
+    "0e8e1a038107f533fff2af164e6c69aa9b35227f98e74293f9ba6862a0dd5c85": {
+      "runtime_id": "b5ac192f01f765e146a9cb2d69c698a2d767e547972a51fb7d2ce6eb80616382",
+      "injected_at": 1796094550.596157,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news",
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.7,
+      "queue_attempts": 1,
+      "write_lag_seconds": 82.55574584007263,
+      "usage": {
+        "tokens": 427517,
+        "cost_usd": 0.038653178219999994,
+        "calls": 86,
+        "cost_reported_calls": 86,
+        "prompt_tokens": 415625,
+        "completion_tokens": 11892,
+        "reasoning_tokens": 0
+      }
+    },
+    "9fcaeedc9708cea93a1c2b876f124f647ad5f10f4af1401b8de4256123844892": {
+      "runtime_id": "15e64a9665afde07d07f7c0d183a153c852f726095ac4e3f66b24fe82f67099c",
+      "injected_at": 1796094633.2153397,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.78,
+      "queue_attempts": 1,
+      "write_lag_seconds": 49.16494584083557,
+      "usage": {
+        "tokens": 167006,
+        "cost_usd": 0.019151213079999996,
+        "calls": 47,
+        "cost_reported_calls": 47,
+        "prompt_tokens": 160822,
+        "completion_tokens": 6184,
+        "reasoning_tokens": 0
+      }
+    },
+    "378b27e8577fe9de8595f8d763dfcf5f452b9d6d15d51c6ba90bfe8a7aecc98d": {
+      "runtime_id": "10b020f30a6ffa0c90eb0feede1d89db9284af1ad6b75fd7473b40e35879382b",
+      "injected_at": 1796094682.4070814,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 38.29248809814453,
+      "usage": {
+        "tokens": 150521,
+        "cost_usd": 0.020474311739999997,
+        "calls": 44,
+        "cost_reported_calls": 44,
+        "prompt_tokens": 144637,
+        "completion_tokens": 5884,
+        "reasoning_tokens": 0
+      }
+    },
+    "532cf528c4a38417cb72dbffd16869bdbbd330f3ea4b195eac7b51eb7961d162": {
+      "runtime_id": "4c6b0196fcf01405fb3536db4b073837d332a300a1af8fbe14e3372020be02dc",
+      "injected_at": 1796094720.7114995,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.7,
+      "queue_attempts": 1,
+      "write_lag_seconds": 40.35336112976074,
+      "usage": {
+        "tokens": 135561,
+        "cost_usd": 0.014427533299999996,
+        "calls": 45,
+        "cost_reported_calls": 45,
+        "prompt_tokens": 130865,
+        "completion_tokens": 4696,
+        "reasoning_tokens": 0
+      }
+    },
+    "4729dbddfbc0e8991109a7aba0386da7e12b30a53670d23d88a92803660c5b43": {
+      "runtime_id": "d6fc3e4ce6e9fe938c2481bfdca6ba0a9558f17570e15f72e1bc74867d4c2cad",
+      "injected_at": 1796094761.0983508,
+      "status": "unsorted",
+      "bubbles": [],
+      "route_confidence": 0.1,
+      "queue_attempts": 1,
+      "write_lag_seconds": null,
+      "usage": {
+        "tokens": 736,
+        "cost_usd": 0.000152295,
+        "calls": 1,
+        "cost_reported_calls": 1,
+        "prompt_tokens": 721,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      }
+    },
+    "0d1c4470ce9cca719de1a68021d2ba56150a5d2fb61a4245bebc4dee8e68448a": {
+      "runtime_id": "39679adf99ad0ebb27bf394a1ddf10f14f365410ef20301e0cfd29628135dce7",
+      "injected_at": 1796094762.4112844,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.55,
+      "queue_attempts": 1,
+      "write_lag_seconds": 92.08326292037964,
+      "usage": {
+        "tokens": 170122,
+        "cost_usd": 0.021017904539999993,
+        "calls": 74,
+        "cost_reported_calls": 74,
+        "prompt_tokens": 159674,
+        "completion_tokens": 10448,
+        "reasoning_tokens": 0
+      }
+    },
+    "4f4e68d2920712b67e0446669b0c51698cbcef7d4006e0334a9f5879210d1876": {
+      "runtime_id": "cbf68671bbf357dd27eb919e4cf776bdd55923d05e82916771e90b193c30cb99",
+      "injected_at": 1796094854.5044312,
+      "status": "unsorted",
+      "bubbles": [],
+      "route_confidence": 0.1,
+      "queue_attempts": 1,
+      "write_lag_seconds": null,
+      "usage": {
+        "tokens": 720,
+        "cost_usd": 5.7375e-05,
+        "calls": 1,
+        "cost_reported_calls": 1,
+        "prompt_tokens": 705,
+        "completion_tokens": 15,
+        "reasoning_tokens": 0
+      }
+    },
+    "4e764a474ce29b03ba6069b889106e09e8e809d1368e5b7031f25654df1bb1b2": {
+      "runtime_id": "da9aacec710b42c482f20f61eed74e046235d297b68568ac77f88691b19c1203",
+      "injected_at": 1796094855.6480997,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news",
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.6,
+      "queue_attempts": 1,
+      "write_lag_seconds": 54.738996744155884,
+      "usage": {
+        "tokens": 159995,
+        "cost_usd": 0.015083851240000005,
+        "calls": 48,
+        "cost_reported_calls": 48,
+        "prompt_tokens": 153868,
+        "completion_tokens": 6127,
+        "reasoning_tokens": 0
+      }
+    },
+    "8a420c89e39394a457ce9afc154d53cab671514ad6fcf75c7e80561f05e2faa1": {
+      "runtime_id": "5762ec8b9404525ae9ad103a53f37b1c6fd134e9a8ccd6f5d4a14f9c1922740d",
+      "injected_at": 1796094910.398341,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 28.79559302330017,
+      "usage": {
+        "tokens": 86597,
+        "cost_usd": 0.010644276900000003,
+        "calls": 31,
+        "cost_reported_calls": 31,
+        "prompt_tokens": 82782,
+        "completion_tokens": 3815,
+        "reasoning_tokens": 0
+      }
+    },
+    "5569f5b3b7b0babd9b01deee62482c90900ef70fac1a631d62471fe9ccb4cd96": {
+      "runtime_id": "e2bd9a1e5b45c88bda0c2eafbbb26e3bd230e5daf59624340da5c8c47fff012b",
+      "injected_at": 1796094939.2150555,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.7,
+      "queue_attempts": 1,
+      "write_lag_seconds": 28.561139345169067,
+      "usage": {
+        "tokens": 85309,
+        "cost_usd": 0.011652607139999998,
+        "calls": 23,
+        "cost_reported_calls": 23,
+        "prompt_tokens": 82421,
+        "completion_tokens": 2888,
+        "reasoning_tokens": 0
+      }
+    },
+    "939a45abea94969be385ebcde7c5920deab6d3a88414947961de03e915371404": {
+      "runtime_id": "e84afbfa806b5fe81a8de66b88a745bd92daff337b44619b9ab2a8d8c2ca69a6",
+      "injected_at": 1796094967.7940001,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news",
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 51.556077003479004,
+      "usage": {
+        "tokens": 230163,
+        "cost_usd": 0.02721274184000001,
+        "calls": 37,
+        "cost_reported_calls": 37,
+        "prompt_tokens": 225735,
+        "completion_tokens": 4428,
+        "reasoning_tokens": 0
+      }
+    },
+    "f67d2b7fe89fe2bcca2180f6aa1502531b8ed761e01ea624c8a04720b925230d": {
+      "runtime_id": "083b0e157ea12157a9403ae459416f8eb007ed5dbe93492dfdb5cf7d4b07a49b",
+      "injected_at": 1796095019.3607557,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 17.537925243377686,
+      "usage": {
+        "tokens": 60467,
+        "cost_usd": 0.00466006012,
+        "calls": 11,
+        "cost_reported_calls": 11,
+        "prompt_tokens": 59278,
+        "completion_tokens": 1189,
+        "reasoning_tokens": 0
+      }
+    },
+    "d0e52276205316d453ba08371616812095c1468add58122ebe65c082356a3354": {
+      "runtime_id": "22fa772752e1ce53f8e303349c6c79e6bae5a8566f3e31b8f9caaa472c823968",
+      "injected_at": 1796095036.9130213,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 36.491554260253906,
+      "usage": {
+        "tokens": 220286,
+        "cost_usd": 0.022439494120000004,
+        "calls": 25,
+        "cost_reported_calls": 25,
+        "prompt_tokens": 217167,
+        "completion_tokens": 3119,
+        "reasoning_tokens": 0
+      }
+    },
+    "fd7933fb4e2efd78dbd589bde0d7ea156221ca94605679b322f6bf83adcb4c2e": {
+      "runtime_id": "f46c822c0bcf330c65a6be25abe92d63cb38a7ac621eb692bfd4288176fa2d64",
+      "injected_at": 1796095073.4151487,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 77.38756895065308,
+      "usage": {
+        "tokens": 215679,
+        "cost_usd": 0.02560371178,
+        "calls": 75,
+        "cost_reported_calls": 75,
+        "prompt_tokens": 196551,
+        "completion_tokens": 19128,
+        "reasoning_tokens": 0
+      }
+    },
+    "37222495b652481a3b0de18d8d13ec0a3ced27d56b96f539a90c00e760754034": {
+      "runtime_id": "b619e11fd1dc1c466e74ea53552dd919704ed43953326867b84e7e15be8340c0",
+      "injected_at": 1796095150.8127778,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 26.38793444633484,
+      "usage": {
+        "tokens": 88665,
+        "cost_usd": 0.015878806319999998,
+        "calls": 22,
+        "cost_reported_calls": 22,
+        "prompt_tokens": 85891,
+        "completion_tokens": 2774,
+        "reasoning_tokens": 0
+      }
+    },
+    "f2134f2ff6829e0934fbb5a9feb919ee0e5aeff6307393f83e573d100af40833": {
+      "runtime_id": "ada4f2bff4b8fe46168170a9ee959fd770841943de6da0852556d5ed07044f73",
+      "injected_at": 1796095177.2248774,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 7.2629454135894775,
+      "usage": {
+        "tokens": 55559,
+        "cost_usd": 0.0043733204,
+        "calls": 6,
+        "cost_reported_calls": 6,
+        "prompt_tokens": 55148,
+        "completion_tokens": 411,
+        "reasoning_tokens": 0
+      }
+    },
+    "7b9fc55d9e7385ea759c186d1f62be95db784a36f2b644c017d0335a82516c73": {
+      "runtime_id": "7f4099158ba4e5c34b5cb98c4e7729ebe9045d0b65442c4ba61efb55629256f0",
+      "injected_at": 1796095184.5036814,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 13.760297060012817,
+      "usage": {
+        "tokens": 60841,
+        "cost_usd": 0.00505906244,
+        "calls": 9,
+        "cost_reported_calls": 9,
+        "prompt_tokens": 59946,
+        "completion_tokens": 895,
+        "reasoning_tokens": 0
+      }
+    },
+    "9eacbdd927bac319a716bf39c75faeec59bb3e0fefb3669a4cd7b20ddb07e96e": {
+      "runtime_id": "f3e041d6ea2f96216b6798b4bfbb21f3e5e0234068eceafc70129137d2547948",
+      "injected_at": 1796095198.2795317,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 40.4566752910614,
+      "usage": {
+        "tokens": 72800,
+        "cost_usd": 0.00431718204,
+        "calls": 24,
+        "cost_reported_calls": 24,
+        "prompt_tokens": 71238,
+        "completion_tokens": 1562,
+        "reasoning_tokens": 0
+      }
+    },
+    "162280b6537a6ba3dcd5c57cb41a427719616d69198202c0d78ca43c340159ec": {
+      "runtime_id": "adbec2356fe7b9b2e8fbcef51f1e3e51e3b1fab9d3da36a1418ea1fecff7e4c2",
+      "injected_at": 1796095238.764706,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.8,
+      "queue_attempts": 1,
+      "write_lag_seconds": 53.80027770996094,
+      "usage": {
+        "tokens": 200121,
+        "cost_usd": 0.030238582719999997,
+        "calls": 76,
+        "cost_reported_calls": 76,
+        "prompt_tokens": 189187,
+        "completion_tokens": 10934,
+        "reasoning_tokens": 0
+      }
+    },
+    "cefc09303bac0a09c7fcbd15f2680243a5ee4079e9358e01de52265ce2bdedd7": {
+      "runtime_id": "6a65d2527abb8bad35786990879d8ced3aec5dcd5a71f71bfb251ad8609fdc8b",
+      "injected_at": 1796095292.620639,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 30.8254292011261,
+      "usage": {
+        "tokens": 90338,
+        "cost_usd": 0.007817516919999998,
+        "calls": 41,
+        "cost_reported_calls": 41,
+        "prompt_tokens": 87535,
+        "completion_tokens": 2803,
+        "reasoning_tokens": 0
+      }
+    },
+    "61bb72095a30128be744dcb0607e80cb0658aeb1b33abc20a0432cf684bbc5db": {
+      "runtime_id": "0dcdf400d3504f4f2e992f596ca9572758e3bde3a3115b5c155624c6f8a0e4a2",
+      "injected_at": 1796095323.457602,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.98,
+      "queue_attempts": 1,
+      "write_lag_seconds": 17.34361696243286,
+      "usage": {
+        "tokens": 56607,
+        "cost_usd": 0.0038861639999999997,
+        "calls": 10,
+        "cost_reported_calls": 10,
+        "prompt_tokens": 55562,
+        "completion_tokens": 1045,
+        "reasoning_tokens": 0
+      }
+    },
+    "6bbb2a8b7c9d11813e2db157e2299cdd276de42083f971070d0f3a324ed37fbb": {
+      "runtime_id": "7e7df9a7c80d35fc377a251d2e8f982d53e858b04ad5f38f314c88dc49cd40ef",
+      "injected_at": 1796095340.812712,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 38.66633224487305,
+      "usage": {
+        "tokens": 84304,
+        "cost_usd": 0.011067330500000003,
+        "calls": 33,
+        "cost_reported_calls": 33,
+        "prompt_tokens": 80685,
+        "completion_tokens": 3619,
+        "reasoning_tokens": 0
+      }
+    },
+    "c2cadf01ae33f8990f0fe4cb2ba520dac1a3f4586a104e0a8b57a85a060095ea": {
+      "runtime_id": "06332ecaa432336fff4128efafbd7dca14b03aee637cb3956b7ae3f7a709caf1",
+      "injected_at": 1796095379.4914794,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 20.36880850791931,
+      "usage": {
+        "tokens": 49834,
+        "cost_usd": 0.005932277840000001,
+        "calls": 15,
+        "cost_reported_calls": 15,
+        "prompt_tokens": 47952,
+        "completion_tokens": 1882,
+        "reasoning_tokens": 0
+      }
+    },
+    "9553071426ca46d879df4053183f0e62bdf333a3989969bc3cd0f74ec5d6f4b2": {
+      "runtime_id": "e180539780f5ac9bc23fdadd7fe12532734074b4f602935929b8f51c0b858491",
+      "injected_at": 1796095399.8835726,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.98,
+      "queue_attempts": 1,
+      "write_lag_seconds": 21.757583618164062,
+      "usage": {
+        "tokens": 49987,
+        "cost_usd": 0.0053277531,
+        "calls": 25,
+        "cost_reported_calls": 25,
+        "prompt_tokens": 48062,
+        "completion_tokens": 1925,
+        "reasoning_tokens": 0
+      }
+    },
+    "a1da460c619401d4cfcbba32ea146e5dfa5c5dd486591cda957db4e7aef2ea4a": {
+      "runtime_id": "44cd7bb4393013bb7f7d6011eb39eb0047dba27b98aee704623c71b1b13fae68",
+      "injected_at": 1796095421.6673524,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 12.946316242218018,
+      "usage": {
+        "tokens": 48531,
+        "cost_usd": 0.0057556404,
+        "calls": 15,
+        "cost_reported_calls": 15,
+        "prompt_tokens": 46462,
+        "completion_tokens": 2069,
+        "reasoning_tokens": 0
+      }
+    },
+    "a3e4ef07d158b7b8446d3a2db1d94c0b8e60c68449b98795bfbb1c5f76bfee04": {
+      "runtime_id": "99ba43bf853099ba4cca04c3fca861658a09213049adfda0f08a35a510a0c46c",
+      "injected_at": 1796095434.6234114,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 8.243848323822021,
+      "usage": {
+        "tokens": 29371,
+        "cost_usd": 0.004692000000000001,
+        "calls": 10,
+        "cost_reported_calls": 10,
+        "prompt_tokens": 28222,
+        "completion_tokens": 1149,
+        "reasoning_tokens": 0
+      }
+    },
+    "259893e236f204c37b31de27898dc299bd46c8c542790aba6475add502c9cd2a": {
+      "runtime_id": "540ea690d9c5c055e66f56fd32fd3231503b6490000aea8be8258f2d1951bade",
+      "injected_at": 1796095442.8931446,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 34.130101442337036,
+      "usage": {
+        "tokens": 228759,
+        "cost_usd": 0.033494839979999996,
+        "calls": 41,
+        "cost_reported_calls": 41,
+        "prompt_tokens": 223447,
+        "completion_tokens": 5312,
+        "reasoning_tokens": 0
+      }
+    },
+    "af60f5ac895f01bfb9c7e606dadf2508ea16d9808daac4ed736f9d8a7f4e724f": {
+      "runtime_id": "2fd2a46c9293c1d4d3bc88ffaffab7c1ef612d61be4c29f35771a882f3cda655",
+      "injected_at": 1796095477.034282,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 62.1680212020874,
+      "usage": {
+        "tokens": 304107,
+        "cost_usd": 0.03235944610000001,
+        "calls": 60,
+        "cost_reported_calls": 60,
+        "prompt_tokens": 294859,
+        "completion_tokens": 9248,
+        "reasoning_tokens": 0
+      }
+    },
+    "dd3202e03bdaeed244093abcbae46df900f505304a0017977b38c93cd35ea572": {
+      "runtime_id": "eebcc929600151428a7d5dd35d70fcdf22bd520d504ffe239f9f707dd499a395",
+      "injected_at": 1796095539.2148564,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 25.000183820724487,
+      "usage": {
+        "tokens": 41061,
+        "cost_usd": 0.0043599863,
+        "calls": 16,
+        "cost_reported_calls": 16,
+        "prompt_tokens": 39041,
+        "completion_tokens": 2020,
+        "reasoning_tokens": 0
+      }
+    },
+    "0b4d895e86c1100206ed79e079058b1066734f54e5f38d81a8bb4f466af130f6": {
+      "runtime_id": "7ff6f753f0d2efdf135e4aa142a3e9560cd46d3f30e061a6686a14a2718d9fee",
+      "injected_at": 1796095564.228271,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 11.225567817687988,
+      "usage": {
+        "tokens": 35165,
+        "cost_usd": 0.0033593212000000003,
+        "calls": 13,
+        "cost_reported_calls": 13,
+        "prompt_tokens": 33733,
+        "completion_tokens": 1432,
+        "reasoning_tokens": 0
+      }
+    },
+    "27a499f3fef4a638274e99b3f34461ccb1574b578efb10ea4a9cec40116aded2": {
+      "runtime_id": "132b790eb542cb044fb7262ba496ed94747b450297a3134cef4246e2ff8cc140",
+      "injected_at": 1796095575.4743357,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.97,
+      "queue_attempts": 1,
+      "write_lag_seconds": 15.139882802963257,
+      "usage": {
+        "tokens": 41585,
+        "cost_usd": 0.004378569600000001,
+        "calls": 16,
+        "cost_reported_calls": 16,
+        "prompt_tokens": 39435,
+        "completion_tokens": 2150,
+        "reasoning_tokens": 0
+      }
+    },
+    "23512c6fd2eda728c8c50795e4232c803997860c0c960af587c3211c6f0460ab": {
+      "runtime_id": "344e3feafbd32e2bd3261873e67370bc59e64a4349a685a8f6827acc5f0a1446",
+      "injected_at": 1796095590.6237886,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 28.597191333770752,
+      "usage": {
+        "tokens": 50354,
+        "cost_usd": 0.00400962688,
+        "calls": 18,
+        "cost_reported_calls": 18,
+        "prompt_tokens": 47675,
+        "completion_tokens": 2679,
+        "reasoning_tokens": 0
+      }
+    },
+    "03018bb6e10503e95c6a82ad17c86d0c77c363a8cf10a6f5e303a9c9081b4724": {
+      "runtime_id": "cdc75f4538cc430b019002dad74aacec23aef57292200ccc0a4fb099cde2363a",
+      "injected_at": 1796095619.2355967,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 30.76812767982483,
+      "usage": {
+        "tokens": 44751,
+        "cost_usd": 0.0038091562000000007,
+        "calls": 20,
+        "cost_reported_calls": 20,
+        "prompt_tokens": 42269,
+        "completion_tokens": 2482,
+        "reasoning_tokens": 0
+      }
+    },
+    "d1ccfe31627c9fcae62ecdc09ff32ef571ac1778ca10f1dcd0cd3f9d90db9405": {
+      "runtime_id": "6876ec998ffa01fd06eb102d7a80b1df3a0700f4f40e7dcbddbacdcf18c205bf",
+      "injected_at": 1796095650.0139217,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 25.398942232131958,
+      "usage": {
+        "tokens": 48399,
+        "cost_usd": 0.005805522640000002,
+        "calls": 20,
+        "cost_reported_calls": 20,
+        "prompt_tokens": 45433,
+        "completion_tokens": 2966,
+        "reasoning_tokens": 0
+      }
+    },
+    "0b99019fac565aed8ff3d6351ea1122ef3cf884b3ff8ed494a13f017b9d87673": {
+      "runtime_id": "a18bbc62dc4b1946bdd3af72fccf8e2d6707864d39edeed5f97fb5c5a5a2bb27",
+      "injected_at": 1796095675.4233754,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance",
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.8,
+      "queue_attempts": 1,
+      "write_lag_seconds": 141.04302072525024,
+      "usage": {
+        "tokens": 531206,
+        "cost_usd": 0.06435754198,
+        "calls": 204,
+        "cost_reported_calls": 204,
+        "prompt_tokens": 497760,
+        "completion_tokens": 33446,
+        "reasoning_tokens": 0
+      }
+    },
+    "f5aca3fd3254ddeff838af8cf22f9adfd38880cda66e76d228dae00f99d992ab": {
+      "runtime_id": "3fa55b692272cebf8a099636cc571774965aa9fb5c3cf34ee49f9bd529d0cb53",
+      "injected_at": 1796095816.4784374,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 9.457599639892578,
+      "usage": {
+        "tokens": 19561,
+        "cost_usd": 0.0017850890000000001,
+        "calls": 7,
+        "cost_reported_calls": 7,
+        "prompt_tokens": 19018,
+        "completion_tokens": 543,
+        "reasoning_tokens": 0
+      }
+    },
+    "d7945a3213154ba8cb0c400b01c574000069c082371f3b197d519a5a5f0bab98": {
+      "runtime_id": "6d47a59ac9309700b23a6fccd9872088a0a57f4d5a38a36cb220e1d9d6159f36",
+      "injected_at": 1796095825.9559045,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 27.162475109100342,
+      "usage": {
+        "tokens": 31465,
+        "cost_usd": 0.0030510772,
+        "calls": 13,
+        "cost_reported_calls": 13,
+        "prompt_tokens": 30094,
+        "completion_tokens": 1371,
+        "reasoning_tokens": 0
+      }
+    },
+    "1c1eb3cd58a0db55566f432b339f7c341fdf5dc123cb00b6caae68981702157a": {
+      "runtime_id": "a961393df940874ac9f31e36bcd9510c7dbfaebbae993077e95d9873c8b785d1",
+      "injected_at": 1796095853.1292617,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 21.944705724716187,
+      "usage": {
+        "tokens": 37999,
+        "cost_usd": 0.0041935254,
+        "calls": 16,
+        "cost_reported_calls": 16,
+        "prompt_tokens": 36142,
+        "completion_tokens": 1857,
+        "reasoning_tokens": 0
+      }
+    },
+    "e2cb233c631cd546218bfafb5f06d88fd52ab035c17507ab5ce97193488fb741": {
+      "runtime_id": "f81efcb3f1273d34781f857df84ec8d71cb923a1cdf2a6924e4373946f1b7360",
+      "injected_at": 1796095875.0983627,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 6.42853569984436,
+      "usage": {
+        "tokens": 15459,
+        "cost_usd": 0.0011659279999999999,
+        "calls": 5,
+        "cost_reported_calls": 5,
+        "prompt_tokens": 15177,
+        "completion_tokens": 282,
+        "reasoning_tokens": 0
+      }
+    },
+    "db9ea866803b8d8ed413a70159f316e12d7cd5c85dc3ba01debd91d352bc9537": {
+      "runtime_id": "073b60345aeeea01d8e1a16bafa3df79b52d0d6d2d56fe9777cd23f1d53d037f",
+      "injected_at": 1796095881.5551932,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 18.120912075042725,
+      "usage": {
+        "tokens": 28431,
+        "cost_usd": 0.0037018287999999997,
+        "calls": 11,
+        "cost_reported_calls": 11,
+        "prompt_tokens": 27494,
+        "completion_tokens": 937,
+        "reasoning_tokens": 0
+      }
+    },
+    "0c60c54bc96a6464ba50c4bd68395015d7b6bc9cfa17691d54b9d946da70a458": {
+      "runtime_id": "cec6553fe0867b64972af0a2c3829c537a92f5dfb12ae3e78d7adfbc9075e645",
+      "injected_at": 1796095899.687375,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 21.00670027732849,
+      "usage": {
+        "tokens": 38214,
+        "cost_usd": 0.0072563426,
+        "calls": 14,
+        "cost_reported_calls": 14,
+        "prompt_tokens": 36336,
+        "completion_tokens": 1878,
+        "reasoning_tokens": 0
+      }
+    },
+    "843c7285d6f8a56638de83a2867e255d2016b3bbba55aee686ba845127647432": {
+      "runtime_id": "47c198fd7b5d2c10caa4dd3eb7f8460556377264174d7727aeb982d6d54bc443",
+      "injected_at": 1796095920.701924,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 14.030174970626831,
+      "usage": {
+        "tokens": 41760,
+        "cost_usd": 0.00473590444,
+        "calls": 19,
+        "cost_reported_calls": 19,
+        "prompt_tokens": 39462,
+        "completion_tokens": 2298,
+        "reasoning_tokens": 0
+      }
+    },
+    "50f9e45bf23a7cb7446aa83d146f1e97cc29640628c41e7adf58b98863907fb4": {
+      "runtime_id": "35db4a457025869fd1754db0fc5f2cb778563edcd6063b799b81510022659a94",
+      "injected_at": 1796095934.7467082,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.97,
+      "queue_attempts": 1,
+      "write_lag_seconds": 7.9325995445251465,
+      "usage": {
+        "tokens": 20688,
+        "cost_usd": 0.0028062138,
+        "calls": 7,
+        "cost_reported_calls": 7,
+        "prompt_tokens": 19982,
+        "completion_tokens": 706,
+        "reasoning_tokens": 0
+      }
+    },
+    "909c55121d14e8990e81cc131be3d9d0dcaa7ed1f640ea5a740b818e83455693": {
+      "runtime_id": "7f29ebaeba9103f9621dc0eb0199398f8796b2da293125b39e0ebf945c446c1b",
+      "injected_at": 1796095942.69984,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 13.303815364837646,
+      "usage": {
+        "tokens": 20802,
+        "cost_usd": 0.0029569364399999994,
+        "calls": 8,
+        "cost_reported_calls": 8,
+        "prompt_tokens": 20112,
+        "completion_tokens": 690,
+        "reasoning_tokens": 0
+      }
+    },
+    "be81cefa327d287bd0ec3bc5f57046523d2a4d8fee8047fbe25ae52f6397e56c": {
+      "runtime_id": "f4216af64fdeccce5b5ccce4051d36ac8fd9989ce2e08f686d1ac4c84f535033",
+      "injected_at": 1796095956.0115573,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 22.82627558708191,
+      "usage": {
+        "tokens": 32077,
+        "cost_usd": 0.0045309072,
+        "calls": 12,
+        "cost_reported_calls": 12,
+        "prompt_tokens": 30777,
+        "completion_tokens": 1300,
+        "reasoning_tokens": 0
+      }
+    },
+    "9509c40e72f112667a63e5add85e821959f8161c9de63978634c49b08c2d486a": {
+      "runtime_id": "7e164018acc927ec8f7d30daef2f82a431aab87448b175f8b869c26003c8e2c6",
+      "injected_at": 1796095978.8494036,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 21.629024505615234,
+      "usage": {
+        "tokens": 28010,
+        "cost_usd": 0.00287703892,
+        "calls": 11,
+        "cost_reported_calls": 11,
+        "prompt_tokens": 26885,
+        "completion_tokens": 1125,
+        "reasoning_tokens": 0
+      }
+    },
+    "ece95376dfb272ded3cb35b01f8861bb2862cfc7ffbdc43a5f6b6d07cca8a320": {
+      "runtime_id": "b5a52c68e74d1c8119f5c870cbc7e3d43f88e8a733088bcdee7989661fc4a0a7",
+      "injected_at": 1796096000.4880087,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 20.87195658683777,
+      "usage": {
+        "tokens": 35074,
+        "cost_usd": 0.00500806344,
+        "calls": 17,
+        "cost_reported_calls": 17,
+        "prompt_tokens": 33338,
+        "completion_tokens": 1736,
+        "reasoning_tokens": 0
+      }
+    },
+    "c3f489bef97ed382f16ec2acfcfaa807d88093203c76d098c9e49de927f04332": {
+      "runtime_id": "cd8c6e17832b33e29069d25f1b5aa79637a9a15d3287dd4d5b173afe974d1e52",
+      "injected_at": 1796096021.3701222,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.97,
+      "queue_attempts": 1,
+      "write_lag_seconds": 19.08967137336731,
+      "usage": {
+        "tokens": 37723,
+        "cost_usd": 0.004983035960000002,
+        "calls": 17,
+        "cost_reported_calls": 17,
+        "prompt_tokens": 35053,
+        "completion_tokens": 2670,
+        "reasoning_tokens": 0
+      }
+    },
+    "8fe66ac88dcbe72a0dc76b85d3c4d48c60b3496a870dfb3f66faa8333cab43e0": {
+      "runtime_id": "a162eb1967eb848d0eb0af480ae4fc54f15b9aee994a2b510ed1dcccb5562566",
+      "injected_at": 1796096040.4754148,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.97,
+      "queue_attempts": 1,
+      "write_lag_seconds": 20.481011152267456,
+      "usage": {
+        "tokens": 36501,
+        "cost_usd": 0.00351000648,
+        "calls": 17,
+        "cost_reported_calls": 17,
+        "prompt_tokens": 34654,
+        "completion_tokens": 1847,
+        "reasoning_tokens": 0
+      }
+    },
+    "614c6eed53c9e92bd8a3dd748d7c57b8fa00d06f57b0fea9d9c663ef3f1ce6fa": {
+      "runtime_id": "7531fb52c46b320c21e51877ea32aaf8d025a7b662cf4bbe3678bca4b93f1293",
+      "injected_at": 1796096060.9988956,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 6.242711067199707,
+      "usage": {
+        "tokens": 17195,
+        "cost_usd": 0.0015579516400000002,
+        "calls": 6,
+        "cost_reported_calls": 6,
+        "prompt_tokens": 16776,
+        "completion_tokens": 419,
+        "reasoning_tokens": 0
+      }
+    },
+    "6fe23e4d593de5edcb2b9916aff832943ebe4665aa780b8fb4edcb16cf2bd94d": {
+      "runtime_id": "09d70db1f39f59ad2a1b0f96f3df49d1d1dcfd925594f1a5f3ab633c0a6cfef9",
+      "injected_at": 1796096067.2659018,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 14.285078763961792,
+      "usage": {
+        "tokens": 29237,
+        "cost_usd": 0.00330357044,
+        "calls": 11,
+        "cost_reported_calls": 11,
+        "prompt_tokens": 27903,
+        "completion_tokens": 1334,
+        "reasoning_tokens": 0
+      }
+    },
+    "09f646c79f3b4f4dfd60058b876b58478101c0515ef7efe00515d28c4cbe8b80": {
+      "runtime_id": "0f8d8ef6ce42afcfe69c77fbcf23098ddffacc222bd6028e3116df6c3ac78d27",
+      "injected_at": 1796096081.5655625,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 19.622922897338867,
+      "usage": {
+        "tokens": 32123,
+        "cost_usd": 0.0038001595999999998,
+        "calls": 14,
+        "cost_reported_calls": 14,
+        "prompt_tokens": 30540,
+        "completion_tokens": 1583,
+        "reasoning_tokens": 0
+      }
+    },
+    "4c4dc338ea9a270ad0c6737f6c53aac04e83ce26753850de9ca2469f0a246649": {
+      "runtime_id": "c3ea54aa13f54f731452f2f57a0ecb91eb1a0750ca1e7d957e67dedced4c23d5",
+      "injected_at": 1796096101.1990392,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 20.645716667175293,
+      "usage": {
+        "tokens": 32560,
+        "cost_usd": 0.0027592092400000002,
+        "calls": 14,
+        "cost_reported_calls": 14,
+        "prompt_tokens": 31041,
+        "completion_tokens": 1519,
+        "reasoning_tokens": 0
+      }
+    },
+    "06177ac86f7671253d8df883e0e1b2f424c37d0abe361a3c2bf8d60365e4874b": {
+      "runtime_id": "8f3e0bb5da48c253958ad6d2dbc22c41f4e35f947eb052eb155871b7640f1d7d",
+      "injected_at": 1796096121.8582244,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 17.522725105285645,
+      "usage": {
+        "tokens": 24637,
+        "cost_usd": 0.002501726,
+        "calls": 10,
+        "cost_reported_calls": 10,
+        "prompt_tokens": 23685,
+        "completion_tokens": 952,
+        "reasoning_tokens": 0
+      }
+    },
+    "9d7eb9c66bf2ce344c35ee82990a3de770430c123e58984fd77391bd8a951b96": {
+      "runtime_id": "2b764ae24bf3a61992b4687cd68602051369cc909687b341e04a67c98eeedb3d",
+      "injected_at": 1796096139.3913255,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 18.015869855880737,
+      "usage": {
+        "tokens": 25588,
+        "cost_usd": 0.00326925204,
+        "calls": 10,
+        "cost_reported_calls": 10,
+        "prompt_tokens": 24528,
+        "completion_tokens": 1060,
+        "reasoning_tokens": 0
+      }
+    },
+    "1c37cfdd3cf4c75318759cece476c1651ae98e3e42d208c008c898d1153b7e9e": {
+      "runtime_id": "d12b13e795bc6d1eace7e7096ac16ad741d3d6678f2a8c142292d2372e6a10bd",
+      "injected_at": 1796096157.432269,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.75,
+      "queue_attempts": 1,
+      "write_lag_seconds": 29.70577359199524,
+      "usage": {
+        "tokens": 101367,
+        "cost_usd": 0.006868232899999999,
+        "calls": 20,
+        "cost_reported_calls": 20,
+        "prompt_tokens": 98858,
+        "completion_tokens": 2509,
+        "reasoning_tokens": 0
+      }
+    },
+    "5ee625bf0e74cf8c3c787bd66215fc443897dc769d25b258195b608ba0d0df7a": {
+      "runtime_id": "e4aa795b2b5f0872f77ca32060cf29b2b7900eb0ea028fb17c36016615f741b3",
+      "injected_at": 1796096187.1647441,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.9,
+      "queue_attempts": 1,
+      "write_lag_seconds": 44.882675647735596,
+      "usage": {
+        "tokens": 138291,
+        "cost_usd": 0.013733475680000003,
+        "calls": 50,
+        "cost_reported_calls": 50,
+        "prompt_tokens": 132951,
+        "completion_tokens": 5340,
+        "reasoning_tokens": 0
+      }
+    },
+    "6efa7d34961196a57a1382eaae17c4a64c6c4ae4c18b7082ab6492ec1d449bb2": {
+      "runtime_id": "b7667e01080357aae6292b7cc2022aacce0e231e3e540a3c93bd7c8c6fedbd4a",
+      "injected_at": 1796096232.0611763,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.92,
+      "queue_attempts": 1,
+      "write_lag_seconds": 36.73469519615173,
+      "usage": {
+        "tokens": 109744,
+        "cost_usd": 0.010594106740000001,
+        "calls": 38,
+        "cost_reported_calls": 38,
+        "prompt_tokens": 104987,
+        "completion_tokens": 4757,
+        "reasoning_tokens": 0
+      }
+    },
+    "830d165fb617f2834ab457283c7b98ed54da05d8a037571f1f653d5595bcb20e": {
+      "runtime_id": "3ec5a29963a63e7b75641e165ac34d1ef50d92e415ecb07eabc06cb3f5b0e745",
+      "injected_at": 1796096268.8104587,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 60.17001008987427,
+      "usage": {
+        "tokens": 247338,
+        "cost_usd": 0.028654728220000012,
+        "calls": 74,
+        "cost_reported_calls": 74,
+        "prompt_tokens": 236981,
+        "completion_tokens": 10357,
+        "reasoning_tokens": 0
+      }
+    },
+    "da5cc1136c7e124d299210ad7d03fe3954cb90fe81c89d4a6b2d56c63abf8207": {
+      "runtime_id": "4ceeda48d5a110b26d9af73eec01227cbbe87f516ba8fe3f60cde32263ff7069",
+      "injected_at": 1796096328.9978228,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 43.60630750656128,
+      "usage": {
+        "tokens": 117481,
+        "cost_usd": 0.010990290039999998,
+        "calls": 42,
+        "cost_reported_calls": 42,
+        "prompt_tokens": 113116,
+        "completion_tokens": 4365,
+        "reasoning_tokens": 0
+      }
+    },
+    "ea94630d241d08389f31391e9a33c3e69f93d89eb1e36f4356f15816450c0476": {
+      "runtime_id": "f6d69ba0946ce5c93782261da66c9c944f74200320205129e3468837e2f62c38",
+      "injected_at": 1796096372.6134236,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 33.98293972015381,
+      "usage": {
+        "tokens": 139684,
+        "cost_usd": 0.015680197040000003,
+        "calls": 46,
+        "cost_reported_calls": 46,
+        "prompt_tokens": 133512,
+        "completion_tokens": 6172,
+        "reasoning_tokens": 0
+      }
+    },
+    "70b6f0318659e76c576dc2b4f160b4212b80d2e21c3593f2cae6e4925be79a2e": {
+      "runtime_id": "60cfcb6683fa31efbee13da4e468d1290339c1d8e5599ec78349945c12f25ef1",
+      "injected_at": 1796096406.6163585,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.55,
+      "queue_attempts": 1,
+      "write_lag_seconds": 45.590192794799805,
+      "usage": {
+        "tokens": 144360,
+        "cost_usd": 0.013454165660000005,
+        "calls": 52,
+        "cost_reported_calls": 52,
+        "prompt_tokens": 137165,
+        "completion_tokens": 7195,
+        "reasoning_tokens": 0
+      }
+    },
+    "0c025868d83499a41c3c99b35857b558e495d62ea4a552c269a7e9288d2202d9": {
+      "runtime_id": "c25201cb4adaad6f509c08c772b2c0fd714d54a4a1e67299522e7bdf45cddd28",
+      "injected_at": 1796096452.4483366,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.97,
+      "queue_attempts": 1,
+      "write_lag_seconds": 24.682064533233643,
+      "usage": {
+        "tokens": 48079,
+        "cost_usd": 0.0048026471599999995,
+        "calls": 24,
+        "cost_reported_calls": 24,
+        "prompt_tokens": 45479,
+        "completion_tokens": 2600,
+        "reasoning_tokens": 0
+      }
+    },
+    "27b21c79dcb04ce27d3114357ff72294f374a0d9a1c23addd2952948f684c04e": {
+      "runtime_id": "7b36b91d54fd69eb5933a0eb345dddf92ab71d1d12d5d073c301122209a47e75",
+      "injected_at": 1796096501.4895906,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 20.24405574798584,
+      "usage": {
+        "tokens": 39793,
+        "cost_usd": 0.0029320364000000004,
+        "calls": 16,
+        "cost_reported_calls": 16,
+        "prompt_tokens": 38221,
+        "completion_tokens": 1572,
+        "reasoning_tokens": 0
+      }
+    },
+    "358b6cdcd776ed9d655838070e8f19d6ad5a2fe1d2fcfc586ceb4f12030fd235": {
+      "runtime_id": "741480bc92f79d1a56e8360b3aa41b423e528a12dab145587f62a1800fea1fa2",
+      "injected_at": 1796096533.5021267,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 10.321353197097778,
+      "usage": {
+        "tokens": 29370,
+        "cost_usd": 0.0051897485,
+        "calls": 10,
+        "cost_reported_calls": 10,
+        "prompt_tokens": 28278,
+        "completion_tokens": 1092,
+        "reasoning_tokens": 0
+      }
+    },
+    "957e8680803ad8738070f32300b148e17d369f32bc51240ca97850b3dcddf5cc": {
+      "runtime_id": "35290e95be4d164069bf29ae2c8e366512138dee2b1d83c9870b201756f04df9",
+      "injected_at": 1796096552.3610818,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 57.911824464797974,
+      "usage": {
+        "tokens": 262256,
+        "cost_usd": 0.021952371359999993,
+        "calls": 46,
+        "cost_reported_calls": 46,
+        "prompt_tokens": 255031,
+        "completion_tokens": 7225,
+        "reasoning_tokens": 0
+      }
+    },
+    "b2727e77c3e99a2c4d6793369a6e9a297d3c323e86290c216c198bdf906ca96b": {
+      "runtime_id": "7a5c83ae860535798ae7dd4af0229cd19ccf0a043164056d58e14dd715a82529",
+      "injected_at": 1796096652.5105913,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-finance"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 41.27170419692993,
+      "usage": {
+        "tokens": 159951,
+        "cost_usd": 0.014075691880000005,
+        "calls": 41,
+        "cost_reported_calls": 41,
+        "prompt_tokens": 154785,
+        "completion_tokens": 5166,
+        "reasoning_tokens": 0
+      }
+    },
+    "b8b52c864bb0447c7d335ed4b8484b50d21907e2cbc21a4e88a4614a66eb1769": {
+      "runtime_id": "365ccfe8a8f6bbe0a8e7c8915a59f4b1dbb2492150024ba903a55fe34ba8a278",
+      "injected_at": 1796096713.8185449,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-news"
+      ],
+      "route_confidence": 0.6,
+      "queue_attempts": 1,
+      "write_lag_seconds": 38.86885452270508,
+      "usage": {
+        "tokens": 78569,
+        "cost_usd": 0.0062847604399999995,
+        "calls": 15,
+        "cost_reported_calls": 15,
+        "prompt_tokens": 76537,
+        "completion_tokens": 2032,
+        "reasoning_tokens": 0
+      }
+    },
+    "bc277f198536389f5c29912ec0216b3022b2674e70e645578654dce8a6d13200": {
+      "runtime_id": "98271db5835e3a3b029fcdd9ee106074de138ad0f2c84c2b9d6b8ae11ad52ab2",
+      "injected_at": 1796096762.9489985,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 14.717046022415161,
+      "usage": {
+        "tokens": 17800,
+        "cost_usd": 0.0023961783999999994,
+        "calls": 7,
+        "cost_reported_calls": 7,
+        "prompt_tokens": 17459,
+        "completion_tokens": 341,
+        "reasoning_tokens": 0
+      }
+    },
+    "c161a6520afa0aac77ecb67809daabf2d1f6cf650b3e39ea2bace35e68bd9b44": {
+      "runtime_id": "60a28241c36bfc33a7ea18e5e5a82f9dd762eb9ec2e705c68bee1a8c9508e4e6",
+      "injected_at": 1796096784.516645,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.85,
+      "queue_attempts": 1,
+      "write_lag_seconds": 10.079543828964233,
+      "usage": {
+        "tokens": 25447,
+        "cost_usd": 0.0037152281999999993,
+        "calls": 9,
+        "cost_reported_calls": 9,
+        "prompt_tokens": 24458,
+        "completion_tokens": 989,
+        "reasoning_tokens": 0
+      }
+    },
+    "cd9a0000bf14536f61050273a6fcc184d1720de20b44bfc6f12df46eafafcff3": {
+      "runtime_id": "4d584894c85697599596d32b398d9557b8380498f8d90706b8003ec5a1e383ea",
+      "injected_at": 1796096812.5376546,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 18.100374937057495,
+      "usage": {
+        "tokens": 45394,
+        "cost_usd": 0.004662435000000001,
+        "calls": 17,
+        "cost_reported_calls": 17,
+        "prompt_tokens": 43234,
+        "completion_tokens": 2160,
+        "reasoning_tokens": 0
+      }
+    },
+    "db84505aa67f3532daa0f918101e50511ca6fb51f23b4ca0abb4eaaa5f4fbf97": {
+      "runtime_id": "7415e5948f2624750c6ee2794da2a9fc0f4c8580d5456a7660049f2cff924ff2",
+      "injected_at": 1796096850.9422364,
+      "status": "written",
+      "bubbles": [
+        "real-v2-test-research"
+      ],
+      "route_confidence": 0.95,
+      "queue_attempts": 1,
+      "write_lag_seconds": 23.84502100944519,
+      "usage": {
+        "tokens": 44352,
+        "cost_usd": 0.0042494666000000006,
+        "calls": 20,
+        "cost_reported_calls": 20,
+        "prompt_tokens": 41986,
+        "completion_tokens": 2366,
+        "reasoning_tokens": 0
+      }
+    }
+  },
+  "frozen": true,
+  "freshness": {
+    "0c025868d83499a41c3c99b35857b558e495d62ea4a552c269a7e9288d2202d9": {
+      "write_lag_seconds": 24.682064533233643,
+      "answerable_lag_seconds": 48.95388221740723,
+      "probes": [
+        {
+          "answer": "On the 480 benchmark RCPSP instances, graph-based A* proves optimality for all 480 instances, compared with 445 for best-first Branch-and-Bound under the same time and memory limits [1].",
+          "score": 2,
+          "rationale": "The answer correctly states that A* proves optimality for all 480 instances and best-first Branch-and-Bound proves optimality for 445 instances, matching the reference key facts exactly."
+        }
+      ]
+    },
+    "27b21c79dcb04ce27d3114357ff72294f374a0d9a1c23addd2952948f684c04e": {
+      "write_lag_seconds": 20.24405574798584,
+      "answerable_lag_seconds": 31.975027322769165,
+      "probes": [
+        {
+          "answer": "ForeSight predicts kernel execution time with a mean absolute percentage error (MAPE) of 8.3%, compared with 14.1% for the best baseline [1].",
+          "score": 2,
+          "rationale": "The answer accurately states that ForeSight predicts GPU kernel execution time with a mean absolute percentage error (MAPE) of 8.3%, and compares it to the best baseline model's MAPE of 14.1%. Both key facts from the reference answer are correctly included."
+        }
+      ]
+    },
+    "358b6cdcd776ed9d655838070e8f19d6ad5a2fe1d2fcfc586ceb4f12030fd235": {
+      "write_lag_seconds": 10.321353197097778,
+      "answerable_lag_seconds": 18.841247081756592,
+      "probes": [
+        {
+          "answer": "TopoVerus reaches 61.6% weighted-average Safe-Pass@1 and 72.2% weighted-average Safe-Pass@3 across seven Verus benchmarks with 471 problems [2].",
+          "score": 2,
+          "rationale": "The answer correctly states the weighted-average Safe-Pass@1 and Safe-Pass@3 percentages as 61.6% and 72.2% respectively, which matches the reference answer exactly. The additional detail about the number of benchmarks and problems does not contradict the key facts and is therefore acceptable."
+        }
+      ]
+    },
+    "957e8680803ad8738070f32300b148e17d369f32bc51240ca97850b3dcddf5cc": {
+      "write_lag_seconds": 57.911824464797974,
+      "answerable_lag_seconds": 100.12353372573853,
+      "probes": [
+        {
+          "answer": "The largest single tranche is the **$2,000,000,000 aggregate principal amount of 5.350% Notes due 2036** (the 2036 Fixed Rate Notes) [1].\n\nFor comparison, the other tranches issued that day were: $1,250,000,000 of 5.100% Notes due 2033 [1]; $1,000,000,000 each of 4.650% Notes due 2028, 4.900% Notes due 2031, and 4.750% Notes due 2029 [1]; $750,000,000 of Floating Rate Notes due 2029 [1]; and $500,000,000 of Floating Rate Notes due 2028 [1].\n\nNote: the context marks no preferred assertion among the issuance statements (no source meets the credibility threshold), but the listed tranche amounts are consistent and non-conflicting as to size.",
+          "score": 2,
+          "rationale": "The answer correctly identifies the largest single tranche as **$2,000,000,000 aggregate principal amount of 5.350% Notes due 2036**, which matches the reference answer **$2.0 billion of 5.350% Notes due 2036**. Both key facts, **$2,000,000,000** and **5.350% Notes due 2036**, are accurately included. The answer also provides additional context about other tranches issued on the same day, which is consistent with the reference and does not conflict with the key facts. Therefore, the answer fully meets the criteria for a score of 2."
+        }
+      ]
+    },
+    "b2727e77c3e99a2c4d6793369a6e9a297d3c323e86290c216c198bdf906ca96b": {
+      "write_lag_seconds": 41.27170419692993,
+      "answerable_lag_seconds": 61.290339946746826,
+      "probes": [
+        {
+          "answer": "Cisco raised its expectation for AI infrastructure revenue from hyperscalers to **$9B in FY27**, more than double the total for FY26 [1].",
+          "score": 2,
+          "rationale": "The answer correctly states that Cisco raised its expectation for AI infrastructure revenue from hyperscalers to $9B in FY27, which matches the reference answer and key facts provided."
+        }
+      ]
+    },
+    "b8b52c864bb0447c7d335ed4b8484b50d21907e2cbc21a4e88a4614a66eb1769": {
+      "write_lag_seconds": 38.86885452270508,
+      "answerable_lag_seconds": 49.06931924819946,
+      "probes": [
+        {
+          "answer": "In the third quarter of 2026 (July\u2013September), 97 IPR petitions were filed at the PTAB, compared with 327 petitions in the same period in 2025 [1].",
+          "score": 2,
+          "rationale": "The answer correctly states that 97 IPR petitions were filed in Q3 2026 and compares it to 327 petitions in Q3 2025, matching the reference key facts exactly."
+        }
+      ]
+    },
+    "bc277f198536389f5c29912ec0216b3022b2674e70e645578654dce8a6d13200": {
+      "write_lag_seconds": 14.717046022415161,
+      "answerable_lag_seconds": 21.52782106399536,
+      "probes": [
+        {
+          "answer": "The strongest frontier model passes every checklist item on 66.2% of tasks [1].",
+          "score": 2,
+          "rationale": "The answer correctly states that the strongest frontier model passes every checklist item on 66.2% of tasks, which matches the reference answer exactly."
+        }
+      ]
+    },
+    "c161a6520afa0aac77ecb67809daabf2d1f6cf650b3e39ea2bace35e68bd9b44": {
+      "write_lag_seconds": 10.079543828964233,
+      "answerable_lag_seconds": 27.967852115631104,
+      "probes": [
+        {
+          "answer": "For the same pair of unchanged models, the share of \"both are bad\" votes rose by **1.71 percentage points per month** on a mean of 17.1%, and by **1.91 percentage points per month in 2024** [1]. In fourteen pairs observed often in both 2023 and 2024, it rose in every one, from 15.5% to 23.3% [1]. The stronger model's share of decisive votes remained flat in 2024, indicating the drift is in evaluation rather than a ranking trend [1].",
+          "score": 1,
+          "rationale": "The answer correctly states that the share of 'both are bad' votes rose by 1.71 percentage points per month, which matches the key fact from the reference. However, it introduces additional information (e.g., 1.91 percentage points per month in 2024, fourteen pairs observed, etc.) that is not part of the key facts or the reference answer. Since the question specifically asks about the rate of climb for pairs of unchanged models, and the answer provides the correct rate but includes extraneous details, it earns a score of 1."
+        },
+        {
+          "answer": "For pairs of unchanged models on Chatbot Arena, the share of \"both are bad\" votes rose by **1.71 percentage points per month** on a mean of 17.1%, and by **1.91 points per month in 2024** [1]. In fourteen pairs observed often in both 2023 and 2024, it rose in every one, from 15.5% to 23.3% [1]. Meanwhile, the stronger model's share of decisive votes stayed flat in 2024, indicating evaluation drift rather than a change in relative model quality [1].",
+          "score": 2,
+          "rationale": "The answer correctly states the key fact that the share of 'both are bad' votes climbs by 1.71 percentage points per month, which matches the reference answer exactly. The additional details provided in the answer, such as the mean percentage and the increase in 2024, are not required by the question but do not detract from the accuracy of the key fact."
+        }
+      ]
+    },
+    "cd9a0000bf14536f61050273a6fcc184d1720de20b44bfc6f12df46eafafcff3": {
+      "write_lag_seconds": 18.100374937057495,
+      "answerable_lag_seconds": null,
+      "probes": [
+        {
+          "answer": "The context does not state the amortized time per input on a single GPU. Passage [1] says \"We report an amortized time of 2.36 minutes per input on\" but the sentence is cut off, so the hardware/GPU specification is not given [1].",
+          "score": 0,
+          "rationale": "The answer correctly identifies that the context does not specify the hardware/GPU used for the reported amortized time, which is a key requirement of the question. Since the answer does not provide the correct time or confirm the hardware, it does not meet the criteria for a correct response."
+        },
+        {
+          "answer": "The context does not provide a complete figure for MOAI's amortized time per input on a single GPU. Passage [1] states: \"We report an amortized time of 2.36 minutes per input on\" \u2014 but the sentence is cut off, so the hardware/deployment detail following \"on\" is not given. The only supported claim is an amortized time of 2.36 minutes per input [1]; the \"single GPU\" part of the question is not confirmed by the context.",
+          "score": 1,
+          "rationale": "The answer correctly identifies the amortized time per input as 2.36 minutes, which is a key fact from the reference. However, it does not confirm the 'single GPU' part of the question, which is a required detail in the reference answer. Therefore, the answer is partially correct but missing a required fact, warranting a score of 1."
+        },
+        {
+          "answer": "The context does not state the amortized time per input on a single GPU. Passage [1] mentions \"an amortized time of 2.36 minutes per input\" but the sentence is cut off before specifying the hardware (\"on\" is the last word), so the single-GPU figure is not supported by the provided context.",
+          "score": 0,
+          "rationale": "The answer correctly identifies that the reference does not specify the hardware for the reported amortized time, thus it does not support the single-GPU figure as requested in the question."
+        }
+      ]
+    },
+    "db84505aa67f3532daa0f918101e50511ca6fb51f23b4ca0abb4eaaa5f4fbf97": {
+      "write_lag_seconds": 23.84502100944519,
+      "answerable_lag_seconds": 31.70782446861267,
+      "probes": [
+        {
+          "answer": "GemAtlas reduces the mean absolute percentage error (MAPE) from 31.69% to 22.24% on average across four GPUs [1]. For real-world LLM operators specifically, it reduces MAPE from 34.04% to 23.98% [1].",
+          "score": 2,
+          "rationale": "The answer correctly states the reduction in mean absolute percentage error (MAPE) from 31.69% to 22.24%, which matches the reference answer. The additional information about real-world LLM operators is not part of the key facts required for scoring, but the essential facts are accurately provided."
+        }
+      ]
+    }
+  },
+  "unsorted_item_ids": {
+    "4729dbddfbc0e8991109a7aba0386da7e12b30a53670d23d88a92803660c5b43": {
+      "route_confidence": 0.1
+    },
+    "4f4e68d2920712b67e0446669b0c51698cbcef7d4006e0334a9f5879210d1876": {
+      "route_confidence": 0.1
+    }
+  },
+  "frozen_at": 1796096883.8036916
+}
