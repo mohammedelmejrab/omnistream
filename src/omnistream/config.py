@@ -93,6 +93,8 @@ class Settings(BaseSettings):
     own_edge_power: float = 0.0
     # Endpoints of the top-N reranked facts seed the passage walk (0 = off).
     own_fact_seeds: int = 0
+    # LLM re-selection of those fact seeds (HippoRAG 2 recognition memory).
+    own_fact_filter: Literal["off", "llm"] = "off"
     # Second-hop passage expansion after the heads (cross-encoder picks).
     own_hop_expand: Literal["off", "on"] = "off"
     # IRCoT-style multi-step retrieval over the own retriever (Table 3 row).

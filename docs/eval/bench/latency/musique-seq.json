@@ -1,0 +1,197 @@
+{
+ "dataset": "musique",
+ "tag": "seq",
+ "n": 20,
+ "seed": 1,
+ "subagents": false,
+ "excluded_test_questions": 200,
+ "mean_s": 25.11,
+ "median_s": 18.57,
+ "max_s": 144.16,
+ "EM": 35.0,
+ "F1": 41.6,
+ "calls": 12.3,
+ "cost_usd": 0.0104,
+ "rows": [
+  {
+   "id": "2hop__88632_67668",
+   "seconds": 144.16,
+   "answer": "Nightwing / Dick Grayson",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 11,
+   "cost_usd": 0.00046310139999999997
+  },
+  {
+   "id": "3hop1__90327_73181_68042",
+   "seconds": 25.24,
+   "answer": "1995",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 16,
+   "cost_usd": 0.00046399340000000003
+  },
+  {
+   "id": "3hop1__823336_228453_10972",
+   "seconds": 17.5,
+   "answer": "1973",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 15,
+   "cost_usd": 0.0007375204999999998
+  },
+  {
+   "id": "2hop__56851_343058",
+   "seconds": 28.89,
+   "answer": "Jennifer Saunders",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 17,
+   "cost_usd": 0.0004800884
+  },
+  {
+   "id": "2hop__635185_141338",
+   "seconds": 22.09,
+   "answer": "City University of New York",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 11,
+   "cost_usd": 0.0006086819999999999
+  },
+  {
+   "id": "2hop__835710_7298",
+   "seconds": 10.73,
+   "answer": "Michael Bubl\u00e9",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 8,
+   "cost_usd": 0.000473398
+  },
+  {
+   "id": "4hop2__161602_426860_88460_21074",
+   "seconds": 19.15,
+   "answer": "Unknown",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 18,
+   "cost_usd": 0.0006806129999999999
+  },
+  {
+   "id": "2hop__507528_139339",
+   "seconds": 21.14,
+   "answer": "Academy Award for Best Live Action Short Film",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 17,
+   "cost_usd": 0.0004907849999999999
+  },
+  {
+   "id": "3hop1__390673_228453_10972",
+   "seconds": 15.66,
+   "answer": "Unknown",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 15,
+   "cost_usd": 0.000564729
+  },
+  {
+   "id": "2hop__472486_97805",
+   "seconds": 17.68,
+   "answer": "Winter War",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 11,
+   "cost_usd": 0.00047582540000000006
+  },
+  {
+   "id": "2hop__131818_161450",
+   "seconds": 14.78,
+   "answer": "Aqqala County",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 10,
+   "cost_usd": 0.0005532734
+  },
+  {
+   "id": "3hop1__141138_2053_52946",
+   "seconds": 18.11,
+   "answer": "February 7, 2018",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 10,
+   "cost_usd": 0.00034313439999999996
+  },
+  {
+   "id": "3hop1__254856_400692_51423",
+   "seconds": 21.38,
+   "answer": "Oliver Castle",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 19,
+   "cost_usd": 0.000737804
+  },
+  {
+   "id": "3hop1__337705_132457_51423",
+   "seconds": 12.12,
+   "answer": "Toronto",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 11,
+   "cost_usd": 0.000486593
+  },
+  {
+   "id": "2hop__781079_9237",
+   "seconds": 20.26,
+   "answer": "September 2012",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 16,
+   "cost_usd": 0.000616855
+  },
+  {
+   "id": "2hop__84847_148696",
+   "seconds": 8.74,
+   "answer": "Warren Hastings",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 3,
+   "cost_usd": 0.0002139
+  },
+  {
+   "id": "4hop1__58323_375563_161848_83118",
+   "seconds": 17.81,
+   "answer": "first Sunday in November",
+   "em": 0.0,
+   "f1": 0.75,
+   "calls": 12,
+   "cost_usd": 0.0004456359999999999
+  },
+  {
+   "id": "3hop2__92991_72083_76291",
+   "seconds": 37.5,
+   "answer": "1946",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 2,
+   "cost_usd": 0.00022868664000000002
+  },
+  {
+   "id": "4hop3__373573_132409_146285_35031",
+   "seconds": 19.04,
+   "answer": "1st",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 16,
+   "cost_usd": 0.0007588039000000001
+  },
+  {
+   "id": "3hop1__79039_131926_90707",
+   "seconds": 10.2,
+   "answer": "Cairo, Illinois",
+   "em": 0.0,
+   "f1": 0.5714285714285714,
+   "calls": 8,
+   "cost_usd": 0.000569011
+  }
+ ]
+}

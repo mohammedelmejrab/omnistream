@@ -1,0 +1,1886 @@
+{
+ "dataset": "musique",
+ "tag": "ffilter-s2",
+ "split": "dev",
+ "n": 100,
+ "seed": 2,
+ "excluded_test_questions": 200,
+ "summary": {
+  "R@2": 49.4,
+  "R@5": 64.8,
+  "AR@2": 17.0,
+  "AR@5": 35.0
+ },
+ "seconds_per_question": 4.58,
+ "ircot_failures": null,
+ "ircot_steps": null,
+ "rows": [
+  {
+   "id": "4hop1__802394_153080_33897_81096",
+   "top5": [
+    "musique-1042",
+    "musique-3013",
+    "musique-4188",
+    "musique-962",
+    "musique-948"
+   ],
+   "gold": [
+    "musique-1042",
+    "musique-951",
+    "musique-959",
+    "musique-962"
+   ],
+   "R@2": 0.25,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop2__38326_92991_76291",
+   "top5": [
+    "musique-1625",
+    "musique-1999",
+    "musique-1863",
+    "musique-913",
+    "musique-7646"
+   ],
+   "gold": [
+    "musique-1625",
+    "musique-1999",
+    "musique-911"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__652852_2053_5289",
+   "top5": [
+    "musique-3046",
+    "musique-2625",
+    "musique-2626",
+    "musique-6808",
+    "musique-4270"
+   ],
+   "gold": [
+    "musique-1875",
+    "musique-1877",
+    "musique-1878"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__567588_67465",
+   "top5": [
+    "musique-1761",
+    "musique-6502",
+    "musique-1759",
+    "musique-6565",
+    "musique-9496"
+   ],
+   "gold": [
+    "musique-1761",
+    "musique-6502"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__497845_629431_64412",
+   "top5": [
+    "musique-3440",
+    "musique-4615",
+    "musique-10336",
+    "musique-9782",
+    "musique-5666"
+   ],
+   "gold": [
+    "musique-2797",
+    "musique-2803",
+    "musique-3440"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop1__749065_698949_157828_162309",
+   "top5": [
+    "musique-11157",
+    "musique-1366",
+    "musique-1362",
+    "musique-6155",
+    "musique-1354"
+   ],
+   "gold": [
+    "musique-11157",
+    "musique-1354",
+    "musique-1362",
+    "musique-1366"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__857241_503371_21711",
+   "top5": [
+    "musique-318",
+    "musique-330",
+    "musique-10277",
+    "musique-7113",
+    "musique-8320"
+   ],
+   "gold": [
+    "musique-10277",
+    "musique-318",
+    "musique-330"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__132909_33564",
+   "top5": [
+    "musique-5755",
+    "musique-8642",
+    "musique-5756",
+    "musique-5754",
+    "musique-6821"
+   ],
+   "gold": [
+    "musique-5755",
+    "musique-5756"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__67660_81007",
+   "top5": [
+    "musique-2860",
+    "musique-2865",
+    "musique-2866",
+    "musique-2871",
+    "musique-2869"
+   ],
+   "gold": [
+    "musique-2871",
+    "musique-4854"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__119423_779396",
+   "top5": [
+    "musique-9546",
+    "musique-9541",
+    "musique-439",
+    "musique-5555",
+    "musique-433"
+   ],
+   "gold": [
+    "musique-439",
+    "musique-9546"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__31124_31093",
+   "top5": [
+    "musique-4208",
+    "musique-4222",
+    "musique-3004",
+    "musique-5078",
+    "musique-4211"
+   ],
+   "gold": [
+    "musique-4208",
+    "musique-4222"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "4hop3__193820_466199_128875_72134",
+   "top5": [
+    "musique-9551",
+    "musique-6073",
+    "musique-584",
+    "musique-6278",
+    "musique-9996"
+   ],
+   "gold": [
+    "musique-584",
+    "musique-6073",
+    "musique-8749",
+    "musique-9551"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.75,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__95970_152907",
+   "top5": [
+    "musique-852",
+    "musique-858",
+    "musique-4769",
+    "musique-7436",
+    "musique-4131"
+   ],
+   "gold": [
+    "musique-852",
+    "musique-858"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__57209_67668",
+   "top5": [
+    "musique-9280",
+    "musique-2870",
+    "musique-2859",
+    "musique-2865",
+    "musique-2866"
+   ],
+   "gold": [
+    "musique-2870",
+    "musique-9280"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__403060_92763",
+   "top5": [
+    "musique-10434",
+    "musique-4226",
+    "musique-4227",
+    "musique-7976",
+    "musique-10734"
+   ],
+   "gold": [
+    "musique-10434",
+    "musique-4226"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop2__25177_19506_23299",
+   "top5": [
+    "musique-3223",
+    "musique-3220",
+    "musique-3227",
+    "musique-8381",
+    "musique-4483"
+   ],
+   "gold": [
+    "musique-3217",
+    "musique-3220",
+    "musique-3223"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop2__49541_140712_51068",
+   "top5": [
+    "musique-7431",
+    "musique-2389",
+    "musique-2397",
+    "musique-8618",
+    "musique-7653"
+   ],
+   "gold": [
+    "musique-2397",
+    "musique-7431",
+    "musique-7443"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__768312_814677",
+   "top5": [
+    "musique-9906",
+    "musique-9904",
+    "musique-8028",
+    "musique-8034",
+    "musique-2190"
+   ],
+   "gold": [
+    "musique-9904",
+    "musique-9906"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__617062_127905_80286",
+   "top5": [
+    "musique-3553",
+    "musique-4426",
+    "musique-2077",
+    "musique-3539",
+    "musique-10546"
+   ],
+   "gold": [
+    "musique-2081",
+    "musique-3539",
+    "musique-3553"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__37765_85990",
+   "top5": [
+    "musique-9453",
+    "musique-9454",
+    "musique-11025",
+    "musique-64",
+    "musique-523"
+   ],
+   "gold": [
+    "musique-11024",
+    "musique-1851"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__465684_160545_60577",
+   "top5": [
+    "musique-4101",
+    "musique-7216",
+    "musique-3963",
+    "musique-778",
+    "musique-4098"
+   ],
+   "gold": [
+    "musique-4094",
+    "musique-5792",
+    "musique-8539"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__40485_40502",
+   "top5": [
+    "musique-3725",
+    "musique-4355",
+    "musique-4347",
+    "musique-4244",
+    "musique-6659"
+   ],
+   "gold": [
+    "musique-3725",
+    "musique-6659"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__390947_232243",
+   "top5": [
+    "musique-8998",
+    "musique-8985",
+    "musique-937",
+    "musique-939",
+    "musique-64"
+   ],
+   "gold": [
+    "musique-8985",
+    "musique-8998"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop2__326964_811351_7713",
+   "top5": [
+    "musique-5693",
+    "musique-7615",
+    "musique-1125",
+    "musique-10286",
+    "musique-1300"
+   ],
+   "gold": [
+    "musique-1125",
+    "musique-5693",
+    "musique-7615"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__603558_87694_124169",
+   "top5": [
+    "musique-8445",
+    "musique-294",
+    "musique-8355",
+    "musique-280",
+    "musique-1429"
+   ],
+   "gold": [
+    "musique-279",
+    "musique-286",
+    "musique-8445"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__617062_127905_67954",
+   "top5": [
+    "musique-3553",
+    "musique-6844",
+    "musique-4426",
+    "musique-10546",
+    "musique-2077"
+   ],
+   "gold": [
+    "musique-1660",
+    "musique-3539",
+    "musique-3553"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__273020_57594",
+   "top5": [
+    "musique-10185",
+    "musique-9096",
+    "musique-4802",
+    "musique-7356",
+    "musique-1446"
+   ],
+   "gold": [
+    "musique-10187",
+    "musique-10192"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__77233_33207",
+   "top5": [
+    "musique-636",
+    "musique-637",
+    "musique-634",
+    "musique-10964",
+    "musique-641"
+   ],
+   "gold": [
+    "musique-636",
+    "musique-638"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__347_59409",
+   "top5": [
+    "musique-1003",
+    "musique-8927",
+    "musique-6545",
+    "musique-10358",
+    "musique-6169"
+   ],
+   "gold": [
+    "musique-1003",
+    "musique-6545"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__496792_392646",
+   "top5": [
+    "musique-7867",
+    "musique-11193",
+    "musique-7877",
+    "musique-5306",
+    "musique-1980"
+   ],
+   "gold": [
+    "musique-7867",
+    "musique-7877"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop2__89854_90327_76291",
+   "top5": [
+    "musique-1621",
+    "musique-1863",
+    "musique-813",
+    "musique-7469",
+    "musique-1615"
+   ],
+   "gold": [
+    "musique-680",
+    "musique-911",
+    "musique-913"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__575188_342798",
+   "top5": [
+    "musique-6777",
+    "musique-6779",
+    "musique-6785",
+    "musique-6787",
+    "musique-6770"
+   ],
+   "gold": [
+    "musique-6776",
+    "musique-6777"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__126306_396277",
+   "top5": [
+    "musique-7328",
+    "musique-1387",
+    "musique-1381",
+    "musique-7331",
+    "musique-1375"
+   ],
+   "gold": [
+    "musique-7328",
+    "musique-7340"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__23459_35123",
+   "top5": [
+    "musique-3430",
+    "musique-3431",
+    "musique-8750",
+    "musique-9135",
+    "musique-3424"
+   ],
+   "gold": [
+    "musique-3430",
+    "musique-3431"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__21282_692112_236857",
+   "top5": [
+    "musique-3365",
+    "musique-3372",
+    "musique-8383",
+    "musique-6988",
+    "musique-9179"
+   ],
+   "gold": [
+    "musique-3365",
+    "musique-3372",
+    "musique-3376"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop2__569322_223623_162182",
+   "top5": [
+    "musique-8658",
+    "musique-4983",
+    "musique-234",
+    "musique-4984",
+    "musique-232"
+   ],
+   "gold": [
+    "musique-4983",
+    "musique-4984",
+    "musique-8658"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__857_846_7791",
+   "top5": [
+    "musique-1304",
+    "musique-1305",
+    "musique-1314",
+    "musique-1302",
+    "musique-1298"
+   ],
+   "gold": [
+    "musique-1304",
+    "musique-1312",
+    "musique-3558"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__161507_160713_77246",
+   "top5": [
+    "musique-3939",
+    "musique-870",
+    "musique-871",
+    "musique-4333",
+    "musique-876"
+   ],
+   "gold": [
+    "musique-3939",
+    "musique-869",
+    "musique-876"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__24441_36630",
+   "top5": [
+    "musique-6668",
+    "musique-4508",
+    "musique-4518",
+    "musique-5295",
+    "musique-3219"
+   ],
+   "gold": [
+    "musique-2140",
+    "musique-4508"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__645448_77615",
+   "top5": [
+    "musique-570",
+    "musique-553",
+    "musique-9313",
+    "musique-5903",
+    "musique-4852"
+   ],
+   "gold": [
+    "musique-553",
+    "musique-570"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__617062_127905_92225",
+   "top5": [
+    "musique-3553",
+    "musique-8689",
+    "musique-3548",
+    "musique-3554",
+    "musique-10368"
+   ],
+   "gold": [
+    "musique-3539",
+    "musique-3542",
+    "musique-3553"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__82669_768138",
+   "top5": [
+    "musique-5969",
+    "musique-5974",
+    "musique-5960",
+    "musique-9391",
+    "musique-895"
+   ],
+   "gold": [
+    "musique-5969",
+    "musique-5972"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop1__846600_153080_159767_81096",
+   "top5": [
+    "musique-952",
+    "musique-962",
+    "musique-1042",
+    "musique-7579",
+    "musique-2908"
+   ],
+   "gold": [
+    "musique-1036",
+    "musique-952",
+    "musique-959",
+    "musique-962"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__158275_35739",
+   "top5": [
+    "musique-5473",
+    "musique-10931",
+    "musique-10929",
+    "musique-2890",
+    "musique-2900"
+   ],
+   "gold": [
+    "musique-2890",
+    "musique-2902"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__39063_212301",
+   "top5": [
+    "musique-8544",
+    "musique-10867",
+    "musique-8553",
+    "musique-8554",
+    "musique-8543"
+   ],
+   "gold": [
+    "musique-8544",
+    "musique-8554"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__818302_25719",
+   "top5": [
+    "musique-11163",
+    "musique-3458",
+    "musique-10855",
+    "musique-793",
+    "musique-11162"
+   ],
+   "gold": [
+    "musique-11163",
+    "musique-3461"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop1__277409_49925_13759_736921",
+   "top5": [
+    "musique-1088",
+    "musique-1085",
+    "musique-6493",
+    "musique-491",
+    "musique-6079"
+   ],
+   "gold": [
+    "musique-1088",
+    "musique-1099",
+    "musique-1100",
+    "musique-6493"
+   ],
+   "R@2": 0.25,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__639955_834494_33939",
+   "top5": [
+    "musique-609",
+    "musique-1041",
+    "musique-5713",
+    "musique-3345",
+    "musique-7749"
+   ],
+   "gold": [
+    "musique-5713",
+    "musique-609",
+    "musique-613"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__140514_2053_5289",
+   "top5": [
+    "musique-5741",
+    "musique-10317",
+    "musique-5744",
+    "musique-2325",
+    "musique-11130"
+   ],
+   "gold": [
+    "musique-10317",
+    "musique-1875",
+    "musique-1877"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop1__131632_32392_823060_610794",
+   "top5": [
+    "musique-11245",
+    "musique-7749",
+    "musique-10275",
+    "musique-379",
+    "musique-1595"
+   ],
+   "gold": [
+    "musique-11245",
+    "musique-1595",
+    "musique-1598",
+    "musique-1601"
+   ],
+   "R@2": 0.25,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__617062_127905_86588",
+   "top5": [
+    "musique-3332",
+    "musique-3553",
+    "musique-10376",
+    "musique-4426",
+    "musique-10368"
+   ],
+   "gold": [
+    "musique-3332",
+    "musique-3539",
+    "musique-3553"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__242938_18803",
+   "top5": [
+    "musique-7626",
+    "musique-7633",
+    "musique-7847",
+    "musique-10019",
+    "musique-2621"
+   ],
+   "gold": [
+    "musique-7626",
+    "musique-7635"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__705035_152093",
+   "top5": [
+    "musique-7204",
+    "musique-7195",
+    "musique-7197",
+    "musique-7203",
+    "musique-2276"
+   ],
+   "gold": [
+    "musique-2285",
+    "musique-7204"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop3__771862_466199_695123_72134",
+   "top5": [
+    "musique-8748",
+    "musique-8747",
+    "musique-8749",
+    "musique-9531",
+    "musique-6278"
+   ],
+   "gold": [
+    "musique-584",
+    "musique-8747",
+    "musique-8748",
+    "musique-8749"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.75,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__827940_277334",
+   "top5": [
+    "musique-11383",
+    "musique-11377",
+    "musique-8111",
+    "musique-4495",
+    "musique-3382"
+   ],
+   "gold": [
+    "musique-11377",
+    "musique-11383"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "4hop2__71753_261673_70784_61381",
+   "top5": [
+    "musique-1743",
+    "musique-104",
+    "musique-105",
+    "musique-619",
+    "musique-3019"
+   ],
+   "gold": [
+    "musique-1031",
+    "musique-104",
+    "musique-112",
+    "musique-619"
+   ],
+   "R@2": 0.25,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__235471_565925",
+   "top5": [
+    "musique-6413",
+    "musique-6416",
+    "musique-5666",
+    "musique-10486",
+    "musique-8660"
+   ],
+   "gold": [
+    "musique-6413",
+    "musique-6416"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__137061_45752",
+   "top5": [
+    "musique-6505",
+    "musique-2791",
+    "musique-6324",
+    "musique-10363",
+    "musique-6037"
+   ],
+   "gold": [
+    "musique-6505",
+    "musique-6518"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__144439_443779_52195",
+   "top5": [
+    "musique-762",
+    "musique-11097",
+    "musique-761",
+    "musique-751",
+    "musique-8502"
+   ],
+   "gold": [
+    "musique-11097",
+    "musique-761",
+    "musique-762"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__50432_56873",
+   "top5": [
+    "musique-3341",
+    "musique-1149",
+    "musique-1405",
+    "musique-3376",
+    "musique-4912"
+   ],
+   "gold": [
+    "musique-1154",
+    "musique-3341"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__768500_730460_70315",
+   "top5": [
+    "musique-138",
+    "musique-10436",
+    "musique-8502",
+    "musique-7010",
+    "musique-7013"
+   ],
+   "gold": [
+    "musique-7009",
+    "musique-7014",
+    "musique-7020"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__604991_339990_54675",
+   "top5": [
+    "musique-10566",
+    "musique-1947",
+    "musique-4305",
+    "musique-1246",
+    "musique-11307"
+   ],
+   "gold": [
+    "musique-10566",
+    "musique-1931",
+    "musique-1943"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__835914_91104",
+   "top5": [
+    "musique-7827",
+    "musique-6538",
+    "musique-1919",
+    "musique-1915",
+    "musique-4958"
+   ],
+   "gold": [
+    "musique-1912",
+    "musique-7827"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop1__696484_49925_13759_736921",
+   "top5": [
+    "musique-1100",
+    "musique-10084",
+    "musique-1088",
+    "musique-2369",
+    "musique-8390"
+   ],
+   "gold": [
+    "musique-10084",
+    "musique-1088",
+    "musique-1099",
+    "musique-1100"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.75,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__475808_74481",
+   "top5": [
+    "musique-599",
+    "musique-8815",
+    "musique-604",
+    "musique-597",
+    "musique-8814"
+   ],
+   "gold": [
+    "musique-599",
+    "musique-8815"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__691197_15840_36014",
+   "top5": [
+    "musique-4822",
+    "musique-4833",
+    "musique-2983",
+    "musique-11475",
+    "musique-4826"
+   ],
+   "gold": [
+    "musique-2973",
+    "musique-2983",
+    "musique-4822"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop1__73810_32392_823060_610794",
+   "top5": [
+    "musique-4188",
+    "musique-943",
+    "musique-11563",
+    "musique-8269",
+    "musique-1040"
+   ],
+   "gold": [
+    "musique-1595",
+    "musique-1598",
+    "musique-1601",
+    "musique-8265"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__335418_279684",
+   "top5": [
+    "musique-5409",
+    "musique-5417",
+    "musique-5412",
+    "musique-5416",
+    "musique-10369"
+   ],
+   "gold": [
+    "musique-5409",
+    "musique-5416"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__365934_87694_124169",
+   "top5": [
+    "musique-8378",
+    "musique-294",
+    "musique-1930",
+    "musique-279",
+    "musique-8349"
+   ],
+   "gold": [
+    "musique-279",
+    "musique-286",
+    "musique-8378"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__5658_25002",
+   "top5": [
+    "musique-4962",
+    "musique-8423",
+    "musique-5252",
+    "musique-8413",
+    "musique-10881"
+   ],
+   "gold": [
+    "musique-4962",
+    "musique-8423"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__96812_130869",
+   "top5": [
+    "musique-8629",
+    "musique-5910",
+    "musique-5905",
+    "musique-9346",
+    "musique-8916"
+   ],
+   "gold": [
+    "musique-5910",
+    "musique-8629"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__665660_135481",
+   "top5": [
+    "musique-11055",
+    "musique-2650",
+    "musique-2793",
+    "musique-2642",
+    "musique-2637"
+   ],
+   "gold": [
+    "musique-11055",
+    "musique-2650"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__848113_15840_36002",
+   "top5": [
+    "musique-10156",
+    "musique-5121",
+    "musique-3144",
+    "musique-3148",
+    "musique-10158"
+   ],
+   "gold": [
+    "musique-10156",
+    "musique-2973",
+    "musique-3144"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop2__831456_223623_162182",
+   "top5": [
+    "musique-4983",
+    "musique-4989",
+    "musique-4984",
+    "musique-8826",
+    "musique-5419"
+   ],
+   "gold": [
+    "musique-4983",
+    "musique-4984",
+    "musique-7757"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__61714_89309",
+   "top5": [
+    "musique-10994",
+    "musique-10119",
+    "musique-10128",
+    "musique-10131",
+    "musique-10115"
+   ],
+   "gold": [
+    "musique-10128",
+    "musique-10994"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "4hop1__344155_765799_282674_759393",
+   "top5": [
+    "musique-6380",
+    "musique-4188",
+    "musique-1041",
+    "musique-3764",
+    "musique-6381"
+   ],
+   "gold": [
+    "musique-6374",
+    "musique-6378",
+    "musique-6379",
+    "musique-6380"
+   ],
+   "R@2": 0.25,
+   "AR@2": 0.0,
+   "R@5": 0.25,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop1__152562_5274_458768_33637",
+   "top5": [
+    "musique-147",
+    "musique-1123",
+    "musique-3771",
+    "musique-3643",
+    "musique-2627"
+   ],
+   "gold": [
+    "musique-146",
+    "musique-147",
+    "musique-148",
+    "musique-929"
+   ],
+   "R@2": 0.25,
+   "AR@2": 0.0,
+   "R@5": 0.25,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__123509_5385",
+   "top5": [
+    "musique-9073",
+    "musique-8267",
+    "musique-1811",
+    "musique-1827",
+    "musique-744"
+   ],
+   "gold": [
+    "musique-1811",
+    "musique-9073"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__313670_42197_18397",
+   "top5": [
+    "musique-537",
+    "musique-7789",
+    "musique-3731",
+    "musique-8562",
+    "musique-550"
+   ],
+   "gold": [
+    "musique-537",
+    "musique-550",
+    "musique-7789"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__145427_106426_157788",
+   "top5": [
+    "musique-8204",
+    "musique-8211",
+    "musique-8207",
+    "musique-8217",
+    "musique-5796"
+   ],
+   "gold": [
+    "musique-1687",
+    "musique-8204",
+    "musique-8211"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__140855_2053_52946",
+   "top5": [
+    "musique-4265",
+    "musique-4266",
+    "musique-1447",
+    "musique-4260",
+    "musique-6343"
+   ],
+   "gold": [
+    "musique-10136",
+    "musique-1877",
+    "musique-4265"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__29339_40482",
+   "top5": [
+    "musique-4358",
+    "musique-4347",
+    "musique-10101",
+    "musique-7679",
+    "musique-4696"
+   ],
+   "gold": [
+    "musique-1780",
+    "musique-4358"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__813461_31270",
+   "top5": [
+    "musique-11185",
+    "musique-8394",
+    "musique-7559",
+    "musique-1045",
+    "musique-7571"
+   ],
+   "gold": [
+    "musique-1045",
+    "musique-11185"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__742464_15840_36002",
+   "top5": [
+    "musique-9281",
+    "musique-5121",
+    "musique-3144",
+    "musique-3148",
+    "musique-3154"
+   ],
+   "gold": [
+    "musique-2973",
+    "musique-3144",
+    "musique-9281"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__132967_40769_64047",
+   "top5": [
+    "musique-3403",
+    "musique-3409",
+    "musique-3408",
+    "musique-1970",
+    "musique-1978"
+   ],
+   "gold": [
+    "musique-1627",
+    "musique-3403",
+    "musique-3409"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__20256_74481",
+   "top5": [
+    "musique-8831",
+    "musique-11524",
+    "musique-9639",
+    "musique-604",
+    "musique-9637"
+   ],
+   "gold": [
+    "musique-599",
+    "musique-9637"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__274110_413723",
+   "top5": [
+    "musique-11435",
+    "musique-11434",
+    "musique-11436",
+    "musique-10869",
+    "musique-7160"
+   ],
+   "gold": [
+    "musique-11435",
+    "musique-11436"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "4hop1__145087_32392_823060_610794",
+   "top5": [
+    "musique-8123",
+    "musique-4188",
+    "musique-4463",
+    "musique-3126",
+    "musique-8638"
+   ],
+   "gold": [
+    "musique-1595",
+    "musique-1598",
+    "musique-1601",
+    "musique-8123"
+   ],
+   "R@2": 0.25,
+   "AR@2": 0.0,
+   "R@5": 0.25,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__159803_89752_75165",
+   "top5": [
+    "musique-3013",
+    "musique-4857",
+    "musique-1285",
+    "musique-5775",
+    "musique-4352"
+   ],
+   "gold": [
+    "musique-3517",
+    "musique-5771",
+    "musique-5774"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__107601_110222",
+   "top5": [
+    "musique-5705",
+    "musique-5704",
+    "musique-1066",
+    "musique-8502",
+    "musique-3662"
+   ],
+   "gold": [
+    "musique-5704",
+    "musique-5705"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__108062_720914_27537",
+   "top5": [
+    "musique-8472",
+    "musique-4779",
+    "musique-1187",
+    "musique-4768",
+    "musique-10785"
+   ],
+   "gold": [
+    "musique-273",
+    "musique-4779",
+    "musique-8472"
+   ],
+   "R@2": 0.6666666666666666,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__243276_42197_18397",
+   "top5": [
+    "musique-9115",
+    "musique-3728",
+    "musique-3738",
+    "musique-3736",
+    "musique-11564"
+   ],
+   "gold": [
+    "musique-537",
+    "musique-550",
+    "musique-9115"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.3333333333333333,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop1__341777_508773_85832_745702",
+   "top5": [
+    "musique-8693",
+    "musique-482",
+    "musique-4058",
+    "musique-476",
+    "musique-468"
+   ],
+   "gold": [
+    "musique-474",
+    "musique-476",
+    "musique-482",
+    "musique-8693"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.75,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__107905_110222",
+   "top5": [
+    "musique-8502",
+    "musique-5705",
+    "musique-4392",
+    "musique-3750",
+    "musique-9806"
+   ],
+   "gold": [
+    "musique-5705",
+    "musique-8502"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "2hop__131818_161450",
+   "top5": [
+    "musique-10056",
+    "musique-7474",
+    "musique-7473",
+    "musique-1735",
+    "musique-7477"
+   ],
+   "gold": [
+    "musique-10056",
+    "musique-7477"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "3hop1__210639_147339_51423",
+   "top5": [
+    "musique-9632",
+    "musique-2070",
+    "musique-10867",
+    "musique-2073",
+    "musique-9619"
+   ],
+   "gold": [
+    "musique-2075",
+    "musique-9619",
+    "musique-9632"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__131275_72870",
+   "top5": [
+    "musique-9335",
+    "musique-9338",
+    "musique-8197",
+    "musique-62",
+    "musique-4896"
+   ],
+   "gold": [
+    "musique-9333",
+    "musique-9335"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "3hop1__320697_547811_80702",
+   "top5": [
+    "musique-7106",
+    "musique-3036",
+    "musique-8502",
+    "musique-1060",
+    "musique-1187"
+   ],
+   "gold": [
+    "musique-1060",
+    "musique-1061",
+    "musique-7106"
+   ],
+   "R@2": 0.3333333333333333,
+   "AR@2": 0.0,
+   "R@5": 0.6666666666666666,
+   "AR@5": 0.0
+  },
+  {
+   "id": "4hop2__161324_14670_8987_8974",
+   "top5": [
+    "musique-21",
+    "musique-938",
+    "musique-31",
+    "musique-10941",
+    "musique-23"
+   ],
+   "gold": [
+    "musique-2291",
+    "musique-2298",
+    "musique-2302",
+    "musique-2589"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "2hop__123145_66723",
+   "top5": [
+    "musique-4133",
+    "musique-4351",
+    "musique-4421",
+    "musique-7981",
+    "musique-736"
+   ],
+   "gold": [
+    "musique-4133",
+    "musique-4134"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  }
+ ]
+}

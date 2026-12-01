@@ -24,13 +24,13 @@ grouped("fig_f1.png","QA F1 on the 200 test questions per dataset",
 grouped("fig_r5.png","Passage Recall@5 on the 200 test questions per dataset",
  [("Own retrieval (single-step)",[64.1,90.4,90.0]),("HippoRAG 1",[51.9,89.1,77.7]),
   ("IRCoT + own retrieval (multi-step)",[73.2,97.9,94.8]),("IRCoT + HippoRAG 1",[57.6,93.9,83.0])],"Recall@5 (%)")
-# Gantt
+# Gantt (final state; hatched = still open at the final submission, see the remaining-tasks table)
 rows=[("WP1 Streaming ingestion",[(1,3)],[(1,4)],[]),
-      ("WP2 Routing and graph construction",[(1,7)],[(1,9)],[(10,11)]),
-      ("WP3 Retrieval and answer generation",[(4,10)],[(3,9)],[]),
-      ("WP4 Backend, API and UI",[(1,6),(9,12)],[(1,8)],[(10,12)]),
-      ("WP5 Evaluation and testing",[(8,12)],[(6,9)],[(10,11)]),
-      ("Final report, poster, demo, code freeze",[(11,12)],[(9,9)],[(10,12)])]
+      ("WP2 Routing and graph construction",[(1,7)],[(1,9),(11,11)],[]),
+      ("WP3 Retrieval and answer generation",[(4,10)],[(3,10)],[]),
+      ("WP4 Backend, API and UI",[(1,6),(9,12)],[(1,8),(10,11)],[(12,12)]),
+      ("WP5 Evaluation and testing",[(8,12)],[(6,11)],[(12,12)]),
+      ("Final report, poster, demo, code freeze",[(11,12)],[(9,11)],[(12,12)])]
 fig,ax=plt.subplots(figsize=(6.8,3.2),dpi=200)
 for i,(name,plan,done,rem) in enumerate(rows):
     y=len(rows)-1-i
@@ -40,9 +40,8 @@ for i,(name,plan,done,rem) in enumerate(rows):
 ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows][::-1],fontsize=8.5)
 ax.set_xticks(range(1,13)); ax.set_xticklabels([f"W{i}" for i in range(1,13)],fontsize=8)
 ax.set_xlim(0.5,12.5); ax.xaxis.grid(True,color="#ececec",zorder=0)
-ax.axvline(9.5,color="#444",lw=1,ls="--",zorder=4); ax.text(9.55,len(rows)-0.45,"end of W9",fontsize=7.5,color="#333")
 ax.legend(handles=[Patch(color="#c9c9c4",label="Planned"),Patch(color=C[0],label="Actual (completed)"),
-                   Patch(facecolor="white",edgecolor=C[0],hatch="////",label="Remaining")],
+                   Patch(facecolor="white",edgecolor=C[0],hatch="////",label="Open at final submission")],
           ncol=3,fontsize=8,frameon=False,loc="upper center",bbox_to_anchor=(0.45,-0.09))
 ax.set_title("Planned vs. actual schedule (12-week semester)",fontsize=10.5,fontweight="bold")
 fig.tight_layout(); fig.savefig("fig_gantt.png"); plt.close(fig)

@@ -1,0 +1,1819 @@
+{
+ "dataset": "hotpotqa",
+ "tag": "fs3w2-s2",
+ "split": "dev",
+ "n": 100,
+ "seed": 2,
+ "excluded_test_questions": 200,
+ "summary": {
+  "R@2": 75.0,
+  "R@5": 91.5,
+  "AR@2": 52.0,
+  "AR@5": 84.0
+ },
+ "seconds_per_question": 3.45,
+ "ircot_failures": null,
+ "ircot_steps": null,
+ "rows": [
+  {
+   "id": "5ac3ce74554299204fd21e71",
+   "top5": [
+    "hotpotqa-654",
+    "hotpotqa-662",
+    "hotpotqa-656",
+    "hotpotqa-659",
+    "hotpotqa-657"
+   ],
+   "gold": [
+    "hotpotqa-654",
+    "hotpotqa-661"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a84bb825542991dd0999dbe",
+   "top5": [
+    "hotpotqa-1125",
+    "hotpotqa-1119",
+    "hotpotqa-1120",
+    "hotpotqa-1124",
+    "hotpotqa-1123"
+   ],
+   "gold": [
+    "hotpotqa-1119",
+    "hotpotqa-1125"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8affca55429971feec45e3",
+   "top5": [
+    "hotpotqa-1048",
+    "hotpotqa-1044",
+    "hotpotqa-1050",
+    "hotpotqa-1045",
+    "hotpotqa-1051"
+   ],
+   "gold": [
+    "hotpotqa-1044",
+    "hotpotqa-1048"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a774e9c55429972597f14f3",
+   "top5": [
+    "hotpotqa-4466",
+    "hotpotqa-4468",
+    "hotpotqa-4470",
+    "hotpotqa-3811",
+    "hotpotqa-4473"
+   ],
+   "gold": [
+    "hotpotqa-4466",
+    "hotpotqa-4470"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae26c435542994d89d5b420",
+   "top5": [
+    "hotpotqa-2088",
+    "hotpotqa-2091",
+    "hotpotqa-254",
+    "hotpotqa-7592",
+    "hotpotqa-1934"
+   ],
+   "gold": [
+    "hotpotqa-2088",
+    "hotpotqa-2091"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5aba9813554299232ef4a357",
+   "top5": [
+    "hotpotqa-9274",
+    "hotpotqa-9273",
+    "hotpotqa-2196",
+    "hotpotqa-9272",
+    "hotpotqa-9277"
+   ],
+   "gold": [
+    "hotpotqa-2196",
+    "hotpotqa-9274"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5abbf43d5542993f40c73c2f",
+   "top5": [
+    "hotpotqa-8335",
+    "hotpotqa-8338",
+    "hotpotqa-8333",
+    "hotpotqa-8330",
+    "hotpotqa-8332"
+   ],
+   "gold": [
+    "hotpotqa-8333",
+    "hotpotqa-8335"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a83438955429966c78a6b61",
+   "top5": [
+    "hotpotqa-3857",
+    "hotpotqa-3859",
+    "hotpotqa-3858",
+    "hotpotqa-341",
+    "hotpotqa-3057"
+   ],
+   "gold": [
+    "hotpotqa-3857",
+    "hotpotqa-3858"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7cb9b95542990527d55515",
+   "top5": [
+    "hotpotqa-3151",
+    "hotpotqa-3152",
+    "hotpotqa-3153",
+    "hotpotqa-1746",
+    "hotpotqa-7226"
+   ],
+   "gold": [
+    "hotpotqa-3151",
+    "hotpotqa-3152"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ac273455542992f1f2b38d4",
+   "top5": [
+    "hotpotqa-7531",
+    "hotpotqa-7529",
+    "hotpotqa-7528",
+    "hotpotqa-7524",
+    "hotpotqa-7525"
+   ],
+   "gold": [
+    "hotpotqa-7529",
+    "hotpotqa-7531"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7555215542996c70cfaee1",
+   "top5": [
+    "hotpotqa-2651",
+    "hotpotqa-9095",
+    "hotpotqa-7784",
+    "hotpotqa-5212",
+    "hotpotqa-2650"
+   ],
+   "gold": [
+    "hotpotqa-2650",
+    "hotpotqa-2651"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae1a8c05542997f29b3c0ec",
+   "top5": [
+    "hotpotqa-2401",
+    "hotpotqa-7535",
+    "hotpotqa-7540",
+    "hotpotqa-7538",
+    "hotpotqa-6121"
+   ],
+   "gold": [
+    "hotpotqa-2401",
+    "hotpotqa-7540"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a77cb335542997042120b3a",
+   "top5": [
+    "hotpotqa-423",
+    "hotpotqa-416",
+    "hotpotqa-419",
+    "hotpotqa-8612",
+    "hotpotqa-418"
+   ],
+   "gold": [
+    "hotpotqa-416",
+    "hotpotqa-423"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ac4e13f554299076e296e2d",
+   "top5": [
+    "hotpotqa-7269",
+    "hotpotqa-7260",
+    "hotpotqa-7264",
+    "hotpotqa-7265",
+    "hotpotqa-2699"
+   ],
+   "gold": [
+    "hotpotqa-7264",
+    "hotpotqa-7269"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7c8a3b55429935c91b5204",
+   "top5": [
+    "hotpotqa-8500",
+    "hotpotqa-8502",
+    "hotpotqa-8507",
+    "hotpotqa-8499",
+    "hotpotqa-4902"
+   ],
+   "gold": [
+    "hotpotqa-8500",
+    "hotpotqa-8502"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7ba11d554299294a54aa39",
+   "top5": [
+    "hotpotqa-1971",
+    "hotpotqa-2339",
+    "hotpotqa-1965",
+    "hotpotqa-4553",
+    "hotpotqa-5749"
+   ],
+   "gold": [
+    "hotpotqa-1966",
+    "hotpotqa-1971"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5ab48bab5542991779162cd3",
+   "top5": [
+    "hotpotqa-5348",
+    "hotpotqa-5347",
+    "hotpotqa-8756",
+    "hotpotqa-8761",
+    "hotpotqa-192"
+   ],
+   "gold": [
+    "hotpotqa-5347",
+    "hotpotqa-5348"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8318dd55429940e5e1a95e",
+   "top5": [
+    "hotpotqa-7903",
+    "hotpotqa-7899",
+    "hotpotqa-164",
+    "hotpotqa-7905",
+    "hotpotqa-6765"
+   ],
+   "gold": [
+    "hotpotqa-7899",
+    "hotpotqa-7903"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a85f98e5542996432c57152",
+   "top5": [
+    "hotpotqa-4863",
+    "hotpotqa-4867",
+    "hotpotqa-4861",
+    "hotpotqa-4868",
+    "hotpotqa-4862"
+   ],
+   "gold": [
+    "hotpotqa-4863",
+    "hotpotqa-4867"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ac249bd55429951e9e68528",
+   "top5": [
+    "hotpotqa-9087",
+    "hotpotqa-9095",
+    "hotpotqa-9094",
+    "hotpotqa-9092",
+    "hotpotqa-2655"
+   ],
+   "gold": [
+    "hotpotqa-9087",
+    "hotpotqa-9096"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5ae4f2595542990ba0bbb1a8",
+   "top5": [
+    "hotpotqa-6369",
+    "hotpotqa-6365",
+    "hotpotqa-7928",
+    "hotpotqa-341",
+    "hotpotqa-3858"
+   ],
+   "gold": [
+    "hotpotqa-6365",
+    "hotpotqa-6369"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5adfda5255429942ec259b5e",
+   "top5": [
+    "hotpotqa-4619",
+    "hotpotqa-4623",
+    "hotpotqa-4620",
+    "hotpotqa-4615",
+    "hotpotqa-3634"
+   ],
+   "gold": [
+    "hotpotqa-4619",
+    "hotpotqa-4623"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8de02b554299068b959e13",
+   "top5": [
+    "hotpotqa-6782",
+    "hotpotqa-6785",
+    "hotpotqa-6267",
+    "hotpotqa-2339",
+    "hotpotqa-8890"
+   ],
+   "gold": [
+    "hotpotqa-6782",
+    "hotpotqa-6785"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5abc41315542993a06baf8bb",
+   "top5": [
+    "hotpotqa-5523",
+    "hotpotqa-5522",
+    "hotpotqa-5524",
+    "hotpotqa-5526",
+    "hotpotqa-6184"
+   ],
+   "gold": [
+    "hotpotqa-5522",
+    "hotpotqa-5523"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a87f3cb5542994846c1ce03",
+   "top5": [
+    "hotpotqa-6281",
+    "hotpotqa-6285",
+    "hotpotqa-6277",
+    "hotpotqa-8969",
+    "hotpotqa-6279"
+   ],
+   "gold": [
+    "hotpotqa-6277",
+    "hotpotqa-6285"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8e36835542995085b373e2",
+   "top5": [
+    "hotpotqa-3416",
+    "hotpotqa-3415",
+    "hotpotqa-3409",
+    "hotpotqa-3417",
+    "hotpotqa-3414"
+   ],
+   "gold": [
+    "hotpotqa-3413",
+    "hotpotqa-3415"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a72a51355429901807daf21",
+   "top5": [
+    "hotpotqa-9651",
+    "hotpotqa-9648",
+    "hotpotqa-9649",
+    "hotpotqa-3920",
+    "hotpotqa-5171"
+   ],
+   "gold": [
+    "hotpotqa-9648",
+    "hotpotqa-9651"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ab5f372554299488d4d9a60",
+   "top5": [
+    "hotpotqa-304",
+    "hotpotqa-311",
+    "hotpotqa-308",
+    "hotpotqa-313",
+    "hotpotqa-7036"
+   ],
+   "gold": [
+    "hotpotqa-304",
+    "hotpotqa-308"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ab90fdd55429916710eb0fc",
+   "top5": [
+    "hotpotqa-4522",
+    "hotpotqa-4518",
+    "hotpotqa-4519",
+    "hotpotqa-4515",
+    "hotpotqa-4523"
+   ],
+   "gold": [
+    "hotpotqa-4518",
+    "hotpotqa-4522"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5adbe75455429944faac23af",
+   "top5": [
+    "hotpotqa-5780",
+    "hotpotqa-5773",
+    "hotpotqa-5774",
+    "hotpotqa-5782",
+    "hotpotqa-5777"
+   ],
+   "gold": [
+    "hotpotqa-5774",
+    "hotpotqa-5782"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae0b7cf554299603e418446",
+   "top5": [
+    "hotpotqa-3980",
+    "hotpotqa-3983",
+    "hotpotqa-5037",
+    "hotpotqa-3981",
+    "hotpotqa-7927"
+   ],
+   "gold": [
+    "hotpotqa-3980",
+    "hotpotqa-3983"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae4a91d5542995ad6573e09",
+   "top5": [
+    "hotpotqa-4707",
+    "hotpotqa-4713",
+    "hotpotqa-8596",
+    "hotpotqa-4376",
+    "hotpotqa-3280"
+   ],
+   "gold": [
+    "hotpotqa-4707",
+    "hotpotqa-4713"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae608c15542992663a4f246",
+   "top5": [
+    "hotpotqa-5245",
+    "hotpotqa-2205",
+    "hotpotqa-2210",
+    "hotpotqa-5247",
+    "hotpotqa-5244"
+   ],
+   "gold": [
+    "hotpotqa-5244",
+    "hotpotqa-5245"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5abba8545542993f40c73b72",
+   "top5": [
+    "hotpotqa-6564",
+    "hotpotqa-6568",
+    "hotpotqa-6569",
+    "hotpotqa-3754",
+    "hotpotqa-3747"
+   ],
+   "gold": [
+    "hotpotqa-6564",
+    "hotpotqa-6568"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7a5ec855429941d65f25e4",
+   "top5": [
+    "hotpotqa-2032",
+    "hotpotqa-2024",
+    "hotpotqa-2031",
+    "hotpotqa-1860",
+    "hotpotqa-871"
+   ],
+   "gold": [
+    "hotpotqa-2024",
+    "hotpotqa-2032"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8be7735542997f31a41df2",
+   "top5": [
+    "hotpotqa-6970",
+    "hotpotqa-6979",
+    "hotpotqa-6466",
+    "hotpotqa-803",
+    "hotpotqa-5496"
+   ],
+   "gold": [
+    "hotpotqa-6974",
+    "hotpotqa-6979"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a728f505542992359bc30f5",
+   "top5": [
+    "hotpotqa-2167",
+    "hotpotqa-2169",
+    "hotpotqa-2173",
+    "hotpotqa-2175",
+    "hotpotqa-2170"
+   ],
+   "gold": [
+    "hotpotqa-2167",
+    "hotpotqa-2169"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae3f2d25542995ad6573ccc",
+   "top5": [
+    "hotpotqa-2961",
+    "hotpotqa-2966",
+    "hotpotqa-2967",
+    "hotpotqa-3473",
+    "hotpotqa-7521"
+   ],
+   "gold": [
+    "hotpotqa-2961",
+    "hotpotqa-2966"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8c7623554299653c1aa07a",
+   "top5": [
+    "hotpotqa-2881",
+    "hotpotqa-2884",
+    "hotpotqa-2882",
+    "hotpotqa-2887",
+    "hotpotqa-2886"
+   ],
+   "gold": [
+    "hotpotqa-2881",
+    "hotpotqa-2886"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae26fad554299495565da6f",
+   "top5": [
+    "hotpotqa-269",
+    "hotpotqa-271",
+    "hotpotqa-273",
+    "hotpotqa-9588",
+    "hotpotqa-268"
+   ],
+   "gold": [
+    "hotpotqa-268",
+    "hotpotqa-269"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7afdc85542992d025e672e",
+   "top5": [
+    "hotpotqa-2162",
+    "hotpotqa-2160",
+    "hotpotqa-2165",
+    "hotpotqa-2159",
+    "hotpotqa-2161"
+   ],
+   "gold": [
+    "hotpotqa-2160",
+    "hotpotqa-2162"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a712fca5542994082a3e641",
+   "top5": [
+    "hotpotqa-4047",
+    "hotpotqa-6998",
+    "hotpotqa-4056",
+    "hotpotqa-4053",
+    "hotpotqa-4051"
+   ],
+   "gold": [
+    "hotpotqa-4047",
+    "hotpotqa-4049"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a7c960655429935c91b5244",
+   "top5": [
+    "hotpotqa-2129",
+    "hotpotqa-2128",
+    "hotpotqa-6733",
+    "hotpotqa-2130",
+    "hotpotqa-2131"
+   ],
+   "gold": [
+    "hotpotqa-2128",
+    "hotpotqa-2129"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a734acf5542991f9a20c6ec",
+   "top5": [
+    "hotpotqa-1686",
+    "hotpotqa-1684",
+    "hotpotqa-1680",
+    "hotpotqa-1681",
+    "hotpotqa-1687"
+   ],
+   "gold": [
+    "hotpotqa-1682",
+    "hotpotqa-1686"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5abc32cb55429959677d6a40",
+   "top5": [
+    "hotpotqa-6382",
+    "hotpotqa-6376",
+    "hotpotqa-6378",
+    "hotpotqa-6377",
+    "hotpotqa-6380"
+   ],
+   "gold": [
+    "hotpotqa-6375",
+    "hotpotqa-6382"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a84e0a45542991dd0999e11",
+   "top5": [
+    "hotpotqa-9289",
+    "hotpotqa-9296",
+    "hotpotqa-9292",
+    "hotpotqa-9293",
+    "hotpotqa-8104"
+   ],
+   "gold": [
+    "hotpotqa-9289",
+    "hotpotqa-9296"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a72a9145542994cef4bc3c1",
+   "top5": [
+    "hotpotqa-4459",
+    "hotpotqa-4463",
+    "hotpotqa-4458",
+    "hotpotqa-4461",
+    "hotpotqa-8891"
+   ],
+   "gold": [
+    "hotpotqa-4455",
+    "hotpotqa-4459"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5aba55f25542994dbf0198e0",
+   "top5": [
+    "hotpotqa-6429",
+    "hotpotqa-6425",
+    "hotpotqa-2470",
+    "hotpotqa-431",
+    "hotpotqa-425"
+   ],
+   "gold": [
+    "hotpotqa-6425",
+    "hotpotqa-6429"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ab6fcf55542991d32223718",
+   "top5": [
+    "hotpotqa-8406",
+    "hotpotqa-8403",
+    "hotpotqa-583",
+    "hotpotqa-5848",
+    "hotpotqa-9228"
+   ],
+   "gold": [
+    "hotpotqa-8403",
+    "hotpotqa-8406"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5adf39765542993a75d26435",
+   "top5": [
+    "hotpotqa-9382",
+    "hotpotqa-9384",
+    "hotpotqa-3365",
+    "hotpotqa-9387",
+    "hotpotqa-9385"
+   ],
+   "gold": [
+    "hotpotqa-9382",
+    "hotpotqa-9385"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a82fe5055429966c78a6ad3",
+   "top5": [
+    "hotpotqa-2264",
+    "hotpotqa-2262",
+    "hotpotqa-2265",
+    "hotpotqa-2261",
+    "hotpotqa-6387"
+   ],
+   "gold": [
+    "hotpotqa-2262",
+    "hotpotqa-2264"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5abdf12255429976d4830a2f",
+   "top5": [
+    "hotpotqa-5549",
+    "hotpotqa-5548",
+    "hotpotqa-5550",
+    "hotpotqa-5554",
+    "hotpotqa-5546"
+   ],
+   "gold": [
+    "hotpotqa-5548",
+    "hotpotqa-5549"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae375955542990afbd1e15d",
+   "top5": [
+    "hotpotqa-5131",
+    "hotpotqa-5130",
+    "hotpotqa-5137",
+    "hotpotqa-8605",
+    "hotpotqa-5135"
+   ],
+   "gold": [
+    "hotpotqa-5130",
+    "hotpotqa-5131"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5adf95745542995534e8c7f8",
+   "top5": [
+    "hotpotqa-6556",
+    "hotpotqa-6555",
+    "hotpotqa-6558",
+    "hotpotqa-6557",
+    "hotpotqa-6554"
+   ],
+   "gold": [
+    "hotpotqa-6556",
+    "hotpotqa-6558"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5adbf81a554299438c868cfd",
+   "top5": [
+    "hotpotqa-9459",
+    "hotpotqa-9465",
+    "hotpotqa-9464",
+    "hotpotqa-9460",
+    "hotpotqa-9462"
+   ],
+   "gold": [
+    "hotpotqa-9459",
+    "hotpotqa-9463"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5ae3249555429928c423962f",
+   "top5": [
+    "hotpotqa-7397",
+    "hotpotqa-7400",
+    "hotpotqa-7399",
+    "hotpotqa-7401",
+    "hotpotqa-7404"
+   ],
+   "gold": [
+    "hotpotqa-7397",
+    "hotpotqa-7400"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8b465855429949d91db522",
+   "top5": [
+    "hotpotqa-4385",
+    "hotpotqa-4389",
+    "hotpotqa-4391",
+    "hotpotqa-4394",
+    "hotpotqa-9287"
+   ],
+   "gold": [
+    "hotpotqa-4389",
+    "hotpotqa-4391"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8933fe55429951533612df",
+   "top5": [
+    "hotpotqa-4482",
+    "hotpotqa-4481",
+    "hotpotqa-4477",
+    "hotpotqa-9211",
+    "hotpotqa-4478"
+   ],
+   "gold": [
+    "hotpotqa-4477",
+    "hotpotqa-4481"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5add63845542992ae4cec541",
+   "top5": [
+    "hotpotqa-9198",
+    "hotpotqa-9196",
+    "hotpotqa-7426",
+    "hotpotqa-9205",
+    "hotpotqa-9201"
+   ],
+   "gold": [
+    "hotpotqa-9197",
+    "hotpotqa-9198"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a8b84905542997f31a41d5d",
+   "top5": [
+    "hotpotqa-2003",
+    "hotpotqa-1996",
+    "hotpotqa-2001",
+    "hotpotqa-2002",
+    "hotpotqa-8506"
+   ],
+   "gold": [
+    "hotpotqa-1996",
+    "hotpotqa-2002"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7b63eb55429931da12ca7e",
+   "top5": [
+    "hotpotqa-4941",
+    "hotpotqa-4945",
+    "hotpotqa-3432",
+    "hotpotqa-4606",
+    "hotpotqa-6820"
+   ],
+   "gold": [
+    "hotpotqa-4941",
+    "hotpotqa-4945"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7fb6625542994857a767cc",
+   "top5": [
+    "hotpotqa-8984",
+    "hotpotqa-8983",
+    "hotpotqa-713",
+    "hotpotqa-2796",
+    "hotpotqa-6827"
+   ],
+   "gold": [
+    "hotpotqa-8983",
+    "hotpotqa-8984"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8518a75542994c784ddaf7",
+   "top5": [
+    "hotpotqa-5740",
+    "hotpotqa-5745",
+    "hotpotqa-5746",
+    "hotpotqa-5741",
+    "hotpotqa-4150"
+   ],
+   "gold": [
+    "hotpotqa-5740",
+    "hotpotqa-5745"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5adfd22255429906c02daa4f",
+   "top5": [
+    "hotpotqa-8121",
+    "hotpotqa-8127",
+    "hotpotqa-8126",
+    "hotpotqa-8129",
+    "hotpotqa-8123"
+   ],
+   "gold": [
+    "hotpotqa-8121",
+    "hotpotqa-8127"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ab8ca5d5542991b5579f005",
+   "top5": [
+    "hotpotqa-6621",
+    "hotpotqa-6617",
+    "hotpotqa-6068",
+    "hotpotqa-8897",
+    "hotpotqa-2344"
+   ],
+   "gold": [
+    "hotpotqa-6617",
+    "hotpotqa-6621"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ac30a79554299657fa290e2",
+   "top5": [
+    "hotpotqa-3126",
+    "hotpotqa-3123",
+    "hotpotqa-3127",
+    "hotpotqa-3124",
+    "hotpotqa-3121"
+   ],
+   "gold": [
+    "hotpotqa-3120",
+    "hotpotqa-3126"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a7b3ec95542995eb53be8d3",
+   "top5": [
+    "hotpotqa-6107",
+    "hotpotqa-6114",
+    "hotpotqa-8064",
+    "hotpotqa-9722",
+    "hotpotqa-9347"
+   ],
+   "gold": [
+    "hotpotqa-6107",
+    "hotpotqa-6114"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7568805542992db9473658",
+   "top5": [
+    "hotpotqa-3521",
+    "hotpotqa-3522",
+    "hotpotqa-3527",
+    "hotpotqa-3523",
+    "hotpotqa-3524"
+   ],
+   "gold": [
+    "hotpotqa-3521",
+    "hotpotqa-3522"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5aba749055429901930fa7d8",
+   "top5": [
+    "hotpotqa-6231",
+    "hotpotqa-6235",
+    "hotpotqa-9368",
+    "hotpotqa-6232",
+    "hotpotqa-6234"
+   ],
+   "gold": [
+    "hotpotqa-6231",
+    "hotpotqa-6234"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a839f985542996488c2e47d",
+   "top5": [
+    "hotpotqa-6263",
+    "hotpotqa-6259",
+    "hotpotqa-6265",
+    "hotpotqa-6257",
+    "hotpotqa-1939"
+   ],
+   "gold": [
+    "hotpotqa-6259",
+    "hotpotqa-6263"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8c42d7554299240d9c20f5",
+   "top5": [
+    "hotpotqa-6442",
+    "hotpotqa-6443",
+    "hotpotqa-6436",
+    "hotpotqa-6440",
+    "hotpotqa-6438"
+   ],
+   "gold": [
+    "hotpotqa-6436",
+    "hotpotqa-6442"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5abde4595542991f66106095",
+   "top5": [
+    "hotpotqa-9119",
+    "hotpotqa-9122",
+    "hotpotqa-9124",
+    "hotpotqa-9121",
+    "hotpotqa-9117"
+   ],
+   "gold": [
+    "hotpotqa-9117",
+    "hotpotqa-9119"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ab2d15e554299545a2cfaa6",
+   "top5": [
+    "hotpotqa-8222",
+    "hotpotqa-8229",
+    "hotpotqa-9567",
+    "hotpotqa-711",
+    "hotpotqa-3835"
+   ],
+   "gold": [
+    "hotpotqa-8222",
+    "hotpotqa-8229"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ab2c0de5542992953946870",
+   "top5": [
+    "hotpotqa-5665",
+    "hotpotqa-5662",
+    "hotpotqa-5659",
+    "hotpotqa-5667",
+    "hotpotqa-5664"
+   ],
+   "gold": [
+    "hotpotqa-5662",
+    "hotpotqa-5665"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ade2bce5542997c77aded96",
+   "top5": [
+    "hotpotqa-9056",
+    "hotpotqa-9050",
+    "hotpotqa-9053",
+    "hotpotqa-9055",
+    "hotpotqa-9048"
+   ],
+   "gold": [
+    "hotpotqa-9050",
+    "hotpotqa-9051"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a76648f5542992db9473795",
+   "top5": [
+    "hotpotqa-4363",
+    "hotpotqa-4355",
+    "hotpotqa-4356",
+    "hotpotqa-4358",
+    "hotpotqa-8385"
+   ],
+   "gold": [
+    "hotpotqa-4358",
+    "hotpotqa-4363"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ade99ad554299728e26c75d",
+   "top5": [
+    "hotpotqa-7078",
+    "hotpotqa-7087",
+    "hotpotqa-7086",
+    "hotpotqa-7034",
+    "hotpotqa-8423"
+   ],
+   "gold": [
+    "hotpotqa-7078",
+    "hotpotqa-7086"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae663b05542992ae0d16316",
+   "top5": [
+    "hotpotqa-6955",
+    "hotpotqa-6954",
+    "hotpotqa-1144",
+    "hotpotqa-7292",
+    "hotpotqa-5314"
+   ],
+   "gold": [
+    "hotpotqa-6954",
+    "hotpotqa-6955"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5add98985542990dbb2f7e82",
+   "top5": [
+    "hotpotqa-5686",
+    "hotpotqa-5680",
+    "hotpotqa-5682",
+    "hotpotqa-5684",
+    "hotpotqa-5683"
+   ],
+   "gold": [
+    "hotpotqa-5685",
+    "hotpotqa-5687"
+   ],
+   "R@2": 0.0,
+   "AR@2": 0.0,
+   "R@5": 0.0,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a7306a655429901807daf67",
+   "top5": [
+    "hotpotqa-6059",
+    "hotpotqa-6063",
+    "hotpotqa-6062",
+    "hotpotqa-4414",
+    "hotpotqa-6061"
+   ],
+   "gold": [
+    "hotpotqa-6059",
+    "hotpotqa-6063"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7a616355429941d65f25f7",
+   "top5": [
+    "hotpotqa-8186",
+    "hotpotqa-8190",
+    "hotpotqa-8183",
+    "hotpotqa-8181",
+    "hotpotqa-8184"
+   ],
+   "gold": [
+    "hotpotqa-8183",
+    "hotpotqa-8186"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae28f43554299492dc91c2f",
+   "top5": [
+    "hotpotqa-2760",
+    "hotpotqa-2761",
+    "hotpotqa-2766",
+    "hotpotqa-2767",
+    "hotpotqa-2762"
+   ],
+   "gold": [
+    "hotpotqa-2760",
+    "hotpotqa-2761"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a793b5b55429970f5fffe82",
+   "top5": [
+    "hotpotqa-9320",
+    "hotpotqa-9316",
+    "hotpotqa-9321",
+    "hotpotqa-9322",
+    "hotpotqa-9317"
+   ],
+   "gold": [
+    "hotpotqa-9320",
+    "hotpotqa-9322"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae33a6e5542992f92d8224d",
+   "top5": [
+    "hotpotqa-8743",
+    "hotpotqa-8748",
+    "hotpotqa-8749",
+    "hotpotqa-63",
+    "hotpotqa-8752"
+   ],
+   "gold": [
+    "hotpotqa-8743",
+    "hotpotqa-8749"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae16d9655429920d52343ce",
+   "top5": [
+    "hotpotqa-2042",
+    "hotpotqa-2040",
+    "hotpotqa-2041",
+    "hotpotqa-7372",
+    "hotpotqa-551"
+   ],
+   "gold": [
+    "hotpotqa-2040",
+    "hotpotqa-2042"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7b46e55542995eb53be8e5",
+   "top5": [
+    "hotpotqa-7662",
+    "hotpotqa-7664",
+    "hotpotqa-7670",
+    "hotpotqa-7668",
+    "hotpotqa-7665"
+   ],
+   "gold": [
+    "hotpotqa-7662",
+    "hotpotqa-7664"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ab5c8c5554299637185c60d",
+   "top5": [
+    "hotpotqa-9511",
+    "hotpotqa-9516",
+    "hotpotqa-9507",
+    "hotpotqa-4542",
+    "hotpotqa-5918"
+   ],
+   "gold": [
+    "hotpotqa-9509",
+    "hotpotqa-9511"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5abd02605542992ac4f381a2",
+   "top5": [
+    "hotpotqa-5988",
+    "hotpotqa-5981",
+    "hotpotqa-5983",
+    "hotpotqa-5985",
+    "hotpotqa-5986"
+   ],
+   "gold": [
+    "hotpotqa-5981",
+    "hotpotqa-5988"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a883c175542997e5c09a5ae",
+   "top5": [
+    "hotpotqa-3866",
+    "hotpotqa-3870",
+    "hotpotqa-6798",
+    "hotpotqa-3864",
+    "hotpotqa-5323"
+   ],
+   "gold": [
+    "hotpotqa-3864",
+    "hotpotqa-3866"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a810221554299260e20a1f9",
+   "top5": [
+    "hotpotqa-1692",
+    "hotpotqa-3810",
+    "hotpotqa-3813",
+    "hotpotqa-3811",
+    "hotpotqa-3814"
+   ],
+   "gold": [
+    "hotpotqa-1692",
+    "hotpotqa-3806"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 0.5,
+   "AR@5": 0.0
+  },
+  {
+   "id": "5a7b22f8554299042af8f6ff",
+   "top5": [
+    "hotpotqa-6306",
+    "hotpotqa-6301",
+    "hotpotqa-6299",
+    "hotpotqa-2812",
+    "hotpotqa-6300"
+   ],
+   "gold": [
+    "hotpotqa-6299",
+    "hotpotqa-6306"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a711cb45542994082a3e59f",
+   "top5": [
+    "hotpotqa-6989",
+    "hotpotqa-6996",
+    "hotpotqa-6991",
+    "hotpotqa-6990",
+    "hotpotqa-6994"
+   ],
+   "gold": [
+    "hotpotqa-6989",
+    "hotpotqa-6990"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae3fec55542995dadf242a4",
+   "top5": [
+    "hotpotqa-6493",
+    "hotpotqa-6490",
+    "hotpotqa-6491",
+    "hotpotqa-6486",
+    "hotpotqa-6487"
+   ],
+   "gold": [
+    "hotpotqa-6490",
+    "hotpotqa-6493"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ab642845542995eadeeff8e",
+   "top5": [
+    "hotpotqa-6341",
+    "hotpotqa-6337",
+    "hotpotqa-6339",
+    "hotpotqa-6344",
+    "hotpotqa-6343"
+   ],
+   "gold": [
+    "hotpotqa-6339",
+    "hotpotqa-6341"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a8e0d04554299068b959e3a",
+   "top5": [
+    "hotpotqa-8081",
+    "hotpotqa-8088",
+    "hotpotqa-8090",
+    "hotpotqa-8082",
+    "hotpotqa-8087"
+   ],
+   "gold": [
+    "hotpotqa-8081",
+    "hotpotqa-8088"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae67dba55429908198fa5f0",
+   "top5": [
+    "hotpotqa-7660",
+    "hotpotqa-7659",
+    "hotpotqa-7661",
+    "hotpotqa-7658",
+    "hotpotqa-894"
+   ],
+   "gold": [
+    "hotpotqa-7659",
+    "hotpotqa-7660"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7a562355429941d65f25ba",
+   "top5": [
+    "hotpotqa-7329",
+    "hotpotqa-7336",
+    "hotpotqa-7330",
+    "hotpotqa-1225",
+    "hotpotqa-6015"
+   ],
+   "gold": [
+    "hotpotqa-7329",
+    "hotpotqa-7336"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ae4ebeb55429908b63264bb",
+   "top5": [
+    "hotpotqa-5040",
+    "hotpotqa-5046",
+    "hotpotqa-5044",
+    "hotpotqa-5049",
+    "hotpotqa-7135"
+   ],
+   "gold": [
+    "hotpotqa-5040",
+    "hotpotqa-5046"
+   ],
+   "R@2": 1.0,
+   "AR@2": 1.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5ac274fc55429963665199c1",
+   "top5": [
+    "hotpotqa-3895",
+    "hotpotqa-3896",
+    "hotpotqa-3894",
+    "hotpotqa-2041",
+    "hotpotqa-4402"
+   ],
+   "gold": [
+    "hotpotqa-3894",
+    "hotpotqa-3896"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  },
+  {
+   "id": "5a7c5de155429935c91b5179",
+   "top5": [
+    "hotpotqa-2581",
+    "hotpotqa-2586",
+    "hotpotqa-2583",
+    "hotpotqa-160",
+    "hotpotqa-1884"
+   ],
+   "gold": [
+    "hotpotqa-2581",
+    "hotpotqa-2583"
+   ],
+   "R@2": 0.5,
+   "AR@2": 0.0,
+   "R@5": 1.0,
+   "AR@5": 1.0
+  }
+ ]
+}

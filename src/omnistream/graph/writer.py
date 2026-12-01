@@ -163,15 +163,23 @@ class GraphWriter:
         ungrounded: set[str] = set()
         episode_started = getattr(res.episode, "created_at", started)
         new_nodes = [n for n in res.nodes if n.created_at >= episode_started]
+        flags: list[tuple[str, bool]] = []
         for node in new_nodes:
             aliases = node.attributes.get("aliases") or []
             ok = any(
                 is_grounded(name, grounding_text, self._settings.grounding_threshold)
                 for name in (node.name, *aliases)
             )
-            await self._ops.set_node_grounded(node.uuid, ok)
+            flags.append((node.uuid, ok))
             if not ok:
                 ungrounded.add(node.uuid)
+        # One transaction per episode when the store supports batching (each
+        # write is otherwise its own commit); same values, same order.
+        if hasattr(self._ops, "set_nodes_grounded"):
+            await self._ops.set_nodes_grounded(flags)
+        else:
+            for uuid_, ok in flags:
+                await self._ops.set_node_grounded(uuid_, ok)
         result.entities_new += len(new_nodes)
         result.entities_ungrounded += len(ungrounded)
 
@@ -179,6 +187,10 @@ class GraphWriter:
         #    an abbreviation and its full name link to the same GlobalEntity even
         #    when the embedding search would not surface the counterpart.
         alias_pairs = extract_alias_pairs(grounding_text)
+        batch_links = hasattr(self._ops, "link_same_as_many") and len(
+            {n.uuid for n in new_nodes}
+        ) == len(new_nodes)
+        links: list[tuple[str, str]] | None = [] if batch_links else None
         for node in new_nodes:
             await self._linker.link(
                 node.uuid,
@@ -187,11 +199,15 @@ class GraphWriter:
                 node.name_embedding,
                 add_alias=node.uuid not in ungrounded,
                 alias_pairs=alias_pairs,
+                **({"deferred_links": links} if batch_links else {}),
             )
+        if links:
+            await self._ops.link_same_as_many(links)
 
         # Edges asserted by this episode vs. old edges Graphiti merely invalidated.
         asserted = [e for e in res.edges if episode_uuid in e.episodes]
         states = await self._ops.get_edge_states([e.uuid for e in res.edges])
+        edge_updates: list[tuple[str, dict]] = []
         for edge in asserted:
             state = states.get(edge.uuid, EdgeState())
             # 5. Corroboration.
@@ -214,7 +230,12 @@ class GraphWriter:
                 props.update(
                     item_id=item.id, published_at=_utc(ref_time), source_url=item.url
                 )
-            await self._ops.set_edge_props(edge.uuid, props)
+            edge_updates.append((edge.uuid, props))
+        if hasattr(self._ops, "set_edges_props"):
+            await self._ops.set_edges_props(edge_updates)
+        else:
+            for uuid_, props in edge_updates:
+                await self._ops.set_edge_props(uuid_, props)
         result.edges += len(asserted)
 
         # 4. Temporal status, including edges Graphiti invalidated just now.

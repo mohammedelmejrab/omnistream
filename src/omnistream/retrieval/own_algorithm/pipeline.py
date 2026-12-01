@@ -55,6 +55,7 @@ class OwnRetriever:
         passage_source=None,
         specificity_restart: bool = False,
         passage_nodes=None,
+        fact_filter=None,
     ) -> None:
         self._validate_top_k(top_k)
         if isinstance(k, bool) or not isinstance(k, int) or k < 0:
@@ -68,6 +69,8 @@ class OwnRetriever:
         if passage_nodes is not None and passage_source is None:
             raise ValueError("passage_nodes requires a passage_source")
         self.passage_nodes = passage_nodes
+        # Optional LLM filter re-selecting the fact seeds (fact_filter.py).
+        self.fact_filter = fact_filter
         self.top_k, self.k = top_k, k
 
     @staticmethod
@@ -186,6 +189,13 @@ class OwnRetriever:
                 weights = dict(weights)
                 total = sum(max(0.0, w) for w in weights.values()) or 1.0
                 chosen = fused[:top_facts]
+                if self.fact_filter is not None:
+                    pool = fused[: self.fact_filter.pool]
+                    kept = self.fact_filter(
+                        question, [facts[e.fact.id].text for e in pool]
+                    )
+                    if kept:
+                        chosen = [pool[i] for i in kept]
                 norm = sum(1 / (r + 1) for r in range(len(chosen))) or 1.0
                 for r, entry in enumerate(chosen):
                     fact = facts[entry.fact.id]

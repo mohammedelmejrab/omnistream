@@ -69,7 +69,7 @@ def fix(ab, s12, s34):
     j = s34.index("</w:t>", i)
     k = s34.index("are run on request.", i)
     assert k < j
-    s34 = s34[:i] + ("When the final results were produced, the offline test suite had 1,321 tests (1,320 passed and 1 skipped, Section 5.2). "
+    s34 = s34[:i] + ("When the final results were produced, the offline test suite had 1,336 tests (1,335 passed and 1 skipped, Section 5.2). "
                      "These tests use recorded language model replies and an in-memory graph; integration and live tests need a running Neo4j database "
                      "or a live language model and are run on request. The later interface work added further tests.") + s34[k + len("are run on request."):]
     # 4.3 contributions: align with the individual contributions table

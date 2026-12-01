@@ -34,8 +34,7 @@ def fix_text(items, old, new):
             items[i] = ("p", it[1].replace(old, new)); return
     raise KeyError(old)
 
-fix_text(MAIN, "so the ingestion and graph work (Department 1), the retrieval work and the backend could be built in parallel.",
-         "so the ingestion and graph work, the retrieval work, the backend and the user interface could be built in parallel.")
+# (7.3 rewritten in content.py by edit6.py)
 
 # appendices: no own subsection headings -> bold run-in labels; drop C.9; no source labels
 def labels(items):

@@ -1,0 +1,197 @@
+{
+ "dataset": "musique",
+ "tag": "par",
+ "n": 20,
+ "seed": 1,
+ "subagents": false,
+ "excluded_test_questions": 200,
+ "mean_s": 10.93,
+ "median_s": 8.89,
+ "max_s": 40.99,
+ "EM": 40.0,
+ "F1": 46.6,
+ "calls": 12.3,
+ "cost_usd": 0.0115,
+ "rows": [
+  {
+   "id": "2hop__88632_67668",
+   "seconds": 40.99,
+   "answer": "Nightwing / Dick Grayson",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 11,
+   "cost_usd": 0.0007854089999999999
+  },
+  {
+   "id": "3hop1__90327_73181_68042",
+   "seconds": 8.27,
+   "answer": "1931",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 16,
+   "cost_usd": 0.0006344450000000001
+  },
+  {
+   "id": "3hop1__823336_228453_10972",
+   "seconds": 7.35,
+   "answer": "1973",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 15,
+   "cost_usd": 0.0005062959999999999
+  },
+  {
+   "id": "2hop__56851_343058",
+   "seconds": 11.09,
+   "answer": "Dawn French",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 17,
+   "cost_usd": 0.0008629634000000001
+  },
+  {
+   "id": "2hop__635185_141338",
+   "seconds": 9.72,
+   "answer": "City University of New York",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 11,
+   "cost_usd": 0.0005080709999999999
+  },
+  {
+   "id": "2hop__835710_7298",
+   "seconds": 6.34,
+   "answer": "Michael Bubl\u00e9",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 8,
+   "cost_usd": 0.00038269199999999996
+  },
+  {
+   "id": "4hop2__161602_426860_88460_21074",
+   "seconds": 9.29,
+   "answer": "Unknown",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 18,
+   "cost_usd": 0.0006394510399999999
+  },
+  {
+   "id": "2hop__507528_139339",
+   "seconds": 9.97,
+   "answer": "Academy Award for Best Live Action Short Film",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 17,
+   "cost_usd": 0.0008031198
+  },
+  {
+   "id": "3hop1__390673_228453_10972",
+   "seconds": 8.5,
+   "answer": "Unknown",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 15,
+   "cost_usd": 0.000630543
+  },
+  {
+   "id": "2hop__472486_97805",
+   "seconds": 6.85,
+   "answer": "Winter War",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 11,
+   "cost_usd": 0.00032757540000000006
+  },
+  {
+   "id": "2hop__131818_161450",
+   "seconds": 5.49,
+   "answer": "Aqqala County",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 10,
+   "cost_usd": 0.000567161
+  },
+  {
+   "id": "3hop1__141138_2053_52946",
+   "seconds": 10.58,
+   "answer": "February 7, 2018",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 10,
+   "cost_usd": 0.0006067430000000001
+  },
+  {
+   "id": "3hop1__254856_400692_51423",
+   "seconds": 7.25,
+   "answer": "Oliver Castle",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 19,
+   "cost_usd": 0.0006918499999999998
+  },
+  {
+   "id": "3hop1__337705_132457_51423",
+   "seconds": 6.24,
+   "answer": "Toronto",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 11,
+   "cost_usd": 0.000345958
+  },
+  {
+   "id": "2hop__781079_9237",
+   "seconds": 14.19,
+   "answer": "September 2012",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 16,
+   "cost_usd": 0.0005365109999999999
+  },
+  {
+   "id": "2hop__84847_148696",
+   "seconds": 5.66,
+   "answer": "Governor-General of India",
+   "em": 1.0,
+   "f1": 1.0,
+   "calls": 3,
+   "cost_usd": 0.000435916
+  },
+  {
+   "id": "4hop1__58323_375563_161848_83118",
+   "seconds": 19.9,
+   "answer": "first Sunday in November",
+   "em": 0.0,
+   "f1": 0.75,
+   "calls": 12,
+   "cost_usd": 0.000509831
+  },
+  {
+   "id": "3hop2__92991_72083_76291",
+   "seconds": 15.49,
+   "answer": "1946",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 2,
+   "cost_usd": 0.00045882
+  },
+  {
+   "id": "4hop3__373573_132409_146285_35031",
+   "seconds": 9.82,
+   "answer": "1st",
+   "em": 0.0,
+   "f1": 0.0,
+   "calls": 16,
+   "cost_usd": 0.0008037200000000002
+  },
+  {
+   "id": "3hop1__79039_131926_90707",
+   "seconds": 5.64,
+   "answer": "Cairo, Illinois",
+   "em": 0.0,
+   "f1": 0.5714285714285714,
+   "calls": 8,
+   "cost_usd": 0.000499382
+  }
+ ]
+}

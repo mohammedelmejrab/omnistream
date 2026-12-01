@@ -87,6 +87,7 @@ class GlobalEntityLinker:
         embedding: list[float] | None = None,
         add_alias: bool = True,
         alias_pairs: list[tuple[str, str]] | None = None,
+        deferred_links: list[tuple[str, str]] | None = None,
     ) -> str:
         """Link an Entity node to its GlobalEntity (creating one); returns its uuid.
 
@@ -96,6 +97,11 @@ class GlobalEntityLinker:
         GlobalEntity instead of relying on embedding/fuzzy matching.  This is
         order-independent: whichever side of the pair is linked first creates the
         GlobalEntity, and the second side resolves it by exact name lookup.
+
+        With ``deferred_links`` the SAME_AS edge is appended there instead of
+        written, so the caller can write one episode's links in one transaction.
+        No lookup reads SAME_AS edges of other entities, so deferring them within
+        an episode of distinct entities leaves every linking decision unchanged.
         """
         existing = await self._store.existing_global_entity(entity_uuid)
         if existing is not None:
@@ -105,7 +111,7 @@ class GlobalEntityLinker:
         alias_match = await self._resolve_alias(name, type, alias_pairs or ())
         if alias_match is not None:
             await self._adopt(name, alias_match, add_alias)
-            await self._store.link_same_as(entity_uuid, alias_match.uuid)
+            await self._same_as(entity_uuid, alias_match.uuid, deferred_links)
             return alias_match.uuid
         # 2. Embedding / fuzzy match, else create.
         if embedding is None:
@@ -120,8 +126,14 @@ class GlobalEntityLinker:
         else:
             global_uuid = match.uuid
             await self._adopt(name, match, add_alias)
-        await self._store.link_same_as(entity_uuid, global_uuid)
+        await self._same_as(entity_uuid, global_uuid, deferred_links)
         return global_uuid
+
+    async def _same_as(self, entity_uuid, global_uuid, deferred_links) -> None:
+        if deferred_links is None:
+            await self._store.link_same_as(entity_uuid, global_uuid)
+        else:
+            deferred_links.append((entity_uuid, global_uuid))
 
     async def _adopt(self, name: str, match: GlobalCandidate, add_alias: bool) -> None:
         """Record ``name`` as an alias of ``match``'s GlobalEntity when unknown."""

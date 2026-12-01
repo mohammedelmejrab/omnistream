@@ -93,6 +93,7 @@ def table(widths, header, rows):
     return x + "</w:tbl>" + '<w:p><w:pPr><w:spacing w:before="0" w:after="60"/></w:pPr></w:p>'
 
 images = []
+EQS = []
 def png_size(path):
     with open(path, "rb") as f:
         f.read(16); w, h = struct.unpack(">II", f.read(8))
@@ -137,6 +138,11 @@ def render(items):
             assert sum(widths) <= 9638, (key, sum(widths))
             x.append(caption("T", key, cap, True)); x.append(table(widths, header, rows))
         elif t == "fig": x.append(figure(*it[1:]))
+        elif t == "eq":
+            # UnicodeMath text; the Word step converts these paragraphs to equations
+            EQS.append(it[1])
+            x.append('<w:p><w:pPr><w:keepLines/><w:spacing w:before="60" w:after="120"/><w:jc w:val="center"/></w:pPr>'
+                     f'<w:r><w:rPr><w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/><w:sz w:val="22"/></w:rPr><w:t xml:space="preserve">{escape(it[1])}</w:t></w:r></w:p>')
     return "".join(x)
 
 PAGE = '<w:p><w:r><w:br w:type="page"/></w:r></w:p>'
@@ -206,4 +212,5 @@ with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
             full = os.path.join(root, f)
             arc = os.path.relpath(full, OUT_DIR).replace("\\", "/")
             z.write(full, arc)
+open(os.path.join(HERE, "equations.txt"), "w", encoding="utf8").write(chr(10).join(EQS))
 print("written", OUT, "tables", len(order["T"]), "figures", len(order["F"]))

@@ -19,3 +19,13 @@
 ## Rules (still apply)
 - Never mention "progress report". Use HippoRAG 2 only in Future Work. No dates. No costs in Section 6. B2 professional tone.
 - No secrets or .env in commits. Commit as Mohammed Elmejrab, with no Claude trailers. Fetch before push, never force-push.
+
+## Supervisor feedback revision (2026-11-30, not committed)
+Backup of the previous state: C:\Users\mehme\omnistream-backups\2026-11-30_before-feedback (git bundle of all branches, uncommitted diff, untracked files, report folder).
+- 5.1.1 Evaluation Metrics added: Recall@k, AR@k, EM, token F1, Hits@1 with formulas and examples; LLM judge (0-2); bootstrap and paired bootstrap.
+- Table 11: paragraph naming the compared methods and their source (HippoRAG 1 paper [13], copied, not re-run); T-04/T-09/T-10 rows name method and reference.
+- Figure 6 redrawn as the final state; new table "Remaining tasks and reasons"; 7.1 text updated.
+- 7.3 rewritten with concrete practices. Matin's entry unchanged (user talks to him; he has no commits in the integrated repo).
+- Not done by me: interface/Appendix B (Hocine), slides/poster + Appendix E link (Omar), human spot-check (team).
+- Build: edit6.py applied to sec56.py/content.py; build.py has an "eq" item (UnicodeMath, converted by wordstep.ps1); figs.py needs a Python with matplotlib (system python). Word step: wordstep.ps1 -In <built docx> -OutDocx -OutPdf -EqFile build_src/equations.txt. Builds expect tpl/ and hocm/ one level above build_src (they are inside build_src in the repo copy).
+- edit7.py: T-01 1,335 passed / 1 skipped (current code); T-03 re-run 10/10 pass (testcontainers; main DB node/rel counts unchanged 477,602 / 1,045,011); new T-14 flood simulation (scripts/flood_simulation.py -> docs/eval/flood_simulation.json: 840/840 redundant blocked, 0 new lost); SC-4 -> Yes; T-13 not run: key limit 35 USD leaves 0.18 USD, account 2.18 USD, test needs ~3-4 USD (dev build cost 1.28 USD for 74 items + 0.85 USD for 24 q x 6 configs).
